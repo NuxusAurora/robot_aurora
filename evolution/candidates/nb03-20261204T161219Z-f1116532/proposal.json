@@ -1,0 +1,21 @@
+{
+  "schema_version": "standing-ppo-v1",
+  "curriculum": "contact",
+  "timesteps": 32760,
+  "seed": 20261205,
+  "envs": 4,
+  "report": {
+    "target": "standing_cerebellum",
+    "problem": "\u7ad9\u7acb\u5c0f\u8111\u7684\u8bd5\u9a8c\u6458\u8981\u8bb0\u5f55\u4e86 8 \u6b21 actor \u5931\u8d25\u3002\u9996\u4e2a\u5931\u8d25\u7531 guardian \u62a5\u544a\uff0c\u53f3\u8e1d\u4fef\u4ef0\u5173\u8282 right_ankle_pitch_joint \u7684\u901f\u5ea6\u8d85\u51fa\u5141\u8bb8\u8303\u56f4\u3002",
+    "evidence": [
+      "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae"
+    ],
+    "priority": "high",
+    "expected_improvement": "\u51cf\u5c11\u63a5\u89e6\u5931\u8d25\uff0c\u4fdd\u6301\u53d7\u63a8\u6062\u590d\u80fd\u529b\uff0c\u5e76\u4f7f\u53f3\u8e1d\u4fef\u4ef0\u5173\u8282\u901f\u5ea6\u7ef4\u6301\u5728 guardian \u5141\u8bb8\u8303\u56f4\u5185\u3002",
+    "regression_requirements": [
+      "static_standing",
+      "push_recovery",
+      "guardian"
+    ]
+  }
+}

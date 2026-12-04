@@ -1,0 +1,181 @@
+{
+  "schema": "nb03-paired-trials-v1",
+  "actor_sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+  "seed_base": 280000,
+  "trials_sha256": "75eb02e5a55fe3ed959c19a4f8ffaaf401ba66a2963bfabf0bb160283c62f358",
+  "static_duration_s": 30.0,
+  "dynamic_duration_s": 4.0,
+  "push_force_n": 55.0,
+  "observation_noise_sd": 0.005,
+  "groups": {
+    "static": {
+      "actor": {
+        "trials": 100,
+        "completed": 100,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.002004904544905272,
+        "mean_peak_push_tilt_rad": 0.0,
+        "max_tilt_rad": 0.04599942105897627,
+        "min_height_m": 0.7892578679519705,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 0,
+        "median_recovery_s": null
+      },
+      "zero": {
+        "trials": 100,
+        "completed": 99,
+        "guardian_stops": 1,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.003234397182754934,
+        "mean_peak_push_tilt_rad": 0.0,
+        "max_tilt_rad": 0.04599942105897627,
+        "min_height_m": 0.7893151333441164,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 0,
+        "median_recovery_s": null
+      }
+    },
+    "forward": {
+      "actor": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.006306372806317061,
+        "mean_peak_push_tilt_rad": 0.0263864097906199,
+        "max_tilt_rad": 0.0288124967668279,
+        "min_height_m": 0.7892706705483258,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 5,
+        "median_recovery_s": 0.422
+      },
+      "zero": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.026211260122403515,
+        "mean_peak_push_tilt_rad": 0.057869865293314955,
+        "max_tilt_rad": 0.06046079173381926,
+        "min_height_m": 0.7892890991671455,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 5,
+        "median_recovery_s": 2.722
+      }
+    },
+    "backward": {
+      "actor": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.015012220013904209,
+        "mean_peak_push_tilt_rad": 0.04344088779871966,
+        "max_tilt_rad": 0.048023894441791136,
+        "min_height_m": 0.7892706705483258,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 5,
+        "median_recovery_s": 0.916
+      },
+      "zero": {
+        "trials": 5,
+        "completed": 0,
+        "guardian_stops": 0,
+        "falls": 5,
+        "mean_rms_tilt_rad": 0.0996317666857786,
+        "mean_peak_push_tilt_rad": 0.2623203484112176,
+        "max_tilt_rad": 0.2628790703414681,
+        "min_height_m": 0.777738901445116,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 0,
+        "median_recovery_s": null
+      }
+    },
+    "left": {
+      "actor": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.0036972598587847985,
+        "mean_peak_push_tilt_rad": 0.005314675267044251,
+        "max_tilt_rad": 0.0288124967668279,
+        "min_height_m": 0.7892706705483258,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 5,
+        "median_recovery_s": 0.056
+      },
+      "zero": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.004537049230226186,
+        "mean_peak_push_tilt_rad": 0.009163979311965751,
+        "max_tilt_rad": 0.028761891230398094,
+        "min_height_m": 0.7892890991671455,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 5,
+        "median_recovery_s": 0.0
+      }
+    },
+    "right": {
+      "actor": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.004047593904182874,
+        "mean_peak_push_tilt_rad": 0.009514416238060212,
+        "max_tilt_rad": 0.0288124967668279,
+        "min_height_m": 0.7892706705483258,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 5,
+        "median_recovery_s": 0.274
+      },
+      "zero": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.0045549983245505845,
+        "mean_peak_push_tilt_rad": 0.009158698202279972,
+        "max_tilt_rad": 0.028761891230398094,
+        "min_height_m": 0.7892890991671455,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 5,
+        "median_recovery_s": 0.0
+      }
+    },
+    "random": {
+      "actor": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.004989735262553345,
+        "mean_peak_push_tilt_rad": 0.014131451072706623,
+        "max_tilt_rad": 0.028816644671681053,
+        "min_height_m": 0.7892674296400035,
+        "max_abs_offset_rad": 0.04,
+        "recovered": 5,
+        "median_recovery_s": 0.486
+      },
+      "zero": {
+        "trials": 5,
+        "completed": 5,
+        "guardian_stops": 0,
+        "falls": 0,
+        "mean_rms_tilt_rad": 0.01532897439231511,
+        "mean_peak_push_tilt_rad": 0.03269514361632509,
+        "max_tilt_rad": 0.06744650201809388,
+        "min_height_m": 0.7892890991671455,
+        "max_abs_offset_rad": 0.0,
+        "recovered": 4,
+        "median_recovery_s": 0.593
+      }
+    }
+  },
+  "meets_static_reference": true
+}

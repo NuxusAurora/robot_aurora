@@ -1,0 +1,21 @@
+{
+  "algorithm": "genetic recombination of trained PPO policies",
+  "schema": "g1-standing-v1",
+  "challenger_fraction": 0.2,
+  "new_training_decisions": 0,
+  "parent_actor_sha256": [
+    "e4da454743cde75e0ddf1ab9e5b2172f4d739232c90526b42417f6067e284c7a",
+    "36c72269f85ff37db8ddbe6d316e4d281be898000978d798ac600c5e88df56e1"
+  ],
+  "parent_checkpoint_sha256": [
+    "f89819113844f72a67482191cf114723aead37163c25ed510cfb3622a52497f7",
+    "50cc70a075fbb20870545a56f69ba259225594744edfce409259081e2fe2aa5d"
+  ],
+  "policy_weight_change_l2": 0.6674340992903746,
+  "export_max_abs_error": 0.0,
+  "sha256": {
+    "actor.pt": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+    "ppo.zip": "20a117272d8a8bfcb6d5c05364dbcc0c1576f05d478b94b3e303bbb5a742e9da"
+  },
+  "note": "Neural weight interpolation only; no new PPO training or acceptance implied."
+}

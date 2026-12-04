@@ -1,0 +1,28 @@
+{
+  "goal": {
+    "goal": "停止当前任务",
+    "skill": "stop",
+    "target_velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_duration": 1.0,
+    "intervention_level": "supervised"
+  },
+  "defect": {
+    "target": "standing_cerebellum",
+    "problem": "站立小脑的试验摘要记录了 8 次 actor 失败。首个失败由 guardian 报告，右踝俯仰关节 right_ankle_pitch_joint 的速度超出允许范围。",
+    "evidence": [
+      "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae"
+    ],
+    "priority": "high",
+    "expected_improvement": "减少接触失败，保持受推恢复能力，并使右踝俯仰关节速度维持在 guardian 允许范围内。",
+    "regression_requirements": [
+      "static_standing",
+      "push_recovery",
+      "guardian"
+    ]
+  },
+  "explanation": "当前目标为监督停止，目标速度为零。缺陷报告依据所提供的试验摘要生成，供 Evolver 后续训练使用。"
+}

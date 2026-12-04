@@ -1,0 +1,149 @@
+{
+  "active_id": "9512440835f446d2ac262c575379e587",
+  "events": [
+    {
+      "id": 1,
+      "kind": "registered",
+      "payload": "{\"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"source\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/nb03-20261204T152921Z-c6eb03ec\"}",
+      "created": "2026-12-04T15:58:47.438741+00:00"
+    },
+    {
+      "id": 2,
+      "kind": "cycle_started",
+      "payload": "{\"cycle_id\": \"f7f25a714c604dccae080108bde10f59\", \"plan\": {\"schema_version\": \"standing-ppo-v1\", \"curriculum\": \"contact\", \"timesteps\": 32760, \"seed\": 20261204, \"envs\": 4, \"report\": {\"target\": \"standing_cerebellum\", \"problem\": \"8 recorded actor failures; first failure: guardian: joint velocity outside range: right_ankle_pitch_joint\", \"evidence\": [\"/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae\"], \"priority\": \"high\", \"expected_improvement\": \"reduce contact failures without losing push recovery\", \"regression_requirements\": [\"static_standing\", \"push_recovery\", \"guardian\"]}}, \"diagnosis\": \"local_evidence_extraction\"}",
+      "created": "2026-12-04T16:00:08.756353+00:00"
+    },
+    {
+      "id": 3,
+      "kind": "registered",
+      "payload": "{\"model_id\": \"c7771deb5fd7431593a8f31ae46f8cc0\", \"source\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/nb03-20261204T160008Z-db95e96a\"}",
+      "created": "2026-12-04T16:02:54.720804+00:00"
+    },
+    {
+      "id": 4,
+      "kind": "evaluated",
+      "payload": "{\"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"evaluation_id\": \"10eadfd1b9aa48b7854ee9259b0575e2\", \"passed\": true, \"reasons\": []}",
+      "created": "2026-12-04T16:08:25.055482+00:00"
+    },
+    {
+      "id": 5,
+      "kind": "activated",
+      "payload": "{\"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"previous\": null, \"evaluation_id\": \"10eadfd1b9aa48b7854ee9259b0575e2\"}",
+      "created": "2026-12-04T16:08:25.065248+00:00"
+    },
+    {
+      "id": 6,
+      "kind": "brain_reply",
+      "payload": "{\"request\": {\"instruction\": \"\\u8bf7\\u539f\\u5730\\u7ad9\\u7acb\\u4e24\\u79d2\\uff0c\\u7136\\u540e\\u7ed3\\u675f\\u672c\\u6b21\\u4efb\\u52a1\\u3002\", \"state\": {\"timestamp\": 0.0, \"orientation\": [1.0, 0.0, 0.0, 0.0], \"angular_velocity\": [0.0, 0.0, 0.0], \"linear_velocity\": [0.0, 0.0, 0.0], \"joint_position\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.2, 0.0, 1.28, 0.0, 0.0, 0.0, 0.2, -0.2, 0.0, 1.28, 0.0, 0.0, 0.0], \"joint_velocity\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], \"foot_contact\": {\"left\": true, \"right\": true}, \"base_height\": 0.79, \"terrain_normal\": [0.0, 0.0, 1.0], \"episode_id\": \"planning-b504b21c\"}, \"experiment_summary\": \"\"}, \"reply\": {\"goal\": {\"goal\": \"\\u539f\\u5730\\u7ad9\\u7acb\\u4e24\\u79d2\\uff0c\\u5230\\u65f6\\u7ed3\\u675f\\u672c\\u6b21\\u4efb\\u52a1\\u3002\", \"skill\": \"stand\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 2.0, \"intervention_level\": \"supervised\"}, \"defect\": null, \"explanation\": \"\\u5f53\\u524d\\u53cc\\u811a\\u5747\\u63a5\\u89e6\\u5730\\u9762\\uff0c\\u673a\\u4f53\\u7ebf\\u901f\\u5ea6\\u548c\\u89d2\\u901f\\u5ea6\\u5747\\u4e3a\\u96f6\\u3002\\u7ad9\\u7acb\\u6307\\u4ee4\\u7684\\u65f6\\u9650\\u4e3a\\u4e24\\u79d2\\u3002\"}}",
+      "created": "2026-12-04T16:12:16.205486+00:00"
+    },
+    {
+      "id": 7,
+      "kind": "task_completed",
+      "payload": "{\"goal\": {\"goal\": \"\\u539f\\u5730\\u7ad9\\u7acb\\u4e24\\u79d2\\uff0c\\u5230\\u65f6\\u7ed3\\u675f\\u672c\\u6b21\\u4efb\\u52a1\\u3002\", \"skill\": \"stand\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 2.0, \"intervention_level\": \"supervised\"}, \"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"episode\": \"/home/nuxusaurora/code/robot_aurora/data/episodes/20261204T161216Z-b7c69bfc99\"}",
+      "created": "2026-12-04T16:12:17.509402+00:00"
+    },
+    {
+      "id": 8,
+      "kind": "cycle_started",
+      "payload": "{\"cycle_id\": \"bf3008e264cb419b88359648a6bc8a98\", \"plan\": {\"schema_version\": \"standing-ppo-v1\", \"curriculum\": \"contact\", \"timesteps\": 32760, \"seed\": 20261205, \"envs\": 4, \"report\": {\"target\": \"standing_cerebellum\", \"problem\": \"\\u7ad9\\u7acb\\u5c0f\\u8111\\u7684\\u8bd5\\u9a8c\\u6458\\u8981\\u8bb0\\u5f55\\u4e86 8 \\u6b21 actor \\u5931\\u8d25\\u3002\\u9996\\u4e2a\\u5931\\u8d25\\u7531 guardian \\u62a5\\u544a\\uff0c\\u53f3\\u8e1d\\u4fef\\u4ef0\\u5173\\u8282 right_ankle_pitch_joint \\u7684\\u901f\\u5ea6\\u8d85\\u51fa\\u5141\\u8bb8\\u8303\\u56f4\\u3002\", \"evidence\": [\"/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae\"], \"priority\": \"high\", \"expected_improvement\": \"\\u51cf\\u5c11\\u63a5\\u89e6\\u5931\\u8d25\\uff0c\\u4fdd\\u6301\\u53d7\\u63a8\\u6062\\u590d\\u80fd\\u529b\\uff0c\\u5e76\\u4f7f\\u53f3\\u8e1d\\u4fef\\u4ef0\\u5173\\u8282\\u901f\\u5ea6\\u7ef4\\u6301\\u5728 guardian \\u5141\\u8bb8\\u8303\\u56f4\\u5185\\u3002\", \"regression_requirements\": [\"static_standing\", \"push_recovery\", \"guardian\"]}}, \"diagnosis\": \"brain_report\", \"planner\": \"codex\"}",
+      "created": "2026-12-04T16:12:19.525337+00:00"
+    },
+    {
+      "id": 9,
+      "kind": "registered",
+      "payload": "{\"model_id\": \"7326e9067f5d441a896f43194f3fc4ea\", \"source\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/nb03-20261204T161219Z-f1116532\"}",
+      "created": "2026-12-04T16:13:37.846685+00:00"
+    },
+    {
+      "id": 10,
+      "kind": "cycle_interrupted",
+      "payload": "{\"cycle_id\": \"f7f25a714c604dccae080108bde10f59\", \"reason\": \"process ended before complete evaluation; retained partial raw evidence; model remains unaccepted\", \"reevaluating_model_id\": \"c7771deb5fd7431593a8f31ae46f8cc0\"}",
+      "created": "2026-12-04T16:14:14.843801+00:00"
+    },
+    {
+      "id": 11,
+      "kind": "brain_reply",
+      "payload": "{\"request\": {\"instruction\": \"\\u5411\\u524d\\u8d70\\u4e24\\u7c73\\uff0c\\u518d\\u8f6c\\u8eab\\u8d70\\u4e0a\\u53f0\\u9636\\u3002\", \"state\": {\"timestamp\": 0.0, \"orientation\": [1.0, 0.0, 0.0, 0.0], \"angular_velocity\": [0.0, 0.0, 0.0], \"linear_velocity\": [0.0, 0.0, 0.0], \"joint_position\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.2, 0.0, 1.28, 0.0, 0.0, 0.0, 0.2, -0.2, 0.0, 1.28, 0.0, 0.0, 0.0], \"joint_velocity\": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], \"foot_contact\": {\"left\": true, \"right\": true}, \"base_height\": 0.79, \"terrain_normal\": [0.0, 0.0, 1.0], \"episode_id\": \"planning-4da7d546\"}, \"experiment_summary\": \"\"}, \"reply\": {\"goal\": {\"goal\": \"\\u505c\\u6b62\\u5e76\\u4fdd\\u6301\\u96f6\\u76ee\\u6807\\u901f\\u5ea6\", \"skill\": \"stop\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 1.0, \"intervention_level\": \"supervised\"}, \"defect\": null, \"explanation\": \"\\u524d\\u8fdb\\u4e24\\u7c73\\u3001\\u8f6c\\u8eab\\u548c\\u4e0a\\u53f0\\u9636\\u5747\\u8d85\\u51fa\\u5df2\\u9a8c\\u8bc1\\u7684\\u52a8\\u4f5c\\u8303\\u56f4\\uff0c\\u56e0\\u6b64\\u9009\\u62e9\\u505c\\u6b62\\u3002\"}}",
+      "created": "2026-12-04T16:16:24.947442+00:00"
+    },
+    {
+      "id": 12,
+      "kind": "evaluated",
+      "payload": "{\"model_id\": \"7326e9067f5d441a896f43194f3fc4ea\", \"evaluation_id\": \"5e77ec94a8294853802b83b7c8ddbf0b\", \"passed\": false, \"reasons\": [\"heldout/backward: tilt regression\"]}",
+      "created": "2026-12-04T16:28:16.759774+00:00"
+    },
+    {
+      "id": 13,
+      "kind": "cycle_completed",
+      "payload": "{\"cycle_id\": \"bf3008e264cb419b88359648a6bc8a98\", \"candidate\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/nb03-20261204T161219Z-f1116532\", \"model_id\": \"7326e9067f5d441a896f43194f3fc4ea\", \"evaluation_id\": \"5e77ec94a8294853802b83b7c8ddbf0b\", \"passed\": false, \"decision\": \"/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb07/5e77ec94a8294853802b83b7c8ddbf0b/decision.json\", \"active_id\": \"3a4cc10c1934452589c471594fb3a1bc\"}",
+      "created": "2026-12-04T16:28:16.764814+00:00"
+    },
+    {
+      "id": 14,
+      "kind": "registered",
+      "payload": "{\"model_id\": \"9512440835f446d2ac262c575379e587\", \"source\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/blend-20261204T163005Z-8ebedd3b\"}",
+      "created": "2026-12-04T16:30:05.514775+00:00"
+    },
+    {
+      "id": 15,
+      "kind": "recombined",
+      "payload": "{\"parent_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"model_id\": \"9512440835f446d2ac262c575379e587\", \"fraction\": 0.2, \"challenger\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/nb03-20261204T161219Z-f1116532\", \"candidate\": \"/home/nuxusaurora/code/robot_aurora/evolution/candidates/blend-20261204T163005Z-8ebedd3b\"}",
+      "created": "2026-12-04T16:30:05.517806+00:00"
+    },
+    {
+      "id": 16,
+      "kind": "evaluated",
+      "payload": "{\"model_id\": \"c7771deb5fd7431593a8f31ae46f8cc0\", \"evaluation_id\": \"c268443ca997495fae09e50bd54fc0dc\", \"passed\": false, \"reasons\": [\"fixed/backward: tilt regression\", \"fixed/backward: recovery time regression\", \"heldout/static: tilt regression\", \"heldout/backward: tilt regression\"]}",
+      "created": "2026-12-04T16:33:00.235732+00:00"
+    },
+    {
+      "id": 17,
+      "kind": "cycle_completed",
+      "payload": "{\"cycle_id\": \"f7f25a714c604dccae080108bde10f59\", \"recovered_after_interruption\": true, \"model_id\": \"c7771deb5fd7431593a8f31ae46f8cc0\", \"evaluation_id\": \"c268443ca997495fae09e50bd54fc0dc\", \"passed\": false, \"active_id\": \"3a4cc10c1934452589c471594fb3a1bc\"}",
+      "created": "2026-12-04T16:33:24.466276+00:00"
+    },
+    {
+      "id": 18,
+      "kind": "evaluated",
+      "payload": "{\"model_id\": \"9512440835f446d2ac262c575379e587\", \"evaluation_id\": \"432365c5414c49b79fa4277459f9d237\", \"passed\": true, \"reasons\": []}",
+      "created": "2026-12-04T16:41:57.104597+00:00"
+    },
+    {
+      "id": 19,
+      "kind": "activated",
+      "payload": "{\"model_id\": \"9512440835f446d2ac262c575379e587\", \"previous\": \"3a4cc10c1934452589c471594fb3a1bc\", \"evaluation_id\": \"432365c5414c49b79fa4277459f9d237\"}",
+      "created": "2026-12-04T16:41:57.129447+00:00"
+    },
+    {
+      "id": 20,
+      "kind": "task_completed",
+      "payload": "{\"goal\": {\"goal\": \"\\u9a8c\\u6536\\u7ad9\\u7acb\\u4e0e\\u6a21\\u578b\\u56de\\u6eda\", \"skill\": \"stand\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 30.0, \"intervention_level\": \"supervised\"}, \"model_id\": \"9512440835f446d2ac262c575379e587\", \"episode\": \"/home/nuxusaurora/code/robot_aurora/data/episodes/20261204T164241Z-1f035220cc\"}",
+      "created": "2026-12-04T16:42:51.783576+00:00"
+    },
+    {
+      "id": 21,
+      "kind": "rollback",
+      "payload": "{\"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"previous\": \"9512440835f446d2ac262c575379e587\"}",
+      "created": "2026-12-04T16:42:51.792281+00:00"
+    },
+    {
+      "id": 22,
+      "kind": "task_completed",
+      "payload": "{\"goal\": {\"goal\": \"\\u9a8c\\u6536\\u7ad9\\u7acb\\u4e0e\\u6a21\\u578b\\u56de\\u6eda\", \"skill\": \"stand\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 30.0, \"intervention_level\": \"supervised\"}, \"model_id\": \"3a4cc10c1934452589c471594fb3a1bc\", \"episode\": \"/home/nuxusaurora/code/robot_aurora/data/episodes/20261204T164251Z-28a04a78b1\"}",
+      "created": "2026-12-04T16:43:00.009286+00:00"
+    },
+    {
+      "id": 23,
+      "kind": "rollback",
+      "payload": "{\"model_id\": \"9512440835f446d2ac262c575379e587\", \"previous\": \"3a4cc10c1934452589c471594fb3a1bc\"}",
+      "created": "2026-12-04T16:43:00.017891+00:00"
+    },
+    {
+      "id": 24,
+      "kind": "task_completed",
+      "payload": "{\"goal\": {\"goal\": \"\\u9a8c\\u6536\\u7ad9\\u7acb\\u4e0e\\u6a21\\u578b\\u56de\\u6eda\", \"skill\": \"stand\", \"target_velocity\": [0.0, 0.0, 0.0], \"max_duration\": 30.0, \"intervention_level\": \"supervised\"}, \"model_id\": \"9512440835f446d2ac262c575379e587\", \"episode\": \"/home/nuxusaurora/code/robot_aurora/data/episodes/20261204T164300Z-4f4b3e512a\"}",
+      "created": "2026-12-04T16:43:07.899896+00:00"
+    }
+  ]
+}

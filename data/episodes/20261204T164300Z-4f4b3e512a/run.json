@@ -1,0 +1,454 @@
+{
+  "episode_id": "20261204T164300Z-4f4b3e512a",
+  "started_utc": "2026-12-04T16:43:00.021077+00:00",
+  "settings": {
+    "steps": 15000,
+    "log_every": 10,
+    "lift_m": 0.0,
+    "viewer": false,
+    "commands": [
+      {
+        "step": 0,
+        "command": {
+          "action": "stand",
+          "parameters": {
+            "timeout_steps": 15000
+          },
+          "sequence_id": 1
+        }
+      }
+    ],
+    "actor": "/home/nuxusaurora/code/robot_aurora/data/memory/models/9512440835f446d2ac262c575379e587/actor.pt"
+  },
+  "python": "3.11.16",
+  "mujoco": "4.1.0",
+  "packages": {
+    "cloudpickle": "3.1.3",
+    "PyOpenGL": "3.1.10",
+    "glfw": "2.11.0",
+    "Jinja2": "3.1.6",
+    "sympy": "1.14.0",
+    "networkx": "3.6.1",
+    "annotated-types": "0.8.0",
+    "MarkupSafe": "3.0.4",
+    "typing_extensions": "4.16.0",
+    "stable_baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "setuptools": "84.2.1",
+    "filelock": "4.3.2",
+    "mujoco-core": "4.1.0",
+    "Farama-Notifications": "0.0.6",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "torch": "2.15.0+cpu",
+    "mpmath": "1.3.0",
+    "numpy": "2.4.6",
+    "fsspec": "2026.9.0",
+    "typing-inspection": "0.4.5"
+  },
+  "samples": 1501,
+  "viewer_syncs": 0,
+  "control_targets_unchanged": false,
+  "status": "completed",
+  "control_events": [
+    {
+      "step": 0,
+      "action": "stand",
+      "sequence_id": 1,
+      "deadline_step": 15000,
+      "stop_reason": null,
+      "actuation_enabled": true,
+      "max_abs_actuator_torque_nm": 0.0
+    }
+  ],
+  "model": {
+    "scene": "unitree_g1/scene.xml",
+    "menagerie_revision": "98a70c569c4c1b6da467a20012f766ee1f8dc521",
+    "source_manifest_sha256": "109e9306d4aed8556e766c515eb9011d43dee460376e6a1d7bf47da72021bcd1",
+    "nq": 36,
+    "nv": 35,
+    "nu": 29,
+    "njnt": 30,
+    "nsensor": 4,
+    "timestep_s": 0.002,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "joints_in_log_order": [
+      {
+        "name": "left_hip_pitch_joint",
+        "actuator": "left_hip_pitch_joint",
+        "qpos_index": 7,
+        "qvel_index": 6,
+        "range_rad": [
+          -2.5307,
+          2.8798
+        ]
+      },
+      {
+        "name": "left_hip_roll_joint",
+        "actuator": "left_hip_roll_joint",
+        "qpos_index": 8,
+        "qvel_index": 7,
+        "range_rad": [
+          -0.5236,
+          2.9671
+        ]
+      },
+      {
+        "name": "left_hip_yaw_joint",
+        "actuator": "left_hip_yaw_joint",
+        "qpos_index": 9,
+        "qvel_index": 8,
+        "range_rad": [
+          -2.7576,
+          2.7576
+        ]
+      },
+      {
+        "name": "left_knee_joint",
+        "actuator": "left_knee_joint",
+        "qpos_index": 10,
+        "qvel_index": 9,
+        "range_rad": [
+          -0.087267,
+          2.8798
+        ]
+      },
+      {
+        "name": "left_ankle_pitch_joint",
+        "actuator": "left_ankle_pitch_joint",
+        "qpos_index": 11,
+        "qvel_index": 10,
+        "range_rad": [
+          -0.87267,
+          0.5236
+        ]
+      },
+      {
+        "name": "left_ankle_roll_joint",
+        "actuator": "left_ankle_roll_joint",
+        "qpos_index": 12,
+        "qvel_index": 11,
+        "range_rad": [
+          -0.2618,
+          0.2618
+        ]
+      },
+      {
+        "name": "right_hip_pitch_joint",
+        "actuator": "right_hip_pitch_joint",
+        "qpos_index": 13,
+        "qvel_index": 12,
+        "range_rad": [
+          -2.5307,
+          2.8798
+        ]
+      },
+      {
+        "name": "right_hip_roll_joint",
+        "actuator": "right_hip_roll_joint",
+        "qpos_index": 14,
+        "qvel_index": 13,
+        "range_rad": [
+          -2.9671,
+          0.5236
+        ]
+      },
+      {
+        "name": "right_hip_yaw_joint",
+        "actuator": "right_hip_yaw_joint",
+        "qpos_index": 15,
+        "qvel_index": 14,
+        "range_rad": [
+          -2.7576,
+          2.7576
+        ]
+      },
+      {
+        "name": "right_knee_joint",
+        "actuator": "right_knee_joint",
+        "qpos_index": 16,
+        "qvel_index": 15,
+        "range_rad": [
+          -0.087267,
+          2.8798
+        ]
+      },
+      {
+        "name": "right_ankle_pitch_joint",
+        "actuator": "right_ankle_pitch_joint",
+        "qpos_index": 17,
+        "qvel_index": 16,
+        "range_rad": [
+          -0.87267,
+          0.5236
+        ]
+      },
+      {
+        "name": "right_ankle_roll_joint",
+        "actuator": "right_ankle_roll_joint",
+        "qpos_index": 18,
+        "qvel_index": 17,
+        "range_rad": [
+          -0.2618,
+          0.2618
+        ]
+      },
+      {
+        "name": "waist_yaw_joint",
+        "actuator": "waist_yaw_joint",
+        "qpos_index": 19,
+        "qvel_index": 18,
+        "range_rad": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "waist_roll_joint",
+        "actuator": "waist_roll_joint",
+        "qpos_index": 20,
+        "qvel_index": 19,
+        "range_rad": [
+          -0.52,
+          0.52
+        ]
+      },
+      {
+        "name": "waist_pitch_joint",
+        "actuator": "waist_pitch_joint",
+        "qpos_index": 21,
+        "qvel_index": 20,
+        "range_rad": [
+          -0.52,
+          0.52
+        ]
+      },
+      {
+        "name": "left_shoulder_pitch_joint",
+        "actuator": "left_shoulder_pitch_joint",
+        "qpos_index": 22,
+        "qvel_index": 21,
+        "range_rad": [
+          -3.0892,
+          2.6704
+        ]
+      },
+      {
+        "name": "left_shoulder_roll_joint",
+        "actuator": "left_shoulder_roll_joint",
+        "qpos_index": 23,
+        "qvel_index": 22,
+        "range_rad": [
+          -1.5882,
+          2.2515
+        ]
+      },
+      {
+        "name": "left_shoulder_yaw_joint",
+        "actuator": "left_shoulder_yaw_joint",
+        "qpos_index": 24,
+        "qvel_index": 23,
+        "range_rad": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "left_elbow_joint",
+        "actuator": "left_elbow_joint",
+        "qpos_index": 25,
+        "qvel_index": 24,
+        "range_rad": [
+          -1.0472,
+          2.0944
+        ]
+      },
+      {
+        "name": "left_wrist_roll_joint",
+        "actuator": "left_wrist_roll_joint",
+        "qpos_index": 26,
+        "qvel_index": 25,
+        "range_rad": [
+          -1.97222,
+          1.97222
+        ]
+      },
+      {
+        "name": "left_wrist_pitch_joint",
+        "actuator": "left_wrist_pitch_joint",
+        "qpos_index": 27,
+        "qvel_index": 26,
+        "range_rad": [
+          -1.61443,
+          1.61443
+        ]
+      },
+      {
+        "name": "left_wrist_yaw_joint",
+        "actuator": "left_wrist_yaw_joint",
+        "qpos_index": 28,
+        "qvel_index": 27,
+        "range_rad": [
+          -1.61443,
+          1.61443
+        ]
+      },
+      {
+        "name": "right_shoulder_pitch_joint",
+        "actuator": "right_shoulder_pitch_joint",
+        "qpos_index": 29,
+        "qvel_index": 28,
+        "range_rad": [
+          -3.0892,
+          2.6704
+        ]
+      },
+      {
+        "name": "right_shoulder_roll_joint",
+        "actuator": "right_shoulder_roll_joint",
+        "qpos_index": 30,
+        "qvel_index": 29,
+        "range_rad": [
+          -2.2515,
+          1.5882
+        ]
+      },
+      {
+        "name": "right_shoulder_yaw_joint",
+        "actuator": "right_shoulder_yaw_joint",
+        "qpos_index": 31,
+        "qvel_index": 30,
+        "range_rad": [
+          -2.618,
+          2.618
+        ]
+      },
+      {
+        "name": "right_elbow_joint",
+        "actuator": "right_elbow_joint",
+        "qpos_index": 32,
+        "qvel_index": 31,
+        "range_rad": [
+          -1.0472,
+          2.0944
+        ]
+      },
+      {
+        "name": "right_wrist_roll_joint",
+        "actuator": "right_wrist_roll_joint",
+        "qpos_index": 33,
+        "qvel_index": 32,
+        "range_rad": [
+          -1.97222,
+          1.97222
+        ]
+      },
+      {
+        "name": "right_wrist_pitch_joint",
+        "actuator": "right_wrist_pitch_joint",
+        "qpos_index": 34,
+        "qvel_index": 33,
+        "range_rad": [
+          -1.61443,
+          1.61443
+        ]
+      },
+      {
+        "name": "right_wrist_yaw_joint",
+        "actuator": "right_wrist_yaw_joint",
+        "qpos_index": 35,
+        "qvel_index": 34,
+        "range_rad": [
+          -1.61443,
+          1.61443
+        ]
+      }
+    ],
+    "sensor_names": [
+      "imu-torso-angular-velocity",
+      "imu-torso-linear-acceleration",
+      "imu-pelvis-angular-velocity",
+      "imu-pelvis-linear-acceleration"
+    ],
+    "floor_geom_id": 0,
+    "foot_geom_ids": {
+      "left": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "right": [
+        30,
+        31,
+        32,
+        33
+      ]
+    },
+    "foot_contact_threshold_n": 1e-06,
+    "initial_keyframe": "stand",
+    "keyframe_ctrl_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.2,
+      0.0,
+      1.28,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      -0.2,
+      0.0,
+      1.28,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "actor": {
+    "sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+    "inference_calls": 1500,
+    "max_abs_offset_rad": 0.008391657471656799
+  },
+  "last_sample_step": 15000,
+  "stepping_wall_s": 7.7355989159987075,
+  "steps_completed": 15000,
+  "simulation_time_s": 29.99999999999425,
+  "control": {
+    "action": "stand",
+    "sequence_id": 1,
+    "deadline_step": 15000,
+    "stop_reason": null,
+    "actuation_enabled": true,
+    "max_abs_actuator_torque_nm": 2.042963074954585
+  },
+  "warning_counts": {
+    "mjWARN_INERTIA": 0,
+    "mjWARN_CONTACTFULL": 0,
+    "mjWARN_CNSTRFULL": 0,
+    "mjWARN_BADQPOS": 0,
+    "mjWARN_BADQVEL": 0,
+    "mjWARN_BADQACC": 0,
+    "mjWARN_BADCTRL": 0
+  },
+  "states_sha256": "943c29fb05928e95dfac6ca0582ebc6ed8a66478f989798b7103e868e2e4e1d9",
+  "finished_utc": "2026-12-04T16:43:07.890446+00:00"
+}

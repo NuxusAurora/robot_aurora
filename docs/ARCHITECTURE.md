@@ -39,3 +39,15 @@ Gymnasium 每个决策推进 10 个受保护的物理步。观测噪声只加到
 当前坐标和协议对应官方常规 G1 平地场景。模型的网格、XML、许可证和校验清单位于同一目录。[模型出处与 SHA-256 清单](../assets/robots/unitree_g1/SOURCE.json)
 
 NB-02 在 `run.json` 中保存输入动作表、接令记录 `control_events` 和最终控制状态 `control`。其中 `steps_completed` 表示已经积分的步数，`last_sample_step` 表示最后通过检查并写入日志的观测步号。如果积分后的反馈触发否决，日志保留上一个通过检查的观测。
+
+## NB-04 隔离认知边界
+
+`apps/brain_service` 只读取统一状态及摘要，输出 `core/interfaces/brain.py` 的目标和缺陷报告。`apps/runtime/goals.py` 将已校验目标编译为既有固定动作。Brain 不参与物理步循环；断网不影响本地执行。真实 Astra 部署尚待配置与验收，见 [Brain 协议](BRAIN_PROTOCOL.md)。
+
+## NB-05 至 NB-07 进化与版本闭环
+
+`apps/evolution_service` 接收 Brain 的严格缺陷报告，独立规划一个受预算限制的 PPO 实验。`evolution/experiments` 提供课程/种子变异接口。训练仍使用 NB-03 的真实神经网络、物理环境和 Guardian。
+
+`core/memory` 保存模型快照、SQLite 事件、正式版本指针和调用预算。`core/evaluator` 独立执行固定/保留试验及旧版本回归，决定通过或淘汰。激活以事务检查当前正式基线是否仍匹配评估；版本切换只在任务之间发生。`scripts/run_robot.py` 在物理循环开始前调用 Sol，`apps/runtime/tasks.py` 只执行严格目标和已接受的模型快照。[模块契约](MODULE_CONTRACTS.md) · [进化协议](EVOLUTION_PROTOCOL.md)
+
+目前只实现原站立协议，没有改变四踝输出为全身步态，也没有扩大 Guardian 安全边界。行走、转向与复杂地形仍需独立阶段设计与验收。

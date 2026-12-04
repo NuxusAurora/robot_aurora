@@ -4,3 +4,7 @@ __pycache__/
 .env
 MUJOCO_LOG.TXT
 evolution/candidates/.nb03-*/
+
+# Runtime database and duplicate immutable snapshots stay local.
+data/memory/
+evolution/candidates/.blend-*/

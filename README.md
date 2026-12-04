@@ -1,5 +1,45 @@
 # NeuroBot v0.2
 
+目前可运行的范围是 **G1 平地站立与受推恢复、Codex/Sol 任务规划、PPO 候选训练、独立评估与版本回滚**。行走、转向、坡地和台阶尚未实现，不能将本工程标为完整人形机器人项目。用户已指定认知后端使用本机 Codex 的 GPT-6.2 Sol。
+
+## 自然语言运行与版本管理
+
+```bash
+# 使用 configs/brain.json 中已登录的本机 Codex，规划一次任务后执行
+.venv/bin/python scripts/run_robot.py "请原地站立两秒" --viewer
+# 不调用 Sol，直接执行受限 JSON 目标
+.venv/bin/python scripts/run_task.py configs/stand_goal.json
+# 查看版本历史、项目侧 Sol 调用计数，或恢复上一接受版本
+.venv/bin/python scripts/model_registry.py status
+.venv/bin/python scripts/model_registry.py usage
+.venv/bin/python scripts/model_registry.py rollback
+```
+
+首次在新机器上使用时，需在 `configs/brain.json` 设置已登录的 Codex 可执行文件路径和可用模型。该文件不含密钥。每个 UTC 日 Brain/Evolver 合计最多 12 次调用；本地 PPO、仿真、推理和评估不消耗 Sol 额度。当前开发对话不受这个项目内上限控制。网络不可用、输出非法或预算用完时，Brain 返回安全停止目标。
+
+新注册表没有正式模型时，先独立验收一个已有候选。下列命令执行两组各 125 对完整物理试验，耗时取决于 CPU。只有通过才激活，旧文件始终保留。
+
+```bash
+.venv/bin/python scripts/evaluate_candidate.py \
+  evolution/candidates/nb03-20261204T152921Z-c6eb03ec --workers 8 --activate
+```
+
+## 训练和进化闭环
+
+```bash
+# Sol 分析真实失败证据，输出 defect.json 路径
+.venv/bin/python scripts/diagnose_experiment.py \
+  artifacts/reports/nb03/trials-20261204T151711Z-2adfe875
+# 将上一条输出的路径填入：独立 Sol Evolver 规划 -> PPO -> Evaluator -> 合格后切换
+.venv/bin/python scripts/run_evolution.py --defect /path/to/defect.json \
+  --timesteps 32760 --envs 4 --workers 8 --activate
+```
+
+也可使用 `--failed-trials <目录> --planner local` 完全离线执行确定性证据提取和课程规划。它不冒充大模型分析。每次都产生新候选和评估目录；失败模型留存但不能激活。`--model-id <登记编号>` 可重新评估已有快照。评估拒绝时 CLI 退出码为 2，执行异常为非零，不能把退出码 2 当作训练成功晋级。
+
+[模块契约](docs/MODULE_CONTRACTS.md) · [Brain 配置与限额](docs/BRAIN_PROTOCOL.md) · [进化协议和验收范围](docs/EVOLUTION_PROTOCOL.md)
+
+
 NeuroBot 在 Ubuntu 本地运行 Unitree G1 的 MuJoCo 仿真。NB-01 建立了桌面 Viewer 和关节、IMU、足底载荷遥测。第 3 步 NB-02 增加了固定动作 `stand`、`stop`、`emergency_stop`，每个物理步由 Guardian 检查后执行。[NB-01 测试报告](docs/NB01_REPORT.md) · [NB-02 验收报告](docs/NB02_REPORT.md)
 
 第 4 步 NB-03 提供了经过 PPO 训练的站立小脑。站立时，PyTorch 网络每 20 ms 为左右踝各输出俯仰和侧倾修正。第三轮候选在 100 个预留仿真初态全部站满 30 秒，保护停机 0 次。25 次受推试验全部恢复，零修正对照恢复 20 次。三轮候选均保存在独立目录。[NB-03 实验报告](docs/NB03_REPORT.md)
@@ -62,3 +102,12 @@ NB01_TEST_VIEWER=1 .venv/bin/python -m unittest discover -s tests -v
 - [架构与状态协议](docs/ARCHITECTURE.md)
 - [安全边界](docs/SAFETY_POLICY.md)
 - [阶段实施记录](docs/IMPLEMENTATION_AUDIT.md)
+
+PPO 候选退化时，可以生成幅度较小的神经权重重组候选再独立评估。以下操作需要已有正式父版本，仍不会覆盖任何旧权重：
+
+```bash
+.venv/bin/python scripts/recombine_candidate.py /path/to/challenger_directory \
+  --fraction 0.2 --workers 8 --activate
+```
+
+[本轮站立版闭环报告](docs/NB07_REPORT.md) · [尚未完成的目标](docs/REMAINING_WORK.md) · [踏步接口设计提案（未实施）](docs/LOCOMOTION_PROPOSAL.md)

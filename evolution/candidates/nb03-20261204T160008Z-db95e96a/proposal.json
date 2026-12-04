@@ -1,0 +1,21 @@
+{
+  "schema_version": "standing-ppo-v1",
+  "curriculum": "contact",
+  "timesteps": 32760,
+  "seed": 20261204,
+  "envs": 4,
+  "report": {
+    "target": "standing_cerebellum",
+    "problem": "8 recorded actor failures; first failure: guardian: joint velocity outside range: right_ankle_pitch_joint",
+    "evidence": [
+      "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae"
+    ],
+    "priority": "high",
+    "expected_improvement": "reduce contact failures without losing push recovery",
+    "regression_requirements": [
+      "static_standing",
+      "push_recovery",
+      "guardian"
+    ]
+  }
+}

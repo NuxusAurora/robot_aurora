@@ -1,0 +1,21 @@
+{
+  "backend": "codex-cli",
+  "version": "0.166.0",
+  "requested_model": "gpt-6-astra",
+  "reply": {
+    "goal": {
+      "goal": "原地站立两秒，保持零目标速度。",
+      "skill": "stand",
+      "target_velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_duration": 2.0,
+      "intervention_level": "supervised"
+    },
+    "defect": null,
+    "explanation": "请求属于已验证的站立能力；无实验结果支持缺陷报告。"
+  },
+  "online_success": true
+}

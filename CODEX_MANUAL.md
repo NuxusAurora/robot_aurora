@@ -1,9 +1,11 @@
+当前部署说明：用户已批准使用本机 Codex 的 GPT-6.2 Sol 承担 Brain 与 Evolver 推理。以下 Astra 选型保留为原始设计记录；职责和权限边界不变。
+
 版本：0.2
-项目状态：待实施
+项目状态：分阶段实施；当前验收范围见 docs/IMPLEMENTATION_AUDIT.md
 开发环境：Ubuntu 原生系统
 仿真引擎：MuJoCo
 机器人：Unitree G1 双足人形机器人
-大脑：Astra
+大脑：Codex CLI / GPT-6.2 Sol（用户指定，2026-12-04）
 小脑：纯神经网络
 脊髓：固定程序
 进化者：大模型 + 自动化进化算法

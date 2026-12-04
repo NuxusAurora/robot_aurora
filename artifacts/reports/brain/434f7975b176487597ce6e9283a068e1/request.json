@@ -1,0 +1,96 @@
+{
+  "instruction": "分析已校验的失败证据，生成非空能力缺陷报告供 Evolver 训练站立小脑。保留证据引用和全部回归要求。停止当前任务；不要声称已完成训练或修复。",
+  "state": {
+    "timestamp": 0.0,
+    "orientation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "angular_velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "linear_velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_position": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      0.2,
+      0.0,
+      1.28,
+      0.0,
+      0.0,
+      0.0,
+      0.2,
+      -0.2,
+      0.0,
+      1.28,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_velocity": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "foot_contact": {
+      "left": true,
+      "right": true
+    },
+    "base_height": 0.79,
+    "terrain_normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "episode_id": "diagnosis"
+  },
+  "experiment_summary": "{\"target\":\"standing_cerebellum\",\"problem\":\"8 recorded actor failures; first failure: guardian: joint velocity outside range: right_ankle_pitch_joint\",\"evidence\":[\"/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb03/trials-20261204T151711Z-2adfe875/trials.jsonl#seed=10025;sha256=0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae\"],\"priority\":\"high\",\"expected_improvement\":\"reduce contact failures without losing push recovery\",\"regression_requirements\":[\"static_standing\",\"push_recovery\",\"guardian\"]}"
+}

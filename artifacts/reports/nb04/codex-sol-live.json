@@ -1,0 +1,21 @@
+{
+  "backend": "codex-cli",
+  "version": "0.166.0",
+  "requested_model": "gpt-6.2-sol",
+  "reply": {
+    "goal": {
+      "goal": "原地站立两秒，保持零目标速度。",
+      "skill": "stand",
+      "target_velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_duration": 2.0,
+      "intervention_level": "supervised"
+    },
+    "defect": null,
+    "explanation": "当前双脚均接触地面，线速度和角速度均为零，符合原地站立的指令。"
+  },
+  "online_success": true
+}

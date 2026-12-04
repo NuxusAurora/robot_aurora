@@ -1,0 +1,45 @@
+[
+  {
+    "model_id": "3a4cc10c1934452589c471594fb3a1bc",
+    "passed": true,
+    "reasons": [],
+    "decision": "artifacts/reports/nb06/10eadfd1b9aa48b7854ee9259b0575e2/decision.json",
+    "static_completed": 200,
+    "push_recovered": 50,
+    "guardian_stops": 0
+  },
+  {
+    "model_id": "c7771deb5fd7431593a8f31ae46f8cc0",
+    "passed": false,
+    "reasons": [
+      "fixed/backward: tilt regression",
+      "fixed/backward: recovery time regression",
+      "heldout/static: tilt regression",
+      "heldout/backward: tilt regression"
+    ],
+    "decision": "artifacts/reports/nb07/c268443ca997495fae09e50bd54fc0dc/decision.json",
+    "static_completed": 200,
+    "push_recovered": 50,
+    "guardian_stops": 0
+  },
+  {
+    "model_id": "7326e9067f5d441a896f43194f3fc4ea",
+    "passed": false,
+    "reasons": [
+      "heldout/backward: tilt regression"
+    ],
+    "decision": "artifacts/reports/nb07/5e77ec94a8294853802b83b7c8ddbf0b/decision.json",
+    "static_completed": 200,
+    "push_recovered": 50,
+    "guardian_stops": 0
+  },
+  {
+    "model_id": "9512440835f446d2ac262c575379e587",
+    "passed": true,
+    "reasons": [],
+    "decision": "artifacts/reports/nb07/432365c5414c49b79fa4277459f9d237/decision.json",
+    "static_completed": 200,
+    "push_recovered": 50,
+    "guardian_stops": 0
+  }
+]

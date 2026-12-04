@@ -1,0 +1,9 @@
+Episode directory: /home/nuxusaurora/code/robot_aurora/data/episodes/20261204T142210Z-75dd6eea01
+Mapped native window 25165835, captured 2133x1333
+completed: 4000 steps, 401 samples
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/tests/capture_viewer.py", line 78, in <module>
+    main()
+  File "/home/nuxusaurora/code/robot_aurora/tests/capture_viewer.py", line 63, in main
+    raise RuntimeError(f"viewer process exited {proc.returncode}")
+RuntimeError: viewer process exited -11

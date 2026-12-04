@@ -1,0 +1,54 @@
+[
+  {
+    "case": "双脚着地",
+    "initial_lift_m": 0.0,
+    "initial_roll_rad": 0.0,
+    "foot_contact": {
+      "left": true,
+      "right": true
+    },
+    "foot_normal_force_n": {
+      "left": 235.613802775761,
+      "right": 235.5099467472349
+    }
+  },
+  {
+    "case": "双脚离地",
+    "initial_lift_m": 0.1,
+    "initial_roll_rad": 0.0,
+    "foot_contact": {
+      "left": false,
+      "right": false
+    },
+    "foot_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    }
+  },
+  {
+    "case": "仅左脚",
+    "initial_lift_m": 0.0,
+    "initial_roll_rad": -0.13,
+    "foot_contact": {
+      "left": true,
+      "right": false
+    },
+    "foot_normal_force_n": {
+      "left": 509.4869722496113,
+      "right": 0.0
+    }
+  },
+  {
+    "case": "仅右脚",
+    "initial_lift_m": 0.0,
+    "initial_roll_rad": 0.13,
+    "foot_contact": {
+      "left": false,
+      "right": true
+    },
+    "foot_normal_force_n": {
+      "left": 0.0,
+      "right": 509.6989161176878
+    }
+  }
+]

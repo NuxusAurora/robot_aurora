@@ -1,0 +1,173 @@
+"""Run one NB-01 episode and persist its validated observations."""
+
+import argparse
+import hashlib
+import json
+import sys
+import threading
+import time
+from contextlib import contextmanager, nullcontext
+from datetime import datetime, timezone
+from importlib.metadata import distributions
+from pathlib import Path
+from uuid import uuid4
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import mujoco
+import numpy as np
+from pydantic import PositiveInt, ValidationError
+
+from core.interfaces.robot_state import Nonnegative, Record
+from simulation.mujoco_env import MujocoEnv
+from simulation.robot import ASSET_DIR
+from simulation.sensors import CONTACT_THRESHOLD_N
+
+EPISODES = Path(__file__).resolve().parents[1] / "data" / "episodes"
+
+
+class RunSettings(Record):
+    steps: PositiveInt = 1500
+    log_every: PositiveInt = 10
+    lift_m: Nonnegative = 0.0
+    viewer: bool = False
+
+
+@contextmanager
+def native_viewer(env: MujocoEnv):
+    import glfw
+    from mujoco.viewer import launch_passive
+
+    # In the pinned Linux binding, a GLFW startup error on the daemon thread
+    # would leave launch_passive waiting for a handle that never arrives.
+    if not glfw.init():
+        raise RuntimeError("GLFW could not open the desktop display")
+    existing = set(threading.enumerate())
+    handle = launch_passive(env.model, env.data, show_left_ui=False, show_right_ui=False)
+    # MuJoCo 4.1.0 returns a Handle without a join method. close() only requests
+    # exit: the worker must finish destroying its window before Python finalizes GLFW.
+    workers = [t for t in threading.enumerate()
+               if t not in existing and t.name.endswith("(_launch_internal)")]
+    try:
+        if len(workers) != 1:
+            raise RuntimeError("could not identify the pinned MuJoCo viewer thread")
+        yield handle
+    finally:
+        handle.close()
+        for worker in workers:
+            worker.join(timeout=10)
+            if worker.is_alive():
+                raise RuntimeError("MuJoCo viewer did not finish closing")
+
+
+def model_metadata(env: MujocoEnv) -> dict:
+    m, robot = env.model, env.robot
+    manifest = (ASSET_DIR / "SOURCE.json").read_bytes()
+    return {
+        "scene": "unitree_g1/scene.xml", "menagerie_revision": json.loads(manifest)["revision"],
+        "source_manifest_sha256": hashlib.sha256(manifest).hexdigest(),
+        "nq": m.nq, "nv": m.nv, "nu": m.nu, "njnt": m.njnt, "nsensor": m.nsensor,
+        "timestep_s": m.opt.timestep, "gravity_m_s2": m.opt.gravity.tolist(),
+        "joints_in_log_order": robot.joints, "sensor_names": [m.sensor(i).name for i in range(m.nsensor)],
+        "floor_geom_id": robot.floor, "foot_geom_ids": {
+            side: [g for g, s in robot.foot_geoms.items() if s == side] for side in ("left", "right")
+        },
+        "foot_contact_threshold_n": CONTACT_THRESHOLD_N,
+        "initial_keyframe": "stand", "keyframe_ctrl_rad": m.key_ctrl[robot.stand_key].tolist(),
+    }
+
+
+def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
+    started = datetime.now(timezone.utc)
+    episode_id = started.strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:10]
+    directory = output_root.resolve() / episode_id
+    directory.mkdir(parents=True, exist_ok=False)
+    print(f"Episode directory: {directory}", flush=True)
+    log_path = directory / "states.jsonl"
+    report = {
+        "episode_id": episode_id, "started_utc": started.isoformat(), "settings": settings.model_dump(),
+        "python": sys.version.split()[0], "mujoco": mujoco.mj_versionString(),
+        "packages": {p.metadata["Name"]: p.version for p in distributions()},
+        "samples": 0, "viewer_syncs": 0, "control_targets_unchanged": True, "status": "incomplete",
+    }
+    env = None
+    try:
+        env = MujocoEnv(episode_id, settings.lift_m)
+        report["model"] = model_metadata(env)
+        ctrl = env.data.ctrl.copy()
+        dt = env.model.opt.timestep
+        render_every = max(1, round(1 / (60 * dt)))
+        context = native_viewer(env) if settings.viewer else nullcontext()
+        with context as viewer, log_path.open("x", encoding="utf-8", buffering=1) as log:
+            if viewer is not None:
+                with viewer.lock():
+                    viewer.cam.lookat[:] = (0, 0, 0.70)
+                    viewer.cam.distance = 2.55
+                    viewer.cam.azimuth = 135
+                    viewer.cam.elevation = -12
+                viewer.sync()
+                report["viewer_syncs"] += 1
+            clock_start = time.monotonic()
+            log.write(env.sample().model_dump_json() + "\n")
+            report["samples"] += 1
+            for step in range(1, settings.steps + 1):
+                if viewer is not None and not viewer.is_running():
+                    report["status"] = "viewer_closed"
+                    break
+                if not np.array_equal(env.data.ctrl, ctrl):
+                    report["control_targets_unchanged"] = False
+                env.step()
+                if step % settings.log_every == 0 or step == settings.steps:
+                    log.write(env.sample().model_dump_json() + "\n")
+                    report["samples"] += 1
+                if viewer is not None and (step % render_every == 0 or step == settings.steps):
+                    viewer.sync()
+                    report["viewer_syncs"] += 1
+                    time.sleep(max(0.0, clock_start + env.data.time - time.monotonic()))
+            else:
+                report["status"] = "completed"
+            report["stepping_wall_s"] = time.monotonic() - clock_start
+    except (Exception, KeyboardInterrupt) as error:
+        report["status"] = "failed"
+        report["error"] = f"{type(error).__name__}: {error}"
+        raise
+    finally:
+        if env is not None:
+            report["steps_completed"] = env.steps
+            report["simulation_time_s"] = env.data.time
+            report["warning_counts"] = {
+                flag.name: int(env.data.warning.number[flag.value])
+                for flag in mujoco.mjtWarning.__members__.values()
+                if flag.value < len(env.data.warning.number)
+            }
+        if log_path.exists():
+            with log_path.open("rb") as stream:
+                report["states_sha256"] = hashlib.file_digest(stream, "sha256").hexdigest()
+        report["finished_utc"] = datetime.now(timezone.utc).isoformat()
+        temporary = directory / "run.json.tmp"
+        temporary.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+        temporary.replace(directory / "run.json")
+    print(f"{report['status']}: {env.steps} steps, {report['samples']} samples", flush=True)
+    if report["status"] != "completed":
+        raise RuntimeError("episode ended before the requested step count")
+    return directory
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--steps", type=int, default=1500, help="number of physics steps")
+    parser.add_argument("--log-every", type=int, default=10, help="sampling interval in physics steps")
+    parser.add_argument("--lift-m", type=float, default=0.0, help="initial vertical offset in metres")
+    parser.add_argument("--viewer", action="store_true", help="open and pace the native interactive viewer")
+    parser.add_argument("--output-root", type=Path, default=EPISODES)
+    args = parser.parse_args()
+    try:
+        settings = RunSettings(steps=args.steps, log_every=args.log_every, lift_m=args.lift_m, viewer=args.viewer)
+    except ValidationError as error:
+        parser.error(str(error))
+    run_episode(settings, args.output_root)
+
+
+if __name__ == "__main__":
+    main()

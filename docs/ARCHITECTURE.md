@@ -16,6 +16,14 @@
 
 复位时状态机处于 `stop`，持有上游站姿关键帧的目标。之后的 `stop` 命令锁定当时测得的关节位置，`stand` 将目标移回关键帧。两者均限制单步目标变化。急停和安全否决会锁存原因、禁用 MuJoCo 执行器并停止推进。动作接口只接收三个固定动作。核心状态机和安全参数由本地代码持有。[安全边界](SAFETY_POLICY.md)
 
+## NB-03 站立小脑
+
+站立时，运行时每 10 个物理步将最新的 `TelemetrySample` 和上次修正编码为 `StandObservation`。`g1-standing-v1` 的 92 个标量依次为骨盆姿态、角速度、线速度、相对站姿高度、29 轴角度和角速度、两处 IMU、双脚接触与载荷、三维目标速度、四个历史踝关节偏移。关节顺序沿用 NB-01。站立的目标速度为零。[观测与动作协议](../core/cerebellum/protocol.py)
+
+PPO 的 actor 和 critic 各有两层宽度为 48 的 Tanh 隐藏层。独立推理仅加载 actor 权重，输出左右脚的踝俯仰、侧倾四个 `joint_offset`。固定站立技能将相对偏移叠加到站姿目标，再按脊髓的既有速率限制产生提案。所有轴仍由同一个 `Guardian.authorize` 在写入执行器前检查。停止或切换指令会清除缓存的修正。此技能保持固定落脚点，独立姿态修正、落脚偏移和置信度字段均留空。[推理](../core/cerebellum/policy.py) · [固定技能](../core/spinal_cord/standing.py) · [运行入口](../scripts/run_simulation.py)
+
+Gymnasium 每个决策推进 10 个受保护的物理步。观测噪声只加到网络输入，奖励使用真实姿态反馈。训练将已验证可重载的 actor 和完整检查点发布到新的候选目录。离线试验在独立进程显式加载候选，与零修正的固定站姿逐种子对照。本阶段评估产生实验记录，模型晋级由后续独立评估机制负责。[训练环境](../evolution/training/standing_env.py) · [PPO 训练](../evolution/training/ppo.py) · [配对试验](../evolution/training/standing_trials.py)
+
 ## 日志约定
 
 | 字段 | 参考点、坐标系与单位 |

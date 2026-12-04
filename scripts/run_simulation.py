@@ -20,6 +20,7 @@ import mujoco
 import numpy as np
 from pydantic import NonNegativeInt, PositiveInt, TypeAdapter, ValidationError, model_validator
 
+from core.cerebellum.protocol import POLICY_PERIOD, ZERO, StandObservation
 from core.guardian.safety import SafetyTrip
 from core.interfaces.robot_state import Nonnegative, Record, TelemetrySample
 from core.interfaces.spinal_command import SpinalCommand
@@ -41,6 +42,16 @@ class RunSettings(Record):
     lift_m: Nonnegative = 0.0
     viewer: bool = False
     commands: tuple[ScheduledCommand, ...] = ()
+    actor: Path | None = None
+
+    @model_validator(mode="before")
+    @classmethod
+    def default_actor_stand(cls, data):
+        if isinstance(data, dict) and data.get("actor") is not None and "commands" not in data:
+            command = {"action": "stand", "sequence_id": 1,
+                       "parameters": {"timeout_steps": data.get("steps", 1500)}}
+            return {**data, "commands": ({"step": 0, "command": command},)}
+        return data
 
     @model_validator(mode="after")
     def check_schedule(self) -> Self:
@@ -118,7 +129,7 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
     print(f"Episode directory: {directory}", flush=True)
     log_path = directory / "states.jsonl"
     report = {
-        "episode_id": episode_id, "started_utc": started.isoformat(), "settings": settings.model_dump(),
+        "episode_id": episode_id, "started_utc": started.isoformat(), "settings": settings.model_dump(mode="json"),
         "python": sys.version.split()[0], "mujoco": mujoco.mj_versionString(),
         "packages": {p.metadata["Name"]: p.version for p in distributions()},
         "samples": 0, "viewer_syncs": 0, "control_targets_unchanged": True, "status": "incomplete",
@@ -130,6 +141,13 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
         ctrl = env.data.ctrl.copy()
         report["model"] = model_metadata(env)
         commands = {event.step: event.command for event in settings.commands}
+        actor = None
+        correction, next_inference = ZERO, 0
+        if settings.actor is not None:
+            from core.cerebellum.policy import StandingActor
+            actor = StandingActor.load(settings.actor)
+            report["actor"] = {"sha256": hashlib.sha256(settings.actor.read_bytes()).hexdigest(),
+                               "inference_calls": 0, "max_abs_offset_rad": 0.}
         dt = env.model.opt.timestep
         render_every = max(1, round(1 / (60 * dt)))
         context = native_viewer(env) if settings.viewer else nullcontext()
@@ -151,11 +169,26 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
                 command = commands.get(env.steps)
                 if command is not None:
                     env.submit(command)
+                    correction, next_inference = ZERO, env.steps
                     report["control_events"].append({"step": env.steps, **env.control_status()})
                     if command.action == "emergency_stop":
                         report["status"] = "emergency_stopped"
                         break
-                env.step()
+                if actor is not None and env.spinal.action == "stand":
+                    if env.steps == next_inference:
+                        try:
+                            observation = StandObservation.from_sample(env.last_verified_sample, correction)
+                            correction = actor.predict(observation)
+                        except Exception as error:
+                            env.submit({"action": "emergency_stop", "sequence_id": env.spinal.sequence_id})
+                            raise SafetyTrip(f"actor inference failed: {error}") from error
+                        next_inference += POLICY_PERIOD
+                        report["actor"]["inference_calls"] += 1
+                        report["actor"]["max_abs_offset_rad"] = max(
+                            report["actor"]["max_abs_offset_rad"], *map(abs, correction.joint_offset))
+                    env.step(correction=correction)
+                else:
+                    env.step()
                 if not np.array_equal(env.data.ctrl, ctrl):
                     report["control_targets_unchanged"] = False
                 if step % settings.log_every == 0 or step == settings.steps:
@@ -207,14 +240,15 @@ def main() -> None:
     parser.add_argument("--lift-m", type=float, default=0.0, help="initial vertical offset in metres")
     parser.add_argument("--viewer", action="store_true", help="open and pace the native interactive viewer")
     parser.add_argument("--commands", type=Path, help="JSON array of fixed actions and their simulation steps")
+    parser.add_argument("--actor", type=Path, help="isolated actor.pt for 50 Hz corrections during stand")
     parser.add_argument("--output-root", type=Path, default=EPISODES)
     args = parser.parse_args()
     try:
-        commands = ()
+        schedule = {}
         if args.commands is not None:
-            commands = TypeAdapter(tuple[ScheduledCommand, ...]).validate_json(args.commands.read_bytes())
+            schedule["commands"] = TypeAdapter(tuple[ScheduledCommand, ...]).validate_json(args.commands.read_bytes())
         settings = RunSettings(steps=args.steps, log_every=args.log_every, lift_m=args.lift_m,
-                               viewer=args.viewer, commands=commands)
+                               viewer=args.viewer, actor=args.actor, **schedule)
     except ValidationError as error:
         problems = error.errors(include_input=False, include_url=False)
         parser.error("\n".join(f"{'.'.join(map(str, p['loc']))} {p['msg']}".strip() for p in problems))

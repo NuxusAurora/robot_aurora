@@ -7,10 +7,11 @@ from threading import RLock
 import mujoco
 import numpy as np
 
+from core.cerebellum.protocol import StandCorrection
 from core.guardian.safety import Guardian, SafetyTrip
 from core.interfaces.robot_state import TelemetrySample
 from core.interfaces.spinal_command import SpinalCommand, command_adapter
-from core.spinal_cord.controller import SpinalCord
+from core.spinal_cord.standing import StandingSpinalCord
 from simulation.robot import G1Robot, SCENE
 from simulation.sensors import read_sample
 
@@ -28,20 +29,27 @@ class MujocoEnv:
         self._timestep = self.model.opt.timestep
         self.reset(lift_m)
 
-    def reset(self, lift_m: float = 0.0) -> None:
+    def reset(self, lift_m: float = 0.0, *, roll_rad: float = 0., pitch_rad: float = 0.) -> None:
         if not math.isfinite(lift_m) or lift_m < 0:
             raise ValueError("initial lift must be finite and nonnegative")
+        if not math.isfinite(roll_rad) or not math.isfinite(pitch_rad):
+            raise ValueError("initial pelvis angles must be finite")
         with self._lock:
             self.guardian = Guardian(self.robot.limits, self._timestep)
             key = self.robot.stand_key
             self._applied = tuple(self.model.key_ctrl[key].tolist())
-            self.spinal = SpinalCord(self._applied)
+            self.spinal = StandingSpinalCord(self._applied, tuple(j["name"] for j in self.robot.joints))
             self.steps = 0
             self.last_verified_sample: TelemetrySample | None = None
             with self._guarded():
                 self.model.opt.disableflags &= ~ACTUATION
                 mujoco.mj_resetDataKeyframe(self.model, self.data, key)
                 self.data.qpos[self.robot.base_qpos + 2] += lift_m
+                if roll_rad or pitch_rad:
+                    cr, sr = math.cos(roll_rad/2), math.sin(roll_rad/2)
+                    cp, sp = math.cos(pitch_rad/2), math.sin(pitch_rad/2)
+                    start = self.robot.base_qpos + 3
+                    self.data.qpos[start:start+4] = (cp*cr, cp*sr, sp*cr, -sp*sr)
                 mujoco.mj_forward(self.model, self.data)
                 sample = self._feedback()
                 self.guardian.authorize(0, sample.state, self._torque(), self._applied, self._applied)
@@ -85,10 +93,13 @@ class MujocoEnv:
                     "actuation_enabled": not bool(self.model.opt.disableflags & ACTUATION),
                     "max_abs_actuator_torque_nm": float(np.max(np.abs(self.data.actuator_force)))}
 
-    def step(self) -> None:
+    def step(self, *, correction: StandCorrection | None = None) -> None:
         with self._lock, self._guarded():
             state = self._feedback().state
-            targets = tuple(self.spinal.propose(self._applied, self.guardian.timestep))
+            if correction is None:
+                targets = tuple(self.spinal.propose(self._applied, self.guardian.timestep))
+            else:
+                targets = self.spinal.propose_corrected(self._applied, self.guardian.timestep, correction)
             self.guardian.authorize(self.steps, state, self._torque(), self._applied, targets)
             self.data.ctrl[:] = targets
             self._applied = targets

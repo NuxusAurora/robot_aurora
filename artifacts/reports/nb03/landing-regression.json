@@ -1,0 +1,197 @@
+{
+  "prior_trials_sha256": "0229b8d0772fa3d589f1dde5fe0086b07a79a0930e35ab448d0c85751a51abae",
+  "actor_sha256": "21c3a33dd9d0d8e612a071f2fd6f90a0a340d909271a74a0d9b5347f4f5813a2",
+  "selection": "all prior static actor failures",
+  "rows": [
+    {
+      "seed": 10025,
+      "scenario": "static",
+      "horizon_decisions": 1500,
+      "initial": {
+        "roll_rad": 0.008426682149447522,
+        "pitch_rad": 0.03401964946764226,
+        "lift_m": 0.006367082928394663,
+        "force_xy_n": [
+          0.0,
+          0.0
+        ]
+      },
+      "actor": {
+        "physics_steps": 30,
+        "decisions": 3,
+        "verified_ticks": 29,
+        "failure": "guardian: joint velocity outside range: right_ankle_pitch_joint",
+        "min_height_m": 0.789912931160367,
+        "peak_tilt_rad": 0.04318631529112138,
+        "rms_tilt_rad": 0.037494800204026034,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.020726842880249025
+      },
+      "zero": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7898850803615199,
+        "peak_tilt_rad": 0.045065827438316684,
+        "rms_tilt_rad": 0.00603047069135194,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.0
+      }
+    },
+    {
+      "seed": 10037,
+      "scenario": "static",
+      "horizon_decisions": 1500,
+      "initial": {
+        "roll_rad": 0.00031705920990340863,
+        "pitch_rad": -0.02700235042782006,
+        "lift_m": 0.006694389524277691,
+        "force_xy_n": [
+          -0.0,
+          0.0
+        ]
+      },
+      "actor": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7895684010199403,
+        "peak_tilt_rad": 0.03646533009854516,
+        "rms_tilt_rad": 0.00304028606667677,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.03719833850860596
+      },
+      "zero": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7891097001033446,
+        "peak_tilt_rad": 0.03745973767629162,
+        "rms_tilt_rad": 0.004515918849793716,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.0
+      }
+    },
+    {
+      "seed": 10045,
+      "scenario": "static",
+      "horizon_decisions": 1500,
+      "initial": {
+        "roll_rad": 0.013388073237109777,
+        "pitch_rad": 0.030595924387018997,
+        "lift_m": 0.00673519966035382,
+        "force_xy_n": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "actor": {
+        "physics_steps": 31,
+        "decisions": 4,
+        "verified_ticks": 30,
+        "failure": "guardian: joint velocity outside range: right_ankle_pitch_joint",
+        "min_height_m": 0.7901039589431033,
+        "peak_tilt_rad": 0.039105464985528124,
+        "rms_tilt_rad": 0.03488249172980289,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.02573765754699707
+      },
+      "zero": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7899314858627944,
+        "peak_tilt_rad": 0.039991781071781106,
+        "rms_tilt_rad": 0.005309299049692692,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.0
+      }
+    },
+    {
+      "seed": 10046,
+      "scenario": "static",
+      "horizon_decisions": 1500,
+      "initial": {
+        "roll_rad": 0.00039732994459371757,
+        "pitch_rad": -0.030903120852513455,
+        "lift_m": 0.00796869033209384,
+        "force_xy_n": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "actor": {
+        "physics_steps": 20,
+        "decisions": 2,
+        "verified_ticks": 19,
+        "failure": "guardian: joint velocity outside range: right_ankle_pitch_joint",
+        "min_height_m": 0.7910027072732128,
+        "peak_tilt_rad": 0.031358320113888415,
+        "rms_tilt_rad": 0.030945515114354928,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.016313209533691406
+      },
+      "zero": {
+        "physics_steps": 20,
+        "decisions": 2,
+        "verified_ticks": 19,
+        "failure": "guardian: joint velocity outside range: right_ankle_pitch_joint",
+        "min_height_m": 0.7908741606212185,
+        "peak_tilt_rad": 0.031280366922601215,
+        "rms_tilt_rad": 0.03093720875667644,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.0
+      }
+    },
+    {
+      "seed": 10096,
+      "scenario": "static",
+      "horizon_decisions": 1500,
+      "initial": {
+        "roll_rad": -0.0037932327390238427,
+        "pitch_rad": -0.03297083262972194,
+        "lift_m": 0.005397359300310319,
+        "force_xy_n": [
+          -0.0,
+          -0.0
+        ]
+      },
+      "actor": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7900683375265557,
+        "peak_tilt_rad": 0.042760973925383444,
+        "rms_tilt_rad": 0.003720117679043556,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.03856762409210205
+      },
+      "zero": {
+        "physics_steps": 15000,
+        "decisions": 1500,
+        "verified_ticks": 15000,
+        "failure": null,
+        "min_height_m": 0.7897460781610096,
+        "peak_tilt_rad": 0.04312790874708035,
+        "rms_tilt_rad": 0.005567628151570908,
+        "peak_push_tilt_rad": 0.0,
+        "recovery_s": null,
+        "max_abs_offset_rad": 0.0
+      }
+    }
+  ]
+}

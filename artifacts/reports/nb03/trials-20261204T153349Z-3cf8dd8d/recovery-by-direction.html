@@ -1,0 +1,71 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<section id="nb03-push-recovery" data-viz-composition>
+  <style>
+    #nb03-push-recovery { font-family: var(--font-sans, system-ui), sans-serif; }
+    #nb03-push-recovery [data-viz-container]:not(:empty) + table { display: none; }
+    #nb03-push-recovery table { width: 100%; table-layout: fixed; border-spacing: 0; }
+    #nb03-push-recovery caption { text-align: left; font-weight: 500; padding-bottom: .75em; }
+    #nb03-push-recovery th, #nb03-push-recovery td { text-align: left; padding: .35em 0; font-weight: 400; }
+    #nb03-push-recovery th:first-child { width: 20%; }
+    #nb03-push-recovery .track { display: inline-block; width: 60%; height: .5em; margin-right: .5em;
+      background: var(--muted, color-mix(in srgb, CanvasText 10%, Canvas)); }
+    #nb03-push-recovery .track span { display: block; height: 100%; background: var(--chart-1, CanvasText); }
+    #nb03-push-recovery td:last-child .track span { background: var(--chart-2, GrayText); }
+  </style>
+  <div data-viz-container></div>
+  <table>
+    <caption>受推后恢复平衡的次数（每个方向 5 对试验）</caption>
+    <thead><tr><th scope="col">推力方向</th><th scope="col">神经网络候选</th><th scope="col">零修正对照</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <script type="application/json" data-viz-chart>
+    {
+      "id": "nb03-push-recovery",
+      "title": "受推后恢复平衡的次数",
+      "description": "第三轮候选与零修正对照，每个方向各 5 对试验",
+      "height": 230,
+      "columns": ["方向", "神经网络候选", "零修正对照"],
+      "rows": [["前", 5, 5], ["后", 5, 0], ["左", 5, 5], ["右", 5, 5], ["随机", 5, 5]],
+      "spec": {
+        "type": "bar",
+        "x": "方向",
+        "y": ["神经网络候选", "零修正对照"],
+        "yDomain": [0, 5],
+        "yLabel": "恢复次数",
+        "showValues": true,
+        "showLegend": true
+      }
+    }
+  </script>
+</section>
+<script>
+  {
+    const section = document.getElementById("nb03-push-recovery");
+    const config = JSON.parse(section.querySelector("[data-viz-chart]").textContent);
+    const body = section.querySelector("tbody");
+    for (const [direction, ...counts] of config.rows) {
+      const row = body.insertRow();
+      const label = document.createElement("th");
+      label.scope = "row";
+      label.textContent = direction;
+      row.append(label);
+      for (const count of counts) {
+        const cell = row.insertCell();
+        const track = document.createElement("span");
+        track.className = "track";
+        track.setAttribute("aria-hidden", "true");
+        const bar = document.createElement("span");
+        bar.style.width = (100 * count / config.spec.yDomain[1]) + "%";
+        track.append(bar);
+        cell.append(track, document.createTextNode(count + "/5"));
+      }
+    }
+  }
+</script>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.2.3/element.js";
+  const section = document.getElementById("nb03-push-recovery");
+  const config = JSON.parse(section.querySelector("[data-viz-chart]").textContent);
+  mountChart(section.querySelector("[data-viz-container]"), config);
+</script>

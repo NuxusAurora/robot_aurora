@@ -1,0 +1,45 @@
+{
+  "algorithm": "PPO",
+  "schema": "g1-standing-v1",
+  "seed": 17,
+  "device": "cpu",
+  "policy_hidden": [
+    48,
+    48
+  ],
+  "value_hidden": [
+    48,
+    48
+  ],
+  "activation": "Tanh",
+  "log_std_init": -1.0,
+  "settings": {
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 6,
+    "learning_rate": 0.0005,
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.001,
+    "clip_range": 0.2
+  },
+  "requested_decisions": 32768,
+  "collected_decisions": 32768,
+  "gradient_epochs": 768,
+  "actor_weight_change_l2": 4.092920248118457,
+  "export_max_abs_error": 0.0,
+  "elapsed_wall_s": 142.00746289800009,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "numpy": "2.4.6",
+    "mujoco-core": "4.1.0",
+    "pydantic": "2.14.4"
+  },
+  "sha256": {
+    "actor.pt": "8a3bc35d014fe59a0778e4194a0e69681a93d9450cdb13abe3608a54dde0eda9",
+    "ppo.zip": "4358a7d8896f7800b871bfcc18f795a87f37e8a8946c1e882f21d5995de9c742",
+    "uv.lock": "616a513c09680c53fee8c3152fa001557f1a4d6a5f5a53ad3236211ff64dcffc"
+  }
+}

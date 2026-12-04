@@ -5,6 +5,8 @@ from pathlib import Path
 import mujoco
 import numpy as np
 
+from core.guardian.safety import JointLimits
+
 ASSET_DIR = Path(__file__).resolve().parents[1] / "assets" / "robots" / "unitree_g1"
 SCENE = ASSET_DIR / "scene.xml"
 
@@ -26,6 +28,24 @@ class G1Robot:
             raise ValueError("expected 29 independently actuated hinge joints")
         self.qpos_indices = model.jnt_qposadr[joint_ids].copy()
         self.dof_indices = model.jnt_dofadr[joint_ids].copy()
+        # The Guardian's unclamped torque calculation is specific to these servos.
+        if not (np.all(model.jnt_limited[joint_ids]) and np.all(model.actuator_ctrllimited)
+                and np.all(model.actuator_forcelimited)
+                and np.all(model.actuator_gear == [1, 0, 0, 0, 0, 0])
+                and np.all(model.actuator_dyntype == mujoco.mjtDyn.mjDYN_NONE)
+                and np.all(model.actuator_gaintype == mujoco.mjtGain.mjGAIN_FIXED)
+                and np.all(model.actuator_biastype == mujoco.mjtBias.mjBIAS_AFFINE)
+                and np.all(model.actuator_biasprm[:, 0] == 0)
+                and np.all(model.actuator_biasprm[:, 1] == -model.actuator_gainprm[:, 0])):
+            raise ValueError("expected limited unit-gear G1 position servos")
+        self.limits = tuple(
+            JointLimits(name=model.joint(j).name, position_rad=tuple(model.jnt_range[j]),
+                        target_rad=(max(model.jnt_range[j, 0], model.actuator_ctrlrange[a, 0]),
+                                    min(model.jnt_range[j, 1], model.actuator_ctrlrange[a, 1])),
+                        torque_nm=tuple(model.actuator_forcerange[a]), stiffness=model.actuator_gainprm[a, 0],
+                        damping=-model.actuator_biasprm[a, 2])
+            for a, j in enumerate(joint_ids)
+        )
         self.joints = [
             {"name": model.joint(j).name, "actuator": model.actuator(a).name,
              "qpos_index": int(model.jnt_qposadr[j]), "qvel_index": int(model.jnt_dofadr[j]),

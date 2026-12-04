@@ -1,4 +1,4 @@
-"""Run one NB-01 episode and persist its validated observations."""
+"""Run one guarded G1 episode and persist its commands and validated observations."""
 
 import argparse
 import hashlib
@@ -10,6 +10,7 @@ from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
 from importlib.metadata import distributions
 from pathlib import Path
+from typing import Self
 from uuid import uuid4
 
 if __package__ in (None, ""):
@@ -17,9 +18,11 @@ if __package__ in (None, ""):
 
 import mujoco
 import numpy as np
-from pydantic import PositiveInt, ValidationError
+from pydantic import NonNegativeInt, PositiveInt, TypeAdapter, ValidationError, model_validator
 
-from core.interfaces.robot_state import Nonnegative, Record
+from core.guardian.safety import SafetyTrip
+from core.interfaces.robot_state import Nonnegative, Record, TelemetrySample
+from core.interfaces.spinal_command import SpinalCommand
 from simulation.mujoco_env import MujocoEnv
 from simulation.robot import ASSET_DIR
 from simulation.sensors import CONTACT_THRESHOLD_N
@@ -27,11 +30,32 @@ from simulation.sensors import CONTACT_THRESHOLD_N
 EPISODES = Path(__file__).resolve().parents[1] / "data" / "episodes"
 
 
+class ScheduledCommand(Record):
+    step: NonNegativeInt
+    command: SpinalCommand
+
+
 class RunSettings(Record):
     steps: PositiveInt = 1500
     log_every: PositiveInt = 10
     lift_m: Nonnegative = 0.0
     viewer: bool = False
+    commands: tuple[ScheduledCommand, ...] = ()
+
+    @model_validator(mode="after")
+    def check_schedule(self) -> Self:
+        previous = -1
+        last_sequence = 0
+        for index, event in enumerate(self.commands):
+            if not previous < event.step < self.steps:
+                raise ValueError("command steps must increase and precede the final step")
+            if event.command.action == "emergency_stop" and index != len(self.commands) - 1:
+                raise ValueError("emergency_stop ends the episode and must be the last command")
+            if event.command.action != "emergency_stop" and event.command.sequence_id <= last_sequence:
+                raise ValueError("ordinary command sequence_id must increase")
+            previous = event.step
+            last_sequence = event.command.sequence_id
+        return self
 
 
 @contextmanager
@@ -78,6 +102,14 @@ def model_metadata(env: MujocoEnv) -> dict:
     }
 
 
+def write_sample(log, report: dict, sample: TelemetrySample | None) -> None:
+    if sample is None:
+        raise RuntimeError("no verified simulation state available to record")
+    log.write(sample.model_dump_json() + "\n")
+    report["samples"] += 1
+    report["last_sample_step"] = sample.step
+
+
 def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
     started = datetime.now(timezone.utc)
     episode_id = started.strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:10]
@@ -90,12 +122,14 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
         "python": sys.version.split()[0], "mujoco": mujoco.mj_versionString(),
         "packages": {p.metadata["Name"]: p.version for p in distributions()},
         "samples": 0, "viewer_syncs": 0, "control_targets_unchanged": True, "status": "incomplete",
+        "control_events": [],
     }
     env = None
     try:
         env = MujocoEnv(episode_id, settings.lift_m)
-        report["model"] = model_metadata(env)
         ctrl = env.data.ctrl.copy()
+        report["model"] = model_metadata(env)
+        commands = {event.step: event.command for event in settings.commands}
         dt = env.model.opt.timestep
         render_every = max(1, round(1 / (60 * dt)))
         context = native_viewer(env) if settings.viewer else nullcontext()
@@ -109,18 +143,23 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
                 viewer.sync()
                 report["viewer_syncs"] += 1
             clock_start = time.monotonic()
-            log.write(env.sample().model_dump_json() + "\n")
-            report["samples"] += 1
+            write_sample(log, report, env.last_verified_sample)
             for step in range(1, settings.steps + 1):
                 if viewer is not None and not viewer.is_running():
                     report["status"] = "viewer_closed"
                     break
+                command = commands.get(env.steps)
+                if command is not None:
+                    env.submit(command)
+                    report["control_events"].append({"step": env.steps, **env.control_status()})
+                    if command.action == "emergency_stop":
+                        report["status"] = "emergency_stopped"
+                        break
+                env.step()
                 if not np.array_equal(env.data.ctrl, ctrl):
                     report["control_targets_unchanged"] = False
-                env.step()
                 if step % settings.log_every == 0 or step == settings.steps:
-                    log.write(env.sample().model_dump_json() + "\n")
-                    report["samples"] += 1
+                    write_sample(log, report, env.last_verified_sample)
                 if viewer is not None and (step % render_every == 0 or step == settings.steps):
                     viewer.sync()
                     report["viewer_syncs"] += 1
@@ -129,13 +168,20 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
                 report["status"] = "completed"
             report["stepping_wall_s"] = time.monotonic() - clock_start
     except (Exception, KeyboardInterrupt) as error:
-        report["status"] = "failed"
+        report["status"] = "safety_stopped" if isinstance(error, SafetyTrip) else "failed"
         report["error"] = f"{type(error).__name__}: {error}"
         raise
     finally:
         if env is not None:
             report["steps_completed"] = env.steps
-            report["simulation_time_s"] = env.data.time
+            report["simulation_time_s"] = env.data.time if np.isfinite(env.data.time) else None
+            report["control"] = env.control_status()
+            if not np.array_equal(env.data.ctrl, ctrl):
+                report["control_targets_unchanged"] = False
+            last = env.last_verified_sample
+            if last is not None and log_path.exists() and report.get("last_sample_step") != last.step:
+                with log_path.open("a", encoding="utf-8") as log:
+                    write_sample(log, report, last)
             report["warning_counts"] = {
                 flag.name: int(env.data.warning.number[flag.value])
                 for flag in mujoco.mjtWarning.__members__.values()
@@ -149,7 +195,7 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
         temporary.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
         temporary.replace(directory / "run.json")
     print(f"{report['status']}: {env.steps} steps, {report['samples']} samples", flush=True)
-    if report["status"] != "completed":
+    if report["status"] not in ("completed", "emergency_stopped"):
         raise RuntimeError("episode ended before the requested step count")
     return directory
 
@@ -160,13 +206,24 @@ def main() -> None:
     parser.add_argument("--log-every", type=int, default=10, help="sampling interval in physics steps")
     parser.add_argument("--lift-m", type=float, default=0.0, help="initial vertical offset in metres")
     parser.add_argument("--viewer", action="store_true", help="open and pace the native interactive viewer")
+    parser.add_argument("--commands", type=Path, help="JSON array of fixed actions and their simulation steps")
     parser.add_argument("--output-root", type=Path, default=EPISODES)
     args = parser.parse_args()
     try:
-        settings = RunSettings(steps=args.steps, log_every=args.log_every, lift_m=args.lift_m, viewer=args.viewer)
+        commands = ()
+        if args.commands is not None:
+            commands = TypeAdapter(tuple[ScheduledCommand, ...]).validate_json(args.commands.read_bytes())
+        settings = RunSettings(steps=args.steps, log_every=args.log_every, lift_m=args.lift_m,
+                               viewer=args.viewer, commands=commands)
     except ValidationError as error:
+        problems = error.errors(include_input=False, include_url=False)
+        parser.error("\n".join(f"{'.'.join(map(str, p['loc']))} {p['msg']}".strip() for p in problems))
+    except OSError as error:
         parser.error(str(error))
-    run_episode(settings, args.output_root)
+    try:
+        run_episode(settings, args.output_root)
+    except SafetyTrip as error:
+        parser.exit(1, f"Guardian stopped the simulation: {error}\n")
 
 
 if __name__ == "__main__":

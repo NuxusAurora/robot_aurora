@@ -30,3 +30,16 @@ class MotionEvaluationTests(unittest.TestCase):
         self.assertFalse(result['passed'])
         self.assertEqual(result['lift_events'],[0,0])
         self.assertIn('insufficient sustained lifts on both feet',result['reasons'])
+
+    def test_phase_standing_is_also_rejected(self):
+        from core.locomotion.phase_policy import PhaseActor
+        torch.set_num_threads(1)
+        actor=PhaseActor()
+        with torch.no_grad():
+            for p in actor.parameters():p.zero_()
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'actor.pt';actor.save(path)
+            result=trial((path,500002,'feedback-v3'))
+        self.assertFalse(result['passed'])
+        self.assertEqual(result['lift_events'],[0,0])
+        self.assertIn('insufficient sustained lifts on both feet',result['reasons'])

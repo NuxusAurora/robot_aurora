@@ -1,0 +1,32 @@
+{
+  "schema": "g1-locomotion-feedback-v2",
+  "status": "trained_unqualified",
+  "arguments": {
+    "timesteps": 0,
+    "envs": 1,
+    "seed": 402,
+    "reference": "artifacts/reports/nb08/reference_shallow_crouch.npz",
+    "parent_actor": "evolution/candidates/support-feedback-20261205T003309Z-169d4d38/actor.pt",
+    "learning_rate": 0.0001,
+    "log_std": -3.5,
+    "angular_gain": 0.5,
+    "bc_epochs": 30000
+  },
+  "source_sha256": {
+    "scripts/refine_support_imitation.py": "553a7de745b4b4e57c8a3a901f24e3bb08eb45a8772afdc7443e12b15c95d74d",
+    "core/locomotion/feedback_policy.py": "ea952923a19eb7ab9f007b51fe953818594393f1a48b4e562da48a0df8cebac3",
+    "core/locomotion/spinal.py": "5e9b908db1d0d3b930a483100cb22e4662e41d14ac09d1a31db8b5f1539daa2d",
+    "simulation/motion_env.py": "bb5bf9f7f50e1d475782d7dcbf6a7b824cb543f63fb212c81a569ed8a0e141ed",
+    "evolution/training/support_env.py": "af2e6c762e5a47060741b178bdc9ae85ae0c68575f8f94720d9d268e3a4102ab",
+    "evolution/training/feedback_env.py": "f61dd37654faf0e554b2ca615b36366aa47d035b05bb51c7e9055b430c06d7e5",
+    "evolution/training/motion_env.py": "91c70a1d3d05769b83df385a2a6d0250e1bc4017fd926529ec60442b1e9982de",
+    "evolution/experiments/gait_reference.py": "e219e1c103ac44ed191dfa46e1247e5b7834cbef976effce7ccf37b8687d0c02"
+  },
+  "teacher": "offline synthetic IK + position/orientation feedback, not deployed",
+  "qualified": false,
+  "reference_sha256": "ed300f062ea9da19e531d0597a2ec7f8933fc58ae1736be2224b3b89f08f9fd1",
+  "parent_sha256": "47d923adcc0b122f6bc12b3beb32f061050cbd31a66479996c2fe53cdf13a1b9",
+  "collected_decisions": 0,
+  "weighted_imitation_mse": 8.150391659000888e-05,
+  "actor_sha256": "e902367eb0ef9436516178518eb833fc23d141d0f475bea6e91f6cd18c7d1153"
+}

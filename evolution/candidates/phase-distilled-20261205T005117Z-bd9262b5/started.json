@@ -1,0 +1,33 @@
+{
+  "schema": "g1-locomotion-feedback-v3",
+  "qualified": false,
+  "algorithm": "supervised neural distillation of labeled offline teacher trajectories",
+  "arguments": {
+    "epochs": 30000,
+    "seed": 602
+  },
+  "parent_sha256": "576c4e4d49b3a4afebd597b0c7c99a93a5a344bcffcc2fbf1a42b569c8d909a4",
+  "dataset_sha256": {
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1000.npz": "3192868a232b0cb9fad5adb80cc73b30790a5f321da18faec8547984e2fb05b8",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1001.npz": "b357f6facea87e234b0a526916fac83afc8f3d829017e6418556aeb58a367ffe",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1002.npz": "4bc0f8b8ae60cbba32dd30daa04b8924ae5e191092d143e4883e17026151c08c",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1003.npz": "4180d31c9a3484209134766e6250549fcff88da762021fcc58754a530ce0d0b7",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1004.npz": "9cd6b9a0025f5f0602f53ef0c97d88ade97e7a4c69b11b343b9346e157094a6b",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1005.npz": "e1918e2265e99f4f63c2505f95cca149fe1806fff6041f715c84cd24c533ad90",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1006.npz": "91bf9dae1ecbb1485bb20dd85265641069bb2e16860a941724b73ee2ac143640",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1007.npz": "1777e1c7c5a98e65d38a13d2eb29d76184ceb8730e395bf1d6628186e921a8a1",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1010.npz": "1d091861ea6f020faafe9fef086fcddcbcde70755ceb540b60ef6ca2d180dc59",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1011.npz": "2f54808791571cfe16f4c8dad82ee837893061c34255f8260b5ea022c772eed2",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1012.npz": "1b5d3e75709b475e3b0d215e0e806225537b3f53e0c777997b27798366ebabe6",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1013.npz": "1f1cb133a141798d7c8112805360f614800d3d58e7c7f31aa73b613e26f445fb",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1014.npz": "a796510dfc8c061d82e49f368bb71c48b38e8d7f0663a17b6ae702f00ce40d30",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1015.npz": "43498263b625cb8aa24075a9a942cedf3efcc2940a054aae097a878a80c32ce2",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1016.npz": "84afe02b84b9f3d6748acf89899c34f870b999ef1e60e0a44f513f64a791baf5",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v2/seed-1017.npz": "3e506d9cea28466a81e707136aa88c4a44745e18cf8fb4ef269cfe00382c09da"
+  },
+  "heldout_trajectories": [
+    "seed-1016.npz",
+    "seed-1017.npz"
+  ],
+  "source_sha256": "cfc10a495e676eba39e5f28423b9e316a720ac2fbcfadd13af439c414b73dec8"
+}

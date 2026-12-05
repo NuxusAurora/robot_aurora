@@ -47,6 +47,7 @@ def train(root: Path, timesteps: int, seed: int, curriculum: str = "standard", e
         return Monitor(StandingEnv(curriculum=curriculum))
 
     env = build_env() if envs == 1 else SubprocVecEnv([build_env] * envs, start_method="spawn")
+    logger = None
     try:
         rollout = max(2, min(timesteps, 256) // envs)
         settings = {"n_steps": rollout, "batch_size": min(64, rollout*envs), "n_epochs": 6,
@@ -64,7 +65,8 @@ def train(root: Path, timesteps: int, seed: int, curriculum: str = "standard", e
                 model.policy.log_std.fill_(-1.)
             model.set_random_seed(seed)
         initial = export_actor(model)
-        model.set_logger(configure(str(work), ["csv"]))
+        logger = configure(str(work), ["csv"])
+        model.set_logger(logger)
         model.learn(total_timesteps=timesteps, log_interval=1)
         model.logger.dump(step=int(model.num_timesteps))
         actor = export_actor(model)
@@ -103,4 +105,7 @@ def train(root: Path, timesteps: int, seed: int, curriculum: str = "standard", e
         work.rename(final)
     finally:
         env.close()
+        if logger is not None:
+            for output in logger.output_formats:
+                output.close()
     return final

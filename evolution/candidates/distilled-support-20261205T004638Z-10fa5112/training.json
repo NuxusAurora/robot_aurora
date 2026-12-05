@@ -1,0 +1,29 @@
+{
+  "schema": "g1-locomotion-feedback-v2",
+  "qualified": false,
+  "algorithm": "supervised neural distillation of labeled offline teacher trajectories",
+  "arguments": {
+    "epochs": 20000,
+    "seed": 600
+  },
+  "parent_sha256": "0725ff4d10a412f4ee47c4655b432695fb1137818853a437f4b1aaf45e3fc0d0",
+  "dataset_sha256": {
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1000.npz": "3192868a232b0cb9fad5adb80cc73b30790a5f321da18faec8547984e2fb05b8",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1001.npz": "b357f6facea87e234b0a526916fac83afc8f3d829017e6418556aeb58a367ffe",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1002.npz": "4bc0f8b8ae60cbba32dd30daa04b8924ae5e191092d143e4883e17026151c08c",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1003.npz": "4180d31c9a3484209134766e6250549fcff88da762021fcc58754a530ce0d0b7",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1004.npz": "9cd6b9a0025f5f0602f53ef0c97d88ade97e7a4c69b11b343b9346e157094a6b",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1005.npz": "e1918e2265e99f4f63c2505f95cca149fe1806fff6041f715c84cd24c533ad90",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1006.npz": "91bf9dae1ecbb1485bb20dd85265641069bb2e16860a941724b73ee2ac143640",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1007.npz": "1777e1c7c5a98e65d38a13d2eb29d76184ceb8730e395bf1d6628186e921a8a1"
+  },
+  "heldout_trajectories": [
+    "seed-1006.npz",
+    "seed-1007.npz"
+  ],
+  "source_sha256": "18a0adb224f5cb79406b97290d431d815e3cfd5e3440c3afebc8b9ab951b60f8",
+  "heldout_weighted_mse": 2.418041549390182e-05,
+  "training_frames": 9000,
+  "heldout_frames": 3000,
+  "actor_sha256": "576c4e4d49b3a4afebd597b0c7c99a93a5a344bcffcc2fbf1a42b569c8d909a4"
+}

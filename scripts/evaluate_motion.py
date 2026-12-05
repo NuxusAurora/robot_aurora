@@ -18,10 +18,14 @@ POLICY='step-in-place-v1-30s-20seeds'
 
 def trial(task):
  path,seed,*protocol=task;torch.set_num_threads(1)
- feedback=bool(protocol and protocol[0]=='feedback-v2')
+ feedback=bool(protocol and protocol[0] in ('feedback-v2','feedback-v3'))
+ phase=bool(protocol and protocol[0]=='feedback-v3')
  if feedback:
   from core.locomotion.feedback_policy import FeedbackActor
-  actor=FeedbackActor.load(path)
+  if phase:
+   from core.locomotion.phase_policy import PhaseActor
+   actor=PhaseActor.load(path)
+  else:actor=FeedbackActor.load(path)
  else:actor=MotionActor.load(path)
  env=MotionEnv(f'motion-eval-{seed}')
  rng=np.random.default_rng(seed)
@@ -34,7 +38,10 @@ def trial(task):
   for decision in range(1500):
    if feedback:
     from core.locomotion.feedback_policy import FeedbackObservation
-    observation=FeedbackObservation.encode(env,previous,env.data.time)
+    if phase:
+     from core.locomotion.phase_policy import PhaseObservation
+     observation=PhaseObservation.encode(env,previous,env.data.time)
+    else:observation=FeedbackObservation.encode(env,previous,env.data.time)
    else:observation=MotionObservation.encode(env.last_verified_sample,previous,env.data.time)
    correction=actor.predict(observation);previous=np.array(correction.unit)
    for _ in range(10):
@@ -66,7 +73,7 @@ def trial(task):
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('actor',type=Path)
  p.add_argument('--trials',type=int,default=20);p.add_argument('--workers',type=int,default=8)
- p.add_argument('--protocol',choices=('v1','feedback-v2'),default='v1')
+ p.add_argument('--protocol',choices=('v1','feedback-v2','feedback-v3'),default='v1')
  args=p.parse_args()
  if not 1<=args.trials<=20 or not 1<=args.workers<=8:p.error('invalid bounded trial request')
  actor=args.actor.resolve();digest=hashlib.sha256(actor.read_bytes()).hexdigest()

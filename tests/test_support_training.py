@@ -21,3 +21,19 @@ class SupportTrainingTests(unittest.TestCase):
         self.assertFalse(terminated)
         self.assertTrue(truncated)
         self.assertEqual(info['steps'],20)
+
+    def test_reward_scaling_preserves_physics_and_termination(self):
+        from scripts.train_support_normalized import make_env
+        from evolution.training.motion_env import REFERENCE
+        raw=SupportTrainingEnv(reference=REFERENCE,horizon=1500)
+        scaled=make_env(REFERENCE)
+        try:
+            a,_=raw.reset(seed=87);b,_=scaled.reset(seed=87)
+            np.testing.assert_array_equal(a,b)
+            out_raw=raw.step(np.zeros(12));out_scaled=scaled.step(np.zeros(12))
+            np.testing.assert_array_equal(out_raw[0],out_scaled[0])
+            self.assertAlmostEqual(out_scaled[1],out_raw[1]*.01)
+            self.assertEqual(out_scaled[2:4],out_raw[2:4])
+            self.assertEqual(out_scaled[4]['steps'],out_raw[4]['steps'])
+        finally:
+            raw.close();scaled.close()

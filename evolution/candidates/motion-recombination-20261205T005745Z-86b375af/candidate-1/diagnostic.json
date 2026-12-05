@@ -1,0 +1,212 @@
+{
+  "qualified": false,
+  "trials": [
+    {
+      "seed": 500000,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.1166269998087029,
+      "mechanical_work_j": 343.26495204469336,
+      "peak_tilt_rad": 0.09130159146249534,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500001,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11369282507753806,
+      "mechanical_work_j": 342.74621654095785,
+      "peak_tilt_rad": 0.09092073764232361,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500003,
+      "steps": 6684,
+      "failure": "guardian: joint velocity outside range: left_ankle_pitch_joint",
+      "lift_events": [
+        0,
+        1
+      ],
+      "alternation": [
+        1
+      ],
+      "displacement_m": 0.08877940526595918,
+      "mechanical_work_j": 159.77741631206933,
+      "peak_tilt_rad": 0.08899034091629149,
+      "passed": false,
+      "reasons": [
+        "guardian: joint velocity outside range: left_ankle_pitch_joint",
+        "incomplete duration",
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    },
+    {
+      "seed": 500004,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11742438001518443,
+      "mechanical_work_j": 348.2639294034668,
+      "peak_tilt_rad": 0.09161623546957565,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500009,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        3
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "displacement_m": 0.11738043364233702,
+      "mechanical_work_j": 340.20479293721695,
+      "peak_tilt_rad": 0.09129001396653491,
+      "passed": false,
+      "reasons": [
+        "nonalternating foot lifts"
+      ]
+    },
+    {
+      "seed": 500010,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        1,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1
+      ],
+      "displacement_m": 0.12142867750539835,
+      "mechanical_work_j": 341.80945572718423,
+      "peak_tilt_rad": 0.09266293156926134,
+      "passed": false,
+      "reasons": [
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    },
+    {
+      "seed": 500013,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11646367720957046,
+      "mechanical_work_j": 340.7662348943988,
+      "peak_tilt_rad": 0.09066047236286165,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500014,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11735338615801312,
+      "mechanical_work_j": 339.1818851574263,
+      "peak_tilt_rad": 0.09099863586117636,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500015,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11404909903109647,
+      "mechanical_work_j": 337.32913736181195,
+      "peak_tilt_rad": 0.09137088087824319,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500019,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11373655356366218,
+      "mechanical_work_j": 335.21882831977234,
+      "peak_tilt_rad": 0.09148342857750207,
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}

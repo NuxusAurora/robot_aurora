@@ -1,0 +1,14 @@
+/home/nuxusaurora/code/robot_aurora/evolution/candidates/distilled-support-20261205T004615Z-4fa5f0b8
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/scripts/distill_motion_demonstrations.py", line 71, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/nuxusaurora/code/robot_aurora/scripts/distill_motion_demonstrations.py", line 47, in main
+    'dataset_sha256':{str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nuxusaurora/code/robot_aurora/scripts/distill_motion_demonstrations.py", line 47, in <dictcomp>
+    'dataset_sha256':{str(f.relative_to(ROOT)):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},
+                          ^^^^^^^^^^^^^^^^^^^
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 730, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: 'artifacts/reports/nb08/teacher-demonstrations-v1/seed-1000.npz' is not in the subpath of '/home/nuxusaurora/code/robot_aurora' OR one path is relative and the other is absolute.

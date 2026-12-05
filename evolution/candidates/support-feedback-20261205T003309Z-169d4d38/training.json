@@ -1,0 +1,27 @@
+{
+  "schema": "g1-locomotion-feedback-v2",
+  "status": "trained_unqualified",
+  "arguments": {
+    "timesteps": 0,
+    "envs": 1,
+    "seed": 402,
+    "reference": "artifacts/reports/nb08/reference_shallow_crouch.npz",
+    "angular_gain": 0.5,
+    "bc_epochs": 20000
+  },
+  "source_sha256": {
+    "scripts/train_support_feedback.py": "f8f98985066d9605afacdf30e3a2a1afee5de1551b13a164aaaba31c1a7f5054",
+    "core/locomotion/feedback_policy.py": "ea952923a19eb7ab9f007b51fe953818594393f1a48b4e562da48a0df8cebac3",
+    "core/locomotion/spinal.py": "5e9b908db1d0d3b930a483100cb22e4662e41d14ac09d1a31db8b5f1539daa2d",
+    "simulation/motion_env.py": "844df3855f0457d5019bc5b10405c5207d44b2cb34ef420f1aa202952462cce0",
+    "evolution/training/feedback_env.py": "f61dd37654faf0e554b2ca615b36366aa47d035b05bb51c7e9055b430c06d7e5",
+    "evolution/training/motion_env.py": "91c70a1d3d05769b83df385a2a6d0250e1bc4017fd926529ec60442b1e9982de",
+    "evolution/experiments/gait_reference.py": "e219e1c103ac44ed191dfa46e1247e5b7834cbef976effce7ccf37b8687d0c02"
+  },
+  "teacher": "offline synthetic IK + position/orientation feedback, not deployed",
+  "qualified": false,
+  "reference_sha256": "ed300f062ea9da19e531d0597a2ec7f8933fc58ae1736be2224b3b89f08f9fd1",
+  "collected_decisions": 0,
+  "imitation_mse": 0.00013208648306317627,
+  "actor_sha256": "47d923adcc0b122f6bc12b3beb32f061050cbd31a66479996c2fe53cdf13a1b9"
+}

@@ -23,7 +23,7 @@ from stable_baselines3.common.vec_env import SubprocVecEnv
 from stable_baselines3.common.logger import configure
 from core.locomotion.feedback_policy import FeedbackActor, FeedbackObservation, SCHEMA
 from core.locomotion.protocol import SCALE
-from evolution.training.feedback_env import FeedbackTrainingEnv
+from evolution.training.support_env import SupportTrainingEnv
 from evolution.experiments.gait_reference import GaitReference
 from simulation.motion_env import MotionEnv
 
@@ -50,7 +50,7 @@ class Checkpoints(BaseCallback):
 
 
 def make_env(reference):
-    return Monitor(FeedbackTrainingEnv(reference=reference, horizon=1500))
+    return Monitor(SupportTrainingEnv(reference=reference, horizon=1500))
 
 
 def main():
@@ -59,10 +59,13 @@ def main():
     parser.add_argument('--envs', type=int, default=6)
     parser.add_argument('--seed', type=int, default=400)
     parser.add_argument('--reference', type=str)
+    parser.add_argument('--parent-actor',type=str)
+    parser.add_argument('--learning-rate',type=float,default=.0001)
+    parser.add_argument('--log-std',type=float,default=-3.5)
     parser.add_argument('--angular-gain',type=float,default=2.)
     parser.add_argument('--bc-epochs', type=int, default=20000)
     args = parser.parse_args()
-    if not 1 <= args.envs <= 8 or args.timesteps < 0 or args.bc_epochs < 1 or not 0 <= args.angular_gain <= 2.:
+    if not 1 <= args.envs <= 8 or args.timesteps < 0 or args.bc_epochs < 1 or not 0 <= args.angular_gain <= 2. or not 0 < args.learning_rate <= .001 or not -6 <= args.log_std <= -2:
         parser.error('invalid bounded budget')
     torch.set_num_threads(1)
     torch.manual_seed(args.seed)
@@ -71,7 +74,7 @@ def main():
     directory.mkdir()
     sources = [Path(__file__), ROOT/'core/locomotion/feedback_policy.py',
                ROOT/'core/locomotion/spinal.py', ROOT/'simulation/motion_env.py',
-               ROOT/'evolution/training/feedback_env.py', ROOT/'evolution/training/motion_env.py',
+               ROOT/'evolution/training/support_env.py', ROOT/'evolution/training/feedback_env.py', ROOT/'evolution/training/motion_env.py',
                ROOT/'evolution/experiments/gait_reference.py']
     manifest = {'schema': SCHEMA, 'status': 'running', 'arguments': vars(args),
                 'source_sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},
@@ -102,10 +105,10 @@ def main():
     model = None
     try:
         model = PPO('MlpPolicy', env, device='cpu', seed=args.seed, n_steps=256, batch_size=256,
-                    n_epochs=5, learning_rate=.0001, gamma=.999, gae_lambda=.95,
+                    n_epochs=5, learning_rate=args.learning_rate, gamma=.999, gae_lambda=.95,
                     clip_range=.15, target_kl=.025, ent_coef=0.,
                     policy_kwargs={'net_arch': {'pi':[128,128], 'vf':[128,128]},
-                                   'activation_fn':nn.Tanh, 'log_std_init':-3.5})
+                                   'activation_fn':nn.Tanh, 'log_std_init':args.log_std})
         network = nn.Sequential(*model.policy.mlp_extractor.policy_net.children(), model.policy.action_net)
         # Only explicit teacher inputs are enabled during imitation; PPO can learn all others.
         enabled = [1,2,4,5,7,8,*range(88,96),108,111,114]
@@ -116,7 +119,11 @@ def main():
         positions = pelvis.copy(); positions[:,1] *= .85
         velocity = np.gradient(positions,.02,axis=0)
         optimizer = torch.optim.Adam(network.parameters(), lr=.001)
-        for epoch in range(args.bc_epochs):
+        if args.parent_actor:
+            network.load_state_dict(FeedbackActor.load(args.parent_actor).net.state_dict())
+            manifest['parent_sha256']=hashlib.sha256(Path(args.parent_actor).read_bytes()).hexdigest()
+        loss=torch.tensor(float('nan')) if args.parent_actor else torch.tensor(0.)
+        for epoch in range(0 if args.parent_actor else args.bc_epochs):
             if epoch == args.bc_epochs*3//4:
                 for group in optimizer.param_groups: group["lr"] = .0001
             index = rng.integers(0,len(times),256)
@@ -144,14 +151,14 @@ def main():
             y = torch.tensor(np.clip(offsets/SCALE,-1,1),dtype=torch.float32)
             loss = (network(torch.tensor(x))-y).square().mean()
             optimizer.zero_grad(); loss.backward(); optimizer.step()
-        print('Synthetic teacher imitation MSE:',float(loss.detach()),flush=True)
+        print('Parent loaded' if args.parent_actor else f'Synthetic teacher imitation MSE: {float(loss.detach())}',flush=True)
         export_actor(model,directory/'imitation.pt')
         model.set_logger(configure(str(directory),['csv']))
         if args.timesteps:
             model.learn(args.timesteps,callback=Checkpoints(directory))
         model.save(directory/'ppo.zip'); export_actor(model,directory/'actor.pt')
         manifest.update(status='trained_unqualified',collected_decisions=model.num_timesteps,
-                        imitation_mse=float(loss.detach()),
+                        imitation_mse=None if args.parent_actor else float(loss.detach()),
                         actor_sha256=hashlib.sha256((directory/'actor.pt').read_bytes()).hexdigest())
         (directory/'training.json').write_text(json.dumps(manifest,indent=2)+'\n')
         print('Finished:',directory,flush=True)

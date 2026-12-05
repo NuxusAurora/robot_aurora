@@ -1,0 +1,46 @@
+"""Explicit classical offline teacher experiment. NEVER a neural/runtime qualification."""
+import sys,json,math,multiprocessing
+from pathlib import Path
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+ROOT=Path(__file__).resolve().parents[3];sys.path.insert(0,str(ROOT))
+from core.locomotion.protocol import MotionCommand,MotionCorrection,SCALE
+from simulation.motion_env import MotionEnv
+from core.guardian.safety import SafetyTrip
+
+def trial(params):
+ kp,kd=params
+ with np.load(ROOT/'artifacts/reports/nb08/reference_slow_transfer.npz') as data:
+  actions=data['actions'];positions=data['pelvis']
+ env=MotionEnv('offline-teacher');env.submit_motion(MotionCommand(action='step_in_place',timeout_steps=15000,sequence_id=1))
+ consecutive=[0,0];lifts=[0,0];failure=None
+ try:
+  for decision in range(1500):
+   state=env.last_verified_sample.state
+   w,x,y,z=state.orientation
+   roll=math.atan2(2*(w*x+y*z),1-2*(x*x+y*y));pitch=math.asin(np.clip(2*(w*y-z*x),-1,1))
+   offsets=actions[decision]*SCALE
+   error=env.data.qpos[:3]-positions[decision]
+   target_v=(positions[decision+1]-positions[decision])/.02
+   velocity=np.array(state.linear_velocity)-target_v
+   cr=np.clip(-kp*error[1]-kd*velocity[1],-.12,.12)
+   cp=np.clip(kp*error[0]+kd*velocity[0],-.12,.12)
+   offsets[[5,11]]+=cr;offsets[[1,7]]-=cr
+   offsets[[4,10]]+=cp;offsets[[0,6]]-=cp
+   correction=MotionCorrection.from_array(np.clip(offsets/SCALE,-1,1))
+   for _ in range(10):
+    env.step(correction=correction)
+    state=env.last_verified_sample.state
+    if state.base_height<.69 or 2*math.asin(min(1.,math.hypot(*state.orientation[1:3])))>.30:
+     failure='fall';break
+   if failure:break
+   for side,contact in enumerate((state.foot_contact.left,state.foot_contact.right)):
+    consecutive[side]=consecutive[side]+1 if not contact else 0
+    if consecutive[side]==5:lifts[side]+=1
+ except SafetyTrip as error:failure=str(error)
+ return {'kp':kp,'kd':kd,'steps':env.steps,'failure':failure,'lifts':lifts,'xy':env.data.qpos[:2].tolist()}
+if __name__=='__main__':
+ with ProcessPoolExecutor(max_workers=4,mp_context=multiprocessing.get_context('spawn')) as pool:
+  rows=list(pool.map(trial,[(p,d) for p in (2.,4.,6.) for d in (.5,1.,2.)]))
+ Path(__file__).with_suffix('.json').write_text(json.dumps(rows,indent=2)+'\n')
+ for row in rows:print(row)

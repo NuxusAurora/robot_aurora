@@ -17,8 +17,12 @@ from simulation.motion_env import MotionEnv
 POLICY='step-in-place-v1-30s-20seeds'
 
 def trial(task):
- path,seed=task;torch.set_num_threads(1)
- actor=MotionActor.load(path)
+ path,seed,*protocol=task;torch.set_num_threads(1)
+ feedback=bool(protocol and protocol[0]=='feedback-v2')
+ if feedback:
+  from core.locomotion.feedback_policy import FeedbackActor
+  actor=FeedbackActor.load(path)
+ else:actor=MotionActor.load(path)
  env=MotionEnv(f'motion-eval-{seed}')
  rng=np.random.default_rng(seed)
  env.reset(0.,roll_rad=float(rng.uniform(-.003,.003)),pitch_rad=float(rng.uniform(-.003,.003)))
@@ -28,7 +32,10 @@ def trial(task):
  foot_ids=[[g for g,s in env.robot.foot_geoms.items() if s==side] for side in ('left','right')]
  try:
   for decision in range(1500):
-   observation=MotionObservation.encode(env.last_verified_sample,previous,env.data.time)
+   if feedback:
+    from core.locomotion.feedback_policy import FeedbackObservation
+    observation=FeedbackObservation.encode(env,previous,env.data.time)
+   else:observation=MotionObservation.encode(env.last_verified_sample,previous,env.data.time)
    correction=actor.predict(observation);previous=np.array(correction.unit)
    for _ in range(10):
     env.step(correction=correction)
@@ -59,16 +66,17 @@ def trial(task):
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('actor',type=Path)
  p.add_argument('--trials',type=int,default=20);p.add_argument('--workers',type=int,default=8)
+ p.add_argument('--protocol',choices=('v1','feedback-v2'),default='v1')
  args=p.parse_args()
  if not 1<=args.trials<=20 or not 1<=args.workers<=8:p.error('invalid bounded trial request')
  actor=args.actor.resolve();digest=hashlib.sha256(actor.read_bytes()).hexdigest()
  output=ROOT/'artifacts/reports/nb08'/('evaluation-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ-')+uuid4().hex[:8])
  output.mkdir()
  with ProcessPoolExecutor(max_workers=args.workers,mp_context=multiprocessing.get_context('spawn')) as pool:
-  rows=list(pool.map(trial,[(actor,500000+i) for i in range(args.trials)]))
+  rows=list(pool.map(trial,[(actor,500000+i,args.protocol) for i in range(args.trials)]))
  assert hashlib.sha256(actor.read_bytes()).hexdigest()==digest
  (output/'trials.json').write_text(json.dumps(rows,indent=2)+'\n')
- result={'policy':POLICY,'actor_sha256':digest,'trials':len(rows),'passed_trials':sum(r['passed'] for r in rows),
+ result={'policy':POLICY,'protocol':args.protocol,'actor_sha256':digest,'trials':len(rows),'passed_trials':sum(r['passed'] for r in rows),
          'qualified':len(rows)==20 and all(r['passed'] for r in rows),
          'trials_sha256':hashlib.sha256((output/'trials.json').read_bytes()).hexdigest()}
  (output/'summary.json').write_text(json.dumps(result,indent=2)+'\n')

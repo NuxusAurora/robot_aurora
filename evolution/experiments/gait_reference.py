@@ -10,7 +10,7 @@ def smooth(t):
     return t*t*t*(10+t*(-15+6*t))
 
 class GaitReference:
-    def __init__(self,period=6.,stride=.06,clearance=.015,sway=.095):
+    def __init__(self,period=6.,stride=.06,clearance=.015,sway=.095,transfer=.3,swing_start=.35,swing_duration=.4):
         self.model=mujoco.MjModel.from_xml_path(str(SCENE))
         self.data=mujoco.MjData(self.model)
         self.robot=G1Robot(self.model)
@@ -25,6 +25,7 @@ class GaitReference:
         for side in range(2):
             self.data.qpos[self.qindices[side*6+3]]=.05
         self.period,self.stride,self.clearance,self.sway=period,stride,clearance,sway
+        self.transfer,self.swing_start,self.swing_duration=transfer,swing_start,swing_duration
 
     def targets(self,time):
         pelvis=self.initial[:3].copy()
@@ -46,9 +47,9 @@ class GaitReference:
             feet[side][0]+=completed*self.stride
         direction=1 if support==0 else -1
         prior=0 if index==0 else -direction*self.sway
-        pelvis[1]=prior+(direction*self.sway-prior)*smooth(u/.3)
+        pelvis[1]=prior+(direction*self.sway-prior)*smooth(u/self.transfer)
         pelvis[0]=self.initial[0]+index*self.stride/2 + self.stride/2*smooth((u-.7)/.3)
-        progress=smooth((u-.35)/.4)
+        progress=smooth((u-self.swing_start)/self.swing_duration)
         feet[swing][0]+=self.stride*progress
         feet[swing][2]+=self.clearance*math.sin(math.pi*progress)**2
         return pelvis,feet

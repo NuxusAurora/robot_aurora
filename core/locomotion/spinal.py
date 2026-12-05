@@ -28,6 +28,7 @@ class MotionSpinalCord(StandingSpinalCord):
         desired=list(self._stand_targets)
         for axis,value in zip(self.motion_axes,correction.offsets(),strict=True):
             lo,hi=self.limits[axis].target_rad
+            if self.limits[axis].name.endswith("knee_joint"):lo=max(0.,lo)
             desired[axis]=max(lo,min(hi,desired[axis]+value))
         delta=MAX_TARGET_SPEED*timestep
         return tuple(max(old-delta,min(target,old+delta)) for old,target in zip(previous,desired,strict=True))

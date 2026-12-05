@@ -22,6 +22,17 @@ class TerrainTests(unittest.TestCase):
         self.assertEqual(len(env.ground),6)
         self.assertGreater(env.last_verified_sample.foot_normal_force_n.left,0)
 
+    def test_slope_reset_composes_local_perturbation(self):
+        env=MotionEnv('slope-reset',TerrainSpec(kind='slope',slope_deg=10.))
+        env.reset(roll_rad=.001,pitch_rad=.002)
+        pitch=.002-np.radians(10.)
+        cr,sr=np.cos(.001/2),np.sin(.001/2)
+        cp,sp=np.cos(pitch/2),np.sin(pitch/2)
+        np.testing.assert_allclose(env.data.qpos[3:7],(cp*cr,cp*sr,sp*cr,-sp*sr),atol=1e-12)
+        np.testing.assert_allclose(env.last_verified_sample.state.orientation,env.data.qpos[3:7])
+        env.reset()
+        np.testing.assert_allclose(env.data.qpos[3:7],env.model.key_qpos[env.robot.stand_key,3:7])
+
     def test_invalid_terrain_parameters(self):
         for kwargs in ({'slope_deg':16.},{'friction':0.},{'height_m':float('nan')},{'seed':-1}):
             with self.assertRaises(ValidationError):TerrainSpec(**kwargs)

@@ -7,6 +7,7 @@ from simulation.robot import G1Robot
 from core.interfaces.robot_state import FootContact,FootLoads
 import mujoco
 import numpy as np
+import math
 from threading import RLock
 
 class MotionEnv(MujocoEnv):
@@ -37,8 +38,11 @@ class MotionEnv(MujocoEnv):
         state=sample.state.model_copy(update={'foot_contact':FootContact(left=foot.left>1e-6,right=foot.right>1e-6)})
         return sample.model_copy(update={'state':state,'foot_normal_force_n':foot})
 
-    def reset(self,*args,**kwargs):
-        super().reset(*args,**kwargs)
+    def reset(self,lift_m=0.,*,roll_rad=0.,pitch_rad=0.):
+        # Perturbations are relative to the slope frame, rather than replacing it.
+        if self.terrain.spec.kind=='slope':
+            pitch_rad-=math.radians(self.terrain.spec.slope_deg)
+        super().reset(lift_m,roll_rad=roll_rad,pitch_rad=pitch_rad)
         self.spinal=MotionSpinalCord(self._applied,tuple(j['name'] for j in self.robot.joints),self.robot.limits)
 
     def submit_motion(self,command):

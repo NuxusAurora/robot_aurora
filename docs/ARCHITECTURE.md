@@ -51,3 +51,9 @@ NB-02 在 `run.json` 中保存输入动作表、接令记录 `control_events` �
 `core/memory` 保存模型快照、SQLite 事件、正式版本指针和调用预算。`core/evaluator` 独立执行固定/保留试验及旧版本回归，决定通过或淘汰。激活以事务检查当前正式基线是否仍匹配评估；版本切换只在任务之间发生。`scripts/run_robot.py` 在物理循环开始前调用 Sol，`apps/runtime/tasks.py` 只执行严格目标和已接受的模型快照。[模块契约](MODULE_CONTRACTS.md) · [进化协议](EVOLUTION_PROTOCOL.md)
 
 目前只实现原站立协议，没有改变四踝输出为全身步态，也没有扩大 Guardian 安全边界。行走、转向与复杂地形仍需独立阶段设计与验收。
+
+## NB-08 隔离运动实验（尚未晋级）
+
+用户要求继续完成运动能力后，新增 `core/locomotion` 与 `simulation/motion_env.py`。使用独立 `g1-locomotion-v1` 神经协议，12 个腿部目标偏移经固定技能限幅/速率限制，再由未改动的 Guardian 在每个物理步授权。旧站立执行路径和权重格式保持原样。运动技能的真实名称单独保留；限时监控仅复用已有 watchdog 信封。
+
+离线运动学参考是公开标注的训练教师；运行时网络通过 PyTorch 输出修正。未通过独立物理验收的运动模型不进入 Brain 的正式技能白名单。地形在内存构建，足部接触包含所有地形碰撞体。[进行中报告](NB08_REPORT.md)。

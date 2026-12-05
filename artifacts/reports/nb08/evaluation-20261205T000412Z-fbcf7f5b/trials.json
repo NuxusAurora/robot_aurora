@@ -1,0 +1,42 @@
+[
+  {
+    "seed": 500000,
+    "steps": 67,
+    "failure": "guardian: joint position outside range: right_knee_joint",
+    "lift_events": [
+      0,
+      0
+    ],
+    "alternation": [],
+    "displacement_m": 4.31072996325399e-05,
+    "mechanical_work_j": 0.6311407266472575,
+    "peak_tilt_rad": 0.002797960738562101,
+    "passed": false,
+    "reasons": [
+      "guardian: joint position outside range: right_knee_joint",
+      "incomplete duration",
+      "insufficient sustained lifts on both feet",
+      "nonalternating foot lifts"
+    ]
+  },
+  {
+    "seed": 500001,
+    "steps": 61,
+    "failure": "guardian: joint position outside range: right_knee_joint",
+    "lift_events": [
+      0,
+      0
+    ],
+    "alternation": [],
+    "displacement_m": 0.0006196580606687283,
+    "mechanical_work_j": 0.7056020742305672,
+    "peak_tilt_rad": 0.002212449429511787,
+    "passed": false,
+    "reasons": [
+      "guardian: joint position outside range: right_knee_joint",
+      "incomplete duration",
+      "insufficient sustained lifts on both feet",
+      "nonalternating foot lifts"
+    ]
+  }
+]

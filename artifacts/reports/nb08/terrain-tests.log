@@ -1,0 +1,18 @@
+test_actual_contact_friction_and_box_support (test_terrains.TerrainTests.test_actual_contact_friction_and_box_support) ... FAIL
+test_invalid_terrain_parameters (test_terrains.TerrainTests.test_invalid_terrain_parameters) ... ok
+test_rough_reproducible_and_stairs_height (test_terrains.TerrainTests.test_rough_reproducible_and_stairs_height) ... ok
+test_slope_pose_and_normal (test_terrains.TerrainTests.test_slope_pose_and_normal) ... ok
+
+======================================================================
+FAIL: test_actual_contact_friction_and_box_support (test_terrains.TerrainTests.test_actual_contact_friction_and_box_support)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/tests/test_terrains.py", line 33, in test_actual_contact_friction_and_box_support
+    if env.robot.floor in contact.geom:self.assertAlmostEqual(contact.friction[0],.25)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: np.float64(0.6) != 0.25 within 7 places (np.float64(0.35) difference)
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.670s
+
+FAILED (failures=1)

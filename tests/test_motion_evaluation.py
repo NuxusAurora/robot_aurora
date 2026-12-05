@@ -1,0 +1,19 @@
+import tempfile
+import unittest
+from pathlib import Path
+import torch
+from core.locomotion.policy import MotionActor
+from scripts.evaluate_motion import trial
+
+class MotionEvaluationTests(unittest.TestCase):
+    def test_standing_still_does_not_pass_as_stepping(self):
+        torch.set_num_threads(1)
+        actor=MotionActor()
+        with torch.no_grad():
+            for p in actor.parameters():p.zero_()
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'actor.pt';actor.save(path)
+            result=trial((path,500000))
+        self.assertFalse(result['passed'])
+        self.assertEqual(result['lift_events'],[0,0])
+        self.assertIn('insufficient sustained lifts on both feet',result['reasons'])

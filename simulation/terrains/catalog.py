@@ -10,7 +10,7 @@ from simulation.robot import SCENE
 class TerrainSpec(CommandRecord):
     kind: Literal['flat','slope','stairs','rough']='flat'
     slope_deg: Annotated[float,Field(ge=0,le=15,allow_inf_nan=False)]=0.
-    friction: Annotated[float,Field(ge=.2,le=1.5,allow_inf_nan=False)]=1.
+    friction: Annotated[float,Field(ge=.2,le=1.5,allow_inf_nan=False)]=.6
     height_m: Annotated[float,Field(gt=0,le=.06,allow_inf_nan=False)]=.02
     seed: Annotated[int,Field(ge=0,lt=2**32)]=0
 
@@ -36,14 +36,14 @@ class Terrain:
         spec=mujoco.MjSpec.from_file(str(SCENE))
         floor=spec.geom('floor')
         floor.friction=(self.spec.friction,.005,.0001)
-        floor.priority=1
+        floor.priority=2
         if self.spec.kind=='slope':
             angle=-math.radians(self.spec.slope_deg)
             floor.quat=(math.cos(angle/2),0,math.sin(angle/2),0)
         for i,(x,y,hx,hy,height) in enumerate(self.boxes):
             spec.worldbody.add_geom(name=f'terrain_{i}',type=mujoco.mjtGeom.mjGEOM_BOX,
                 pos=(x,y,height/2),size=(hx,hy,height/2),friction=(self.spec.friction,.005,.0001),
-                rgba=(.4,.5,.6,1),priority=1)
+                rgba=(.4,.5,.6,1),priority=2)
         model=spec.compile()
         if self.spec.kind=='slope':
             key=model.key('stand').id

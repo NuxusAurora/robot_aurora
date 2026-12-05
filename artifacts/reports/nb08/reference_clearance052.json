@@ -1,0 +1,18 @@
+{
+  "generator": "evolution.experiments.bounded_reference.BoundedGaitReference",
+  "parameters": {
+    "crouch": 0.01,
+    "period": 12.0,
+    "stride": 0.0,
+    "clearance": 0.052,
+    "sway": 0.12,
+    "transfer": 0.6,
+    "swing_start": 0.65,
+    "swing_duration": 0.3
+  },
+  "times": "numpy.arange(1501)*.02",
+  "frames": 1501,
+  "saturated_frames": 0,
+  "sha256": "a748ee4530b8167f0718481db6df9250ddaf62384d56643ec17b7e20df18405d",
+  "role": "offline teacher only; not a deployed controller"
+}

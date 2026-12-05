@@ -41,8 +41,23 @@ class MotionEnv(MujocoEnv):
     def reset(self,lift_m=0.,*,roll_rad=0.,pitch_rad=0.):
         # Perturbations are relative to the slope frame, rather than replacing it.
         if self.terrain.spec.kind=='slope':
+            if not math.isfinite(roll_rad) or not math.isfinite(pitch_rad):
+                raise ValueError('initial pelvis angles must be finite')
             pitch_rad-=math.radians(self.terrain.spec.slope_deg)
-        super().reset(lift_m,roll_rad=roll_rad,pitch_rad=pitch_rad)
+            cr,sr=math.cos(roll_rad/2),math.sin(roll_rad/2)
+            cp,sp=math.cos(pitch_rad/2),math.sin(pitch_rad/2)
+            with self._lock:
+                # Use the keyframe path even when the composed angle is exactly
+                # zero; the legacy reset intentionally skips zero perturbations.
+                key=self.robot.stand_key
+                original=self.model.key_qpos[key,3:7].copy()
+                try:
+                    self.model.key_qpos[key,3:7]=(cp*cr,cp*sr,sp*cr,-sp*sr)
+                    super().reset(lift_m)
+                finally:
+                    self.model.key_qpos[key,3:7]=original
+        else:
+            super().reset(lift_m,roll_rad=roll_rad,pitch_rad=pitch_rad)
         self.spinal=MotionSpinalCord(self._applied,tuple(j['name'] for j in self.robot.joints),self.robot.limits)
 
     def submit_motion(self,command):

@@ -1,0 +1,35 @@
+{
+  "stage": "NB-08",
+  "project_complete": false,
+  "stepping_qualified": false,
+  "best_full_evaluation": {
+    "passed": 18,
+    "trials": 20,
+    "required_passed": 20,
+    "actor": "evolution/candidates/motion-recombination-20261205T005745Z-86b375af/candidate-2/actor.pt",
+    "report": "artifacts/reports/nb08/evaluation-20261205T005910Z-4794202e",
+    "all_trials_completed_30s": true,
+    "guardian_stops": 0
+  },
+  "latest_hardcase_candidates_passed": [
+    16,
+    4
+  ],
+  "tests": {
+    "run": 108,
+    "passed": 107,
+    "skipped": 1,
+    "log": "artifacts/reports/nb08/regression-phase.log"
+  },
+  "protected_baseline": "artifacts/reports/nb08/protected-baseline.json",
+  "active_standing_model": "9512440835f446d2ac262c575379e587",
+  "pending": [
+    "robust repeated stepping and stopping transitions",
+    "independent locomotion registry and runtime integration",
+    "forward and backward walking",
+    "turning",
+    "distance control",
+    "terrain-specific training and unseen-terrain evaluation"
+  ],
+  "background_training_running": false
+}

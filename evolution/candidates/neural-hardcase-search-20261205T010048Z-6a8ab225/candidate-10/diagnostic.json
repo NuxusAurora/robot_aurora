@@ -1,0 +1,52 @@
+{
+  "qualified": false,
+  "diagnostic_seeds": [
+    500003,
+    500005
+  ],
+  "trials": [
+    {
+      "seed": 500003,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        0
+      ],
+      "alternation": [
+        0,
+        0
+      ],
+      "displacement_m": 0.11216618866355611,
+      "mechanical_work_j": 336.5519399408668,
+      "peak_tilt_rad": 0.09279036688778675,
+      "passed": false,
+      "reasons": [
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    },
+    {
+      "seed": 500005,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        1
+      ],
+      "alternation": [
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.10474285455884905,
+      "mechanical_work_j": 331.7579954278568,
+      "peak_tilt_rad": 0.09111019656220672,
+      "passed": false,
+      "reasons": [
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    }
+  ]
+}

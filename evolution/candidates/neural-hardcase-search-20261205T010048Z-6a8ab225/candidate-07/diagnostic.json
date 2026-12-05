@@ -1,0 +1,52 @@
+{
+  "qualified": false,
+  "diagnostic_seeds": [
+    500003,
+    500005
+  ],
+  "trials": [
+    {
+      "seed": 500003,
+      "steps": 9665,
+      "failure": "guardian: joint velocity outside range: right_ankle_pitch_joint",
+      "lift_events": [
+        1,
+        0
+      ],
+      "alternation": [
+        0
+      ],
+      "displacement_m": 0.11668584551639839,
+      "mechanical_work_j": 220.48411227680472,
+      "peak_tilt_rad": 0.09275107952827794,
+      "passed": false,
+      "reasons": [
+        "guardian: joint velocity outside range: right_ankle_pitch_joint",
+        "incomplete duration",
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    },
+    {
+      "seed": 500005,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        0
+      ],
+      "alternation": [
+        0,
+        0
+      ],
+      "displacement_m": 0.10356754657693214,
+      "mechanical_work_j": 328.3975762196862,
+      "peak_tilt_rad": 0.09243964006100457,
+      "passed": false,
+      "reasons": [
+        "insufficient sustained lifts on both feet",
+        "nonalternating foot lifts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "qualified": false,
+  "diagnostic_seeds": [
+    500003,
+    500005
+  ],
+  "trials": [
+    {
+      "seed": 500003,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.12219850352877183,
+      "mechanical_work_j": 354.58518861562777,
+      "peak_tilt_rad": 0.09007507931550182,
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "seed": 500005,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11982270964823064,
+      "mechanical_work_j": 348.88435171949527,
+      "peak_tilt_rad": 0.09115657900156295,
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}

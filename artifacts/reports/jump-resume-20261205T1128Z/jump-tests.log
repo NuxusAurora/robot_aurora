@@ -1,0 +1,19 @@
+test_actor_bounds_and_zero_policy_cannot_pass_by_standing (tests.test_jump_experiment.JumpExperimentTests.test_actor_bounds_and_zero_policy_cannot_pass_by_standing) ... ok
+test_frozen_weights_and_holdout_replay (tests.test_jump_experiment.JumpExperimentTests.test_frozen_weights_and_holdout_replay) ... ok
+test_phase_network_loads_with_feedback_and_bounded_symmetric_actions (tests.test_jump_experiment.JumpExperimentTests.test_phase_network_loads_with_feedback_and_bounded_symmetric_actions) ... ok
+test_verdict_requires_motion_stability_and_safety (tests.test_jump_experiment.JumpExperimentTests.test_verdict_requires_motion_stability_and_safety) ... ok
+test_approved_training_is_interrupted_mid_stage_at_deadline (tests.test_experiment_review.ExperimentReviewTests.test_approved_training_is_interrupted_mid_stage_at_deadline) ... ok
+test_desktop_buttons_decide_the_selected_history_record (tests.test_experiment_review.ExperimentReviewTests.test_desktop_buttons_decide_the_selected_history_record) ... {"mission": "f8c869c0b31f49dda74a9d635ac98f82", "directory": "/tmp/tmp7hg2m3rx/registry/missions/f8c869c0b31f49dda74a9d635ac98f82", "pid": 1327759}
+{"mission": "f8c869c0b31f49dda74a9d635ac98f82", "status": "proposal_rejected", "attempts": 1, "rounds": 0, "report": "/tmp/tmp7hg2m3rx/registry/missions/f8c869c0b31f49dda74a9d635ac98f82/state.json"}
+{"mission": "544ad961aa1c4424820825d80216ce40", "directory": "/tmp/tmp7hg2m3rx/registry/missions/544ad961aa1c4424820825d80216ce40", "pid": 1327764}
+{"mission": "544ad961aa1c4424820825d80216ce40", "status": "interrupted", "attempts": 1, "rounds": 1, "report": "/tmp/tmp7hg2m3rx/registry/missions/544ad961aa1c4424820825d80216ce40/state.json"}
+ok
+test_jump_decision_preserves_original_goal_and_deadline (tests.test_experiment_review.ExperimentReviewTests.test_jump_decision_preserves_original_goal_and_deadline) ... ok
+test_qualified_candidate_must_replay_before_approved_goal_completes (tests.test_experiment_review.ExperimentReviewTests.test_qualified_candidate_must_replay_before_approved_goal_completes) ... ok
+test_real_jump_rejection_starts_second_round_and_interrupt_is_durable (tests.test_experiment_review.ExperimentReviewTests.test_real_jump_rejection_starts_second_round_and_interrupt_is_durable) ... ok
+test_registered_course_pauses_and_rejection_is_terminal (tests.test_experiment_review.ExperimentReviewTests.test_registered_course_pauses_and_rejection_is_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 14.046s
+
+OK

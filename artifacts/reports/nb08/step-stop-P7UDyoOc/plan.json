@@ -1,0 +1,13 @@
+{
+  "scope": "Isolated MuJoCo step-in-place to ordinary fixed stop, flat G1 at friction 0.40 and 0.60",
+  "gait": "evolution/candidates/low-friction-9rlw94My/rate/update-24000/actor.pt",
+  "gait_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+  "baseline": "artifacts/reports/nb08/low-friction-9rlw94My/final-stops.json",
+  "development": "7100000 and 7102000-series only for teacher and neural screening",
+  "training": "Distinct 7110000-series training and 7120000-series validation initial states on both surfaces. Supervised distillation from guarded simulated transitions, a fixed training budget, no deployment.",
+  "transition": "First 1.60 s neural braking, then fixed stand for 0.40 s, then native fixed stop for 2.00 s. Elapsed simulation time is measured from the request.",
+  "historical": {"seeds":[4769000,4769001],"request_s":[3.6,5.5,7.4,8.2,19.0,24.2]},
+  "unseen": {"7300000":[0.42,4.846,6.74,12.76,21.26,29.998],"7300001":[2.10,5.14,7.64,10.06,13.546,26.62],"7300002":[3.24,6.24,9.66,12.22,18.84,27.36],"7300003":[4.44,7.06,11.706,16.12,23.06,28.78]},
+  "qualification": "Freeze the gait and braking weights before evaluating. All 72 trials must complete in their actual guarded physics scene. No fall (height below 0.69 m or tilt above 0.30 rad), protection trip or lost contact during the 2 s native stop. During the final second require base linear speed at most 0.03 m/s, angular speed at most 0.10 rad/s, all joint speeds at most 0.15 rad/s and tilt at most 0.10 rad. Peak planar drift from capture at most 0.015 m. Each surface must cover left and right airborne requests at >=5 mm as well as double support. Recheck full 30 s stepping independently on both surfaces.",
+  "regression": "Existing fixed 30 s stepping Evaluators, project tests and SHA-256 of protected sources and active standing actor. No runtime promotion."
+}

@@ -1,0 +1,91 @@
+{
+  "status": "budget_exhausted",
+  "attempts": [
+    {
+      "outcome": "unsupported",
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/59499464305d4587b0ee8ae145a2bef9/attempt-1.json",
+      "sha256": "416d8a1c5200be88e9edfb7f7375fef74a8d54d44b298eca95571c8a905db83d",
+      "release": null
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "defect": 0,
+      "plan": {
+        "curriculum": "jump_in_place",
+        "reason": "根据受保护的物理试验选择神经候选，并在预留初态验收。"
+      },
+      "curriculum_revision": 0,
+      "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/59499464305d4587b0ee8ae145a2bef9/round-1/work-d51ad0d1dccc466e8bdb5db45da6e50a",
+      "model": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+      "evaluation": {
+        "id": "round-1",
+        "passed": false,
+        "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/59499464305d4587b0ee8ae145a2bef9/round-1/evaluations/decision.json",
+        "sha256": "9fee1e8ef0711ece866cb11ed649242176a169cf9f201a66fd3de695b2e84a68"
+      }
+    }
+  ],
+  "defects": [
+    {
+      "target": "jump",
+      "instruction": "下一轮训练跳跃高度至少要有0.25米",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "本地尚无通过本次高度验收并成功重放原指令的跳跃小脑。"
+      ],
+      "failed_phase": null,
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/59499464305d4587b0ee8ae145a2bef9/attempt-1.json",
+      "requested": {
+        "instruction": "下一轮训练跳跃高度至少要有0.25米",
+        "kind": "jump",
+        "min_clearance_m": 0.25,
+        "unmet": ""
+      },
+      "action": "design a measurable primitive and an independent qualification suite"
+    },
+    {
+      "target": "jump",
+      "instruction": "下一轮训练跳跃高度至少要有0.25米",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "双脚最低足底离地须达到 0.25 米。"
+      ],
+      "failed_phase": null,
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/59499464305d4587b0ee8ae145a2bef9/round-1/evaluations/decision.json",
+      "requested": {
+        "instruction": "下一轮训练跳跃高度至少要有0.25米",
+        "kind": "jump",
+        "min_clearance_m": 0.25,
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    }
+  ],
+  "capability_proposal": {
+    "needed_capability": "标准平地原地双脚跳一次并站稳",
+    "candidate_change": "在受 Guardian 保护的 MuJoCo 中用实测反馈训练跳跃小脑，独立验收后重放原任务。",
+    "measured_outcome": "起跳前站稳。双脚连续离地至少 20 毫秒，最低足底的峰值间隙至少 0.25 米。水平位移不超过 5 厘米，落地后无补步并连续站稳 2 秒。"
+  },
+  "offered_experiment": "jump_in_place",
+  "review": {
+    "decision": "approve",
+    "decided_at": 1796475236.576006,
+    "jump_parent": {
+      "file": "jump-parent-ul_dd14l.npy",
+      "sha256": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+      "source": "/home/nuxusaurora/code/robot_aurora/artifacts/reports/jump-025m-20261205/constrained/actor.npy"
+    },
+    "approved_plan": {
+      "needed_capability": "标准平地原地双脚跳一次并站稳",
+      "candidate_change": "在受 Guardian 保护的 MuJoCo 中用实测反馈训练跳跃小脑，独立验收后重放原任务。",
+      "measured_outcome": "起跳前站稳。双脚连续离地至少 20 毫秒，最低足底的峰值间隙至少 0.25 米。水平位移不超过 5 厘米，落地后无补步并连续站稳 2 秒。"
+    },
+    "deadline": 1796478836.576006
+  },
+  "continuous": false,
+  "experiment": "jump_in_place"
+}

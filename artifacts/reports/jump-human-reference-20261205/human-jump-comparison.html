@@ -1,0 +1,29 @@
+<style>
+#human-jump-results {color:var(--foreground);font-family:var(--font-sans,sans-serif);}
+#human-jump-results p {margin:0 0 .72rem;font-size:.8rem;color:var(--muted-foreground,var(--foreground));}
+#human-jump-results h2 {font-size:1rem;font-weight:500;margin:.05rem 0 .35rem;}
+#human-jump-results section {margin-bottom:.7rem;}
+#human-jump-results .row {display:grid;grid-template-columns:8em minmax(0,1fr) 3.2em;align-items:center;gap:.4rem;margin:.28rem 0;font-size:.85rem;}
+#human-jump-results .track {display:block;height:.62rem;background:color-mix(in srgb,var(--foreground) 10%,transparent);}
+#human-jump-results .bar {display:block;height:100%;width:var(--share);background:var(--chart-1,var(--viz-series-1,var(--foreground)));}
+#human-jump-results .rise .bar {background:var(--chart-2,var(--viz-series-2,var(--foreground)));}
+#human-jump-results .value {text-align:end;font-variant-numeric:tabular-nums;}
+#human-jump-results .axis {grid-column:2;display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted-foreground,var(--foreground));}
+</style>
+<div id="human-jump-results" aria-label="三个受保护仿真候选在同样八个初态的质心竖直表现">
+<p>8 个相同预留初态的平均值</p>
+<section class="speed">
+<h2>最低足底间隙峰值（mm）</h2>
+<div class="row"><span>上轮最高</span><span class="track" aria-hidden="true"><span class="bar" style="--share:78.22%"></span></span><span class="value">9.39</span></div>
+<div class="row"><span>续跑最高</span><span class="track" aria-hidden="true"><span class="bar" style="--share:85.69%"></span></span><span class="value">10.28</span></div>
+<div class="row"><span>蹬伸优先</span><span class="track" aria-hidden="true"><span class="bar" style="--share:76.23%"></span></span><span class="value">9.15</span></div>
+<div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>6</span><span>12</span></div></div>
+</section>
+<section class="rise">
+<h2>全身质心离地后上升（mm）</h2>
+<div class="row"><span>上轮最高</span><span class="track" aria-hidden="true"><span class="bar" style="--share:49.84%"></span></span><span class="value">1.50</span></div>
+<div class="row"><span>续跑最高</span><span class="track" aria-hidden="true"><span class="bar" style="--share:71.30%"></span></span><span class="value">2.14</span></div>
+<div class="row"><span>蹬伸优先</span><span class="track" aria-hidden="true"><span class="bar" style="--share:85.95%"></span></span><span class="value">2.58</span></div>
+<div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>1.5</span><span>3</span></div></div>
+</section>
+</div>

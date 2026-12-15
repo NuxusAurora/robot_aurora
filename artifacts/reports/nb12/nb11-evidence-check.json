@@ -1,0 +1,363 @@
+{
+  "missions": {
+    "live-brain": {
+      "id": "d3e555bdc83c4e60b727e71cdb0e504e",
+      "instruction": "向前走十步，然后停稳",
+      "source": "CodexBrainService",
+      "planner": "codex",
+      "surface": "standard",
+      "status": "completed",
+      "rounds": [
+        {
+          "curriculum": "support_transfer",
+          "evaluation": "de2e33a09a204c8e816c6a9154fb5e16",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "passed_cases": 12,
+          "trials": 12,
+          "accepted": true,
+          "report": "data/memory/missions/d3e555bdc83c4e60b727e71cdb0e504e/round-1/evaluations/de2e33a09a204c8e816c6a9154fb5e16/decision.json"
+        }
+      ],
+      "attempts": [
+        {
+          "outcome": "missing",
+          "reasons": [
+            "no accepted footstep pair on requested surface"
+          ],
+          "report": "data/memory/missions/d3e555bdc83c4e60b727e71cdb0e504e/attempt-1.json"
+        },
+        {
+          "outcome": "passed",
+          "reasons": [],
+          "report": "data/memory/missions/d3e555bdc83c4e60b727e71cdb0e504e/attempt-2.json",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "lead_m": [
+            0.080578188926634,
+            0.07989653774233652,
+            0.08014704748473156,
+            0.08001844441121558,
+            0.08009917764648866,
+            0.08003853177680387,
+            0.08009068078467274,
+            0.08004212180757153,
+            0.08008925776263653,
+            0.08004274506590336
+          ],
+          "sides": [
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.7661145065661523,
+          "double_support_ticks": 1000,
+          "completed_ticks": 61500,
+          "mechanical_work_j": 273.4016164348223
+        }
+      ],
+      "journal": "data/memory/missions/d3e555bdc83c4e60b727e71cdb0e504e"
+    },
+    "odd-steps": {
+      "id": "269611870ecc4665bc520f8fdf79f8dc",
+      "instruction": "左脚先迈，向前走五步，然后停稳",
+      "source": "explicit_objective",
+      "planner": "local",
+      "surface": "standard",
+      "status": "completed",
+      "rounds": [],
+      "attempts": [
+        {
+          "outcome": "passed",
+          "reasons": [],
+          "report": "data/memory/missions/269611870ecc4665bc520f8fdf79f8dc/attempt-1.json",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "lead_m": [
+            0.08073164390060532,
+            0.0798887265964985,
+            0.08013159039492271,
+            0.08005189657232092,
+            0.08006091998872067
+          ],
+          "sides": [
+            "left",
+            "right",
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.3617471234456704,
+          "double_support_ticks": 1000,
+          "completed_ticks": 31500,
+          "mechanical_work_j": 135.59365610839663
+        }
+      ],
+      "journal": "data/memory/missions/269611870ecc4665bc520f8fdf79f8dc"
+    },
+    "seven-cm": {
+      "id": "20fd60d109064d62b0667e8d04249dab",
+      "instruction": "左脚先迈，每步七厘米，向前走三步，然后停稳",
+      "source": "explicit_objective",
+      "planner": "local",
+      "surface": "standard",
+      "status": "completed",
+      "rounds": [
+        {
+          "curriculum": "placement",
+          "evaluation": "0a9cbfc568af4e40884a00bb9bb296c0",
+          "model": "21a87ae43ea74d147eaf69d28670c8de73d9a4df33269f031a79140515101e83",
+          "passed_cases": 12,
+          "trials": 12,
+          "accepted": true,
+          "report": "data/memory/missions/20fd60d109064d62b0667e8d04249dab/round-1/evaluations/0a9cbfc568af4e40884a00bb9bb296c0/decision.json"
+        }
+      ],
+      "attempts": [
+        {
+          "outcome": "failed",
+          "reasons": [
+            "step 1 left: landing 0.0807 m, requested 0.0700 m",
+            "step 2 right: landing 0.0799 m, requested 0.0700 m",
+            "step 3 left: landing 0.0801 m, requested 0.0700 m"
+          ],
+          "report": "data/memory/missions/20fd60d109064d62b0667e8d04249dab/attempt-1.json",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "lead_m": [
+            0.08073164390060532,
+            0.0798887265964985,
+            0.08013159039492271
+          ],
+          "sides": [
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.1999267895653081,
+          "double_support_ticks": 1000,
+          "completed_ticks": 19500,
+          "mechanical_work_j": 80.19077786543558
+        },
+        {
+          "outcome": "passed",
+          "reasons": [],
+          "report": "data/memory/missions/20fd60d109064d62b0667e8d04249dab/attempt-2.json",
+          "model": "21a87ae43ea74d147eaf69d28670c8de73d9a4df33269f031a79140515101e83",
+          "lead_m": [
+            0.07078229483562384,
+            0.06992332823069694,
+            0.07052034149904024
+          ],
+          "sides": [
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.17478481949633043,
+          "double_support_ticks": 1000,
+          "completed_ticks": 19500,
+          "mechanical_work_j": 77.34891544953344
+        }
+      ],
+      "journal": "data/memory/missions/20fd60d109064d62b0667e8d04249dab"
+    },
+    "uneven-resumed": {
+      "id": "817c1fe9df6744c4b804baf9e516115d",
+      "instruction": "在起伏地面向前走十步，然后停稳",
+      "source": "explicit_objective",
+      "planner": "local",
+      "surface": "uneven",
+      "status": "budget_exhausted",
+      "rounds": [
+        {
+          "curriculum": "support_transfer",
+          "evaluation": "9ca76c604e9948d8af526ee06e8c8708",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "passed_cases": 9,
+          "trials": 12,
+          "accepted": false,
+          "report": "data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-1/evaluations/9ca76c604e9948d8af526ee06e8c8708/decision.json"
+        },
+        {
+          "curriculum": "clearance",
+          "evaluation": "c02c654223334358999aef625aa77e1e",
+          "model": "d3ac782ff29f46dbaad2900549337d105759dade74bbb739fc48bb74157a4f6a",
+          "passed_cases": 6,
+          "trials": 12,
+          "accepted": false,
+          "report": "data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-2/evaluations/c02c654223334358999aef625aa77e1e/decision.json"
+        },
+        {
+          "curriculum": "placement",
+          "evaluation": "1130c1b69d7e4701a7e088d59a04ba66",
+          "model": "8be1aa290e47025132bf837632fb5bb00bb4f601af7eac100e4bd55179f6ab82",
+          "passed_cases": 9,
+          "trials": 12,
+          "accepted": false,
+          "report": "data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-3/evaluations/1130c1b69d7e4701a7e088d59a04ba66/decision.json"
+        }
+      ],
+      "attempts": [
+        {
+          "outcome": "missing",
+          "reasons": [
+            "no accepted footstep pair on requested surface"
+          ],
+          "report": "data/memory/missions/817c1fe9df6744c4b804baf9e516115d/attempt-1.json"
+        }
+      ],
+      "journal": "data/memory/missions/817c1fe9df6744c4b804baf9e516115d"
+    },
+    "final-ten": {
+      "id": "b8d39b04ac024dcdbf0bc7771b0e93e8",
+      "instruction": "向前走十步，然后停稳",
+      "source": "explicit_objective",
+      "planner": "codex",
+      "surface": "standard",
+      "status": "completed",
+      "rounds": [],
+      "attempts": [
+        {
+          "outcome": "passed",
+          "reasons": [],
+          "report": "data/memory/missions/b8d39b04ac024dcdbf0bc7771b0e93e8/attempt-1.json",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "lead_m": [
+            0.080578188926634,
+            0.07989653774233652,
+            0.08014704748473156,
+            0.08001844441121558,
+            0.08009917764648866,
+            0.08003853177680387,
+            0.08009068078467274,
+            0.08004212180757153,
+            0.08008925776263653,
+            0.08004274506590336
+          ],
+          "sides": [
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.7661145065661523,
+          "double_support_ticks": 1000,
+          "completed_ticks": 61500,
+          "mechanical_work_j": 273.4016164348223
+        }
+      ],
+      "journal": "data/memory/missions/b8d39b04ac024dcdbf0bc7771b0e93e8"
+    },
+    "unmodeled": {
+      "id": "1ca3664dc46e43de822ae62134108253",
+      "instruction": "走到桌边再拿起杯子",
+      "source": "explicit_objective",
+      "planner": "local",
+      "surface": "standard",
+      "status": "capability_pending",
+      "rounds": [],
+      "attempts": [
+        {
+          "outcome": "unsupported",
+          "reasons": [
+            "需要识别桌子位置、靠近桌子并抓取杯子"
+          ],
+          "report": "data/memory/missions/1ca3664dc46e43de822ae62134108253/attempt-1.json"
+        }
+      ],
+      "journal": "data/memory/missions/1ca3664dc46e43de822ae62134108253"
+    },
+    "continuous-check": {
+      "id": "55fa8ed626454544af35ba5a1442349f",
+      "instruction": "向前走十步，然后停稳",
+      "source": "explicit_objective",
+      "planner": "local",
+      "surface": "standard",
+      "status": "completed",
+      "rounds": [
+        {
+          "curriculum": "support_transfer",
+          "evaluation": "cba9543c0c704b79a5fad6eda23a4d43",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "passed_cases": 12,
+          "trials": 12,
+          "accepted": true,
+          "report": "data/nb11-continuous-check/missions/55fa8ed626454544af35ba5a1442349f/round-1/evaluations/cba9543c0c704b79a5fad6eda23a4d43/decision.json"
+        }
+      ],
+      "attempts": [
+        {
+          "outcome": "missing",
+          "reasons": [
+            "no accepted footstep pair on requested surface"
+          ],
+          "report": "data/nb11-continuous-check/missions/55fa8ed626454544af35ba5a1442349f/attempt-1.json"
+        },
+        {
+          "outcome": "passed",
+          "reasons": [],
+          "report": "data/nb11-continuous-check/missions/55fa8ed626454544af35ba5a1442349f/attempt-2.json",
+          "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+          "lead_m": [
+            0.080578188926634,
+            0.07989653774233652,
+            0.08014704748473156,
+            0.08001844441121558,
+            0.08009917764648866,
+            0.08003853177680387,
+            0.08009068078467274,
+            0.08004212180757153,
+            0.08008925776263653,
+            0.08004274506590336
+          ],
+          "sides": [
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left",
+            "right",
+            "left"
+          ],
+          "pelvis_dx_m": 0.7661145065661523,
+          "double_support_ticks": 1000,
+          "completed_ticks": 61500,
+          "mechanical_work_j": 273.4016164348223
+        }
+      ],
+      "journal": "data/nb11-continuous-check/missions/55fa8ed626454544af35ba5a1442349f"
+    }
+  },
+  "tests": 175,
+  "tests_sha256": "9361be12d3a67c49ebb580de1dcf58d907edf7831425b8fed32583746e89abdb",
+  "protected_files": 11,
+  "shared_cognition_usage": [
+    {
+      "day": "2026-12-04",
+      "model": "gpt-6.2-sol",
+      "calls": 3,
+      "input_tokens": 40810,
+      "output_tokens": 518
+    },
+    {
+      "day": "2026-12-05",
+      "model": "gpt-6.2-sol",
+      "calls": 14,
+      "input_tokens": 170489,
+      "output_tokens": 1327
+    }
+  ]
+}

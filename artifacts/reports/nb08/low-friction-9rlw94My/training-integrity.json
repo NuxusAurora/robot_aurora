@@ -1,0 +1,93 @@
+{
+  "qs-a": {
+    "teacher_examples": {
+      "seeds": [
+        6101100,
+        6101101,
+        6101102,
+        6101103,
+        6101104,
+        6101105,
+        6101106,
+        6101107
+      ],
+      "recorded_decisions": 12000,
+      "rows_after_augmentation": 48000
+    },
+    "heldout_examples": {
+      "seeds": [
+        6101108,
+        6101109
+      ],
+      "recorded_decisions": 3000,
+      "rows_after_augmentation": 12000
+    },
+    "training_manifest": "evolution/candidates/low-friction-9rlw94My/qs-a/training.json",
+    "manifest_sha256": "d0e2eba8aff350e2af9f3d34551b7d04c82c01cd616ed8db8bf0669c935eaa51",
+    "clipped_reference_frames": 0,
+    "teacher_passed": 10,
+    "teacher_trials": 10
+  },
+  "margin": {
+    "teacher_examples": {
+      "seeds": [
+        6102100,
+        6102101,
+        6102102,
+        6102103,
+        6102104,
+        6102105,
+        6102106,
+        6102107,
+        6102108,
+        6102109
+      ],
+      "recorded_decisions": 11052,
+      "rows_after_augmentation": 44208
+    },
+    "heldout_examples": {
+      "seeds": [
+        6102110,
+        6102111
+      ],
+      "recorded_decisions": 3000,
+      "rows_after_augmentation": 12000
+    },
+    "training_manifest": "evolution/candidates/low-friction-9rlw94My/margin/training.json",
+    "manifest_sha256": "bcfad18ce2fa52c77a54ebda7bfa4c9655c8534a319cf16f7fbd114de5b2be3c",
+    "clipped_reference_frames": 0,
+    "teacher_passed": 9,
+    "teacher_trials": 12
+  },
+  "rate": {
+    "teacher_examples": {
+      "seeds": [
+        6103200,
+        6103201,
+        6103202,
+        6103203,
+        6103204,
+        6103205,
+        6103206,
+        6103207,
+        6103208,
+        6103209
+      ],
+      "recorded_decisions": 15000,
+      "rows_after_augmentation": 60000
+    },
+    "heldout_examples": {
+      "seeds": [
+        6103210,
+        6103211
+      ],
+      "recorded_decisions": 3000,
+      "rows_after_augmentation": 12000
+    },
+    "training_manifest": "evolution/candidates/low-friction-9rlw94My/rate/training.json",
+    "manifest_sha256": "3a8fbbc4194867383db27faff394ab4f9f8d74d0d7da271ad1cfc0983242a841",
+    "clipped_reference_frames": 0,
+    "teacher_passed": 12,
+    "teacher_trials": 12
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "method": "supervised distillation of standard-flat guarded single-step demonstrations",
+  "schema": {
+    "schema": "g1-single-forward-step-v1",
+    "axes": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint"
+    ],
+    "scale": [
+      0.5,
+      0.22,
+      0.3,
+      0.8,
+      0.5,
+      0.22,
+      0.5,
+      0.22,
+      0.3,
+      0.8,
+      0.5,
+      0.22
+    ],
+    "decisions": 600,
+    "period_ticks": 10
+  },
+  "actor_sha256": "9521979a8c14b88e925a97973e4ac3336c093022e52edbcba67f832b3bb9a319",
+  "data_sha256": "f625af0b17f2dfd3e00d695eaabe9c6a3ceadb794a86c604abd3d258764bdcda",
+  "sources_sha256": {
+    "scripts/train_single_step.py": "2bd929ed2f3431069f2bd7e75be2821a433efc0dbeaa2ca353202cbdaf53154c",
+    "core/locomotion/single_step.py": "c5dc19a2ef7a2abf34f8544dd948129780b31c513ce22d24e2ac8c752a51036d",
+    "evolution/experiments/single_step_teacher.py": "71a587c2e46798230ae16b1b3eddd8084fce9cf6c042cf184cab7ad4670ec649",
+    "evolution/experiments/gait_reference.py": "e219e1c103ac44ed191dfa46e1247e5b7834cbef976effce7ccf37b8687d0c02",
+    "simulation/single_step.py": "8209727b7216d01743638f78c431717d6c43e5e7bc89f43836286f3fd64bdd4c"
+  },
+  "reference": {
+    "lift_start_s": 4.4,
+    "lift_rise_s": 0.75,
+    "preload_m": 0.005,
+    "sway_m": 0.12
+  },
+  "fit_seed": 81001,
+  "updates": 24000,
+  "training_rows": 6000,
+  "validation_rows": 1200,
+  "counterfactual_training_pairs": 5029,
+  "episodes": [
+    {
+      "split": "train",
+      "seed": 8101000,
+      "initial_angles_rad": [
+        -0.0011113870244659329,
+        -0.0019114836634573087
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.914913027913016
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101001,
+      "initial_angles_rad": [
+        0.002381938428660982,
+        0.0023345287586958047
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.7581346160564664
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101002,
+      "initial_angles_rad": [
+        -0.00015704285312814151,
+        -0.0007173249693161006
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.871940677205359
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101003,
+      "initial_angles_rad": [
+        0.0007403322622743366,
+        -0.0006434839802435359
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.8691841210042384
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101004,
+      "initial_angles_rad": [
+        -0.0010339477969297387,
+        0.0017923647260109522
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.7782117388560295
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101005,
+      "initial_angles_rad": [
+        -0.002368249476189729,
+        0.0013253203527838712
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.796026598650485
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101006,
+      "initial_angles_rad": [
+        0.000662764209756854,
+        0.0028695263493264114
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.7375606343581183
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101007,
+      "initial_angles_rad": [
+        0.0007350083786091467,
+        0.0013179562058651612
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.796313149740655
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101008,
+      "initial_angles_rad": [
+        0.002260173311491075,
+        -0.0023735862211775095
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.931419969457636
+      }
+    },
+    {
+      "split": "train",
+      "seed": 8101009,
+      "initial_angles_rad": [
+        0.000602260310882472,
+        0.0011463752579107056
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.8026327615701945
+      }
+    },
+    {
+      "split": "validation",
+      "seed": 8102000,
+      "initial_angles_rad": [
+        -0.0029889932648293335,
+        0.0029399665747868783
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.7348970072819156
+      }
+    },
+    {
+      "split": "validation",
+      "seed": 8102001,
+      "initial_angles_rad": [
+        0.0022017715098970663,
+        -0.002176422456578899
+      ],
+      "steps": 7500,
+      "decisions": 600,
+      "final_control": {
+        "action": "stop",
+        "sequence_id": 3,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 3.9246366364372847
+      }
+    }
+  ],
+  "learning_curve": [
+    {
+      "update": 1,
+      "validation_mse": 1.0200741291046143,
+      "validation_max_abs": 2.801424741744995
+    },
+    {
+      "update": 12000,
+      "validation_mse": 2.7943144687014865e-06,
+      "validation_max_abs": 0.01813971996307373
+    },
+    {
+      "update": 24000,
+      "validation_mse": 1.5330583664763253e-06,
+      "validation_max_abs": 0.019068360328674316
+    }
+  ]
+}

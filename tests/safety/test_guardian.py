@@ -10,13 +10,14 @@ from tests.safety.fixtures import joint_state, stand, stop
 class GuardianTests(unittest.TestCase):
     def setUp(self):
         self.limit = JointLimits(name="hinge", position_rad=(-1.2, 1.2), target_rad=(-1., 1.),
-                                 torque_nm=(-5., 5.), stiffness=100., damping=1.)
+                                 velocity_rad_s=2., torque_nm=(-5., 5.), stiffness=100., damping=1.)
 
     def guard(self):
         return Guardian((self.limit,), .002)
 
     def test_limit_definition_fails_closed(self):
         for changes in ({"position_rad": (1.0, -1.0)}, {"target_rad": (-1.3, 1.0)},
+                        {"velocity_rad_s": 0.}, {"velocity_rad_s": float("inf")},
                         {"torque_nm": (1.0, 2.0)}, {"stiffness": 0.0}, {"damping": float("nan")}):
             with self.subTest(changes=changes), self.assertRaises(ValidationError):
                 JointLimits.model_validate(self.limit.model_dump() | changes)
@@ -31,6 +32,14 @@ class GuardianTests(unittest.TestCase):
         for sign in (1, -1):
             guard.authorize(0, joint_state((float(sign),), (0.,)), (0.,), (sign * .998,), (float(sign),))
         self.assertIsNone(guard.stop_reason)
+
+    def test_feedback_uses_the_speed_bound_of_each_joint(self):
+        knee = self.limit.model_copy(update={"name": "knee", "velocity_rad_s": 20.})
+        ankle = self.limit.model_copy(update={"name": "ankle", "velocity_rad_s": 30.})
+        guard = Guardian((knee, ankle), .002)
+        guard.check_feedback(joint_state((0., 0.), (20., -30.)), (0., 0.))
+        with self.assertRaisesRegex(SafetyTrip, "velocity outside range: knee"):
+            guard.check_feedback(joint_state((0., 0.), (20.001, 20.001)), (0., 0.))
 
     def test_invalid_feedback_trips_independently_of_controller(self):
         for pos, vel, torque, reason in (((1.201,), (0.,), (0.,), "position"),

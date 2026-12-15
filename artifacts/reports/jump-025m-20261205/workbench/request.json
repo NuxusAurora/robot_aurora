@@ -1,0 +1,28 @@
+{
+  "instruction": "下一轮训练跳跃高度至少要有0.25米",
+  "objective": {
+    "instruction": "下一轮训练跳跃高度至少要有0.25米",
+    "kind": "jump",
+    "turn_degrees": null,
+    "steps": null,
+    "first_foot": null,
+    "stride_cm": null,
+    "min_clearance_m": 0.25,
+    "duration_s": null,
+    "surface": null,
+    "unmet": ""
+  },
+  "source": "CodexBrainService",
+  "brain_model": "gpt-6.2-sol",
+  "brain_error": null,
+  "planner": "codex",
+  "planner_model": "gpt-6.2-sol",
+  "surface": "standard",
+  "surface_override": null,
+  "max_rounds": 1,
+  "explicit_round_limit": true,
+  "require_approval": true,
+  "workers": 8,
+  "seed": 73109,
+  "output_root": "/home/nuxusaurora/code/robot_aurora/data/episodes"
+}

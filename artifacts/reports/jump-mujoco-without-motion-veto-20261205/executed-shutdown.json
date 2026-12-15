@@ -1,0 +1,62 @@
+{
+  "model": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+  "simulation": true,
+  "target_m": 0.25,
+  "shutdown_executed": true,
+  "reasons": [],
+  "replay": {
+    "seed": 9653,
+    "steps": 2250,
+    "initial_quiet_ticks": 250,
+    "flights": 2,
+    "flight_ticks": 204,
+    "clearance_m": 0.3289777230587292,
+    "drift_m": 0.3574289793146189,
+    "quiet_ticks": 996,
+    "first_body_contact_step": null,
+    "upward_m_s": 2.344821427200364,
+    "corrective_step": true,
+    "safety_trip": false,
+    "trip_reason": null,
+    "interrupted": false,
+    "peak_verified_joint_speed_rad_s": 34.594429885553225,
+    "fastest_joint": "left_ankle_pitch_joint",
+    "stop_max_linear_m_s": 0.03751633707862606,
+    "stop_max_angular_rad_s": 0.2528029307706582
+  },
+  "first_flight": {
+    "seed": 9653,
+    "confirmed": true,
+    "takeoff_step": 529,
+    "takeoff_vz_m_s": 1.9925432341173581,
+    "air_ms": 412.00000000000006,
+    "clearance_m": 0.3289777230587292,
+    "com_rise_m": 0.20005260482897125,
+    "first_body_contact": null,
+    "trip_reason": null,
+    "verified_steps": 735,
+    "ended": "foot_touchdown",
+    "highest_raw_flight": {
+      "takeoff_step": 529,
+      "takeoff_vz_m_s": 1.9925432341173581,
+      "air_ms": 412.00000000000006,
+      "clearance_m": 0.3289777230587292,
+      "com_rise_m": 0.20005260482897125,
+      "takeoff_com_z_m": 0.7069189352535168,
+      "apex_com_z_m": 0.906971540082488
+    },
+    "takeoff_com_z_m": 0.7069189352535168,
+    "apex_com_z_m": 0.906971540082488,
+    "max_ground_upward_m_s": 2.003562342486714,
+    "mass_kg": 33.341142000000005,
+    "initial_com_z_m": 0.6918548738425006
+  },
+  "final_control": {
+    "action": "emergency_stop",
+    "sequence_id": 3,
+    "deadline_step": null,
+    "stop_reason": "emergency_stop requested",
+    "actuation_enabled": false,
+    "max_abs_actuator_torque_nm": 0.0
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "passed": false,
+  "model": "fc60657123346223328dd693afd020c22ef81d85ff857f34c37b5d442162eb8e",
+  "trials": [
+    {
+      "seed": 4359,
+      "steps": 800,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 16,
+      "clearance_m": 0.002317714762330188,
+      "drift_m": 0.020521667732628514,
+      "quiet_ticks": 0,
+      "upward_m_s": 0.2999839008181473,
+      "corrective_step": true,
+      "safety_trip": true,
+      "trip_reason": "joint velocity outside range: left_ankle_pitch_joint",
+      "interrupted": false
+    },
+    {
+      "seed": 7681,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 16,
+      "clearance_m": 0.0023129817975186514,
+      "drift_m": 0.04001078015430977,
+      "quiet_ticks": 982,
+      "upward_m_s": 0.2999166677665828,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false
+    },
+    {
+      "seed": 9653,
+      "steps": 799,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 14,
+      "clearance_m": 0.0020855885047744898,
+      "drift_m": 0.019454806850053578,
+      "quiet_ticks": 0,
+      "upward_m_s": 0.29503245365619946,
+      "corrective_step": true,
+      "safety_trip": true,
+      "trip_reason": "joint velocity outside range: left_ankle_pitch_joint",
+      "interrupted": false
+    }
+  ],
+  "reasons": [
+    "仿真中断或 Guardian 停机。",
+    "未测到一次持续 20 毫秒、峰值至少 5 毫米的双脚离地。",
+    "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+  ]
+}

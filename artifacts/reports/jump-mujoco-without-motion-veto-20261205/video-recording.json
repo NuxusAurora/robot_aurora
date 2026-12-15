@@ -1,0 +1,103 @@
+{
+  "source_report": "executed-shutdown.json",
+  "source_proof": "proof-balanced.json",
+  "candidate": "landing/balanced.npy",
+  "replay_matches_original_report": true,
+  "physics_timestep_s": 0.002,
+  "playback_speed": 0.5,
+  "video": {
+    "file": "g1-takeoff-9653.mp4",
+    "width": 960,
+    "height": 720,
+    "fps": 50,
+    "frames": 486,
+    "duration_s": 9.72,
+    "takeoff_s": 2.12,
+    "peak_s": 2.54,
+    "first_touchdown_s": 2.94,
+    "shutdown_s": 9.0,
+    "sha256": "74ca512553a2505da5200633dfc674eb2bfff40736b840bdef06a28db7367f0b"
+  },
+  "replay": {
+    "model": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+    "simulation": true,
+    "target_m": 0.25,
+    "shutdown_executed": true,
+    "reasons": [],
+    "replay": {
+      "seed": 9653,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 2,
+      "flight_ticks": 204,
+      "clearance_m": 0.3289777230587292,
+      "drift_m": 0.3574289793146189,
+      "quiet_ticks": 996,
+      "first_body_contact_step": null,
+      "upward_m_s": 2.344821427200364,
+      "corrective_step": true,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 34.594429885553225,
+      "fastest_joint": "left_ankle_pitch_joint",
+      "stop_max_linear_m_s": 0.03751633707862606,
+      "stop_max_angular_rad_s": 0.2528029307706582
+    },
+    "first_flight": {
+      "seed": 9653,
+      "confirmed": true,
+      "takeoff_step": 529,
+      "takeoff_vz_m_s": 1.9925432341173581,
+      "air_ms": 412.00000000000006,
+      "clearance_m": 0.3289777230587292,
+      "com_rise_m": 0.20005260482897125,
+      "first_body_contact": null,
+      "trip_reason": null,
+      "verified_steps": 735,
+      "ended": "foot_touchdown",
+      "highest_raw_flight": {
+        "takeoff_step": 529,
+        "takeoff_vz_m_s": 1.9925432341173581,
+        "air_ms": 412.00000000000006,
+        "clearance_m": 0.3289777230587292,
+        "com_rise_m": 0.20005260482897125,
+        "takeoff_com_z_m": 0.7069189352535168,
+        "apex_com_z_m": 0.906971540082488
+      },
+      "takeoff_com_z_m": 0.7069189352535168,
+      "apex_com_z_m": 0.906971540082488,
+      "max_ground_upward_m_s": 2.003562342486714,
+      "mass_kg": 33.341142000000005,
+      "initial_com_z_m": 0.6918548738425006
+    },
+    "final_control": {
+      "action": "emergency_stop",
+      "sequence_id": 3,
+      "deadline_step": null,
+      "stop_reason": "emergency_stop requested",
+      "actuation_enabled": false,
+      "max_abs_actuator_torque_nm": 0.0
+    }
+  },
+  "tools": {
+    "mujoco": "4.1.0",
+    "ffmpeg": "6.1.1-3ubuntu5"
+  },
+  "clearance_peak_physics_step": 635,
+  "verification": {
+    "decoded_all_frames_without_errors": true,
+    "reviewed_frames": [
+      0,
+      88,
+      106,
+      127,
+      151,
+      226,
+      340,
+      465
+    ],
+    "replay_method": "Deterministic rendering of the archived MuJoCo experiment using its frozen weights and initial seed.",
+    "motion_veto_enabled_in_source_experiment": false
+  }
+}

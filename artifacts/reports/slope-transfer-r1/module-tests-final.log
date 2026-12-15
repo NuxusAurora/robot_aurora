@@ -1,0 +1,17 @@
+test_feedback_can_depend_on_phase_and_bounded_outputs_are_enforced (test_slope_residual.SlopeResidualTests.test_feedback_can_depend_on_phase_and_bounded_outputs_are_enforced) ... ok
+test_flat_gate_symmetry_and_unsaturated_raw_terrain_input (test_slope_residual.SlopeResidualTests.test_flat_gate_symmetry_and_unsaturated_raw_terrain_input) ... ok
+test_wrong_parent_schema_and_nonfinite_weights_are_rejected (test_slope_residual.SlopeResidualTests.test_wrong_parent_schema_and_nonfinite_weights_are_rejected) ... ok
+test_zero_initialization_reproduces_both_frozen_parents (test_slope_residual.SlopeResidualTests.test_zero_initialization_reproduces_both_frozen_parents) ... ok
+test_conditions_partition_seed_sets_and_hold_out_intermediate_grade (test_slope_transfer.SlopeEvaluationTests.test_conditions_partition_seed_sets_and_hold_out_intermediate_grade) ... ok
+test_real_slope_scene_and_terrain_relative_evidence (test_slope_transfer.SlopeEvaluationTests.test_real_slope_scene_and_terrain_relative_evidence) ... ok
+test_common_mutations_are_centered_on_each_arms_own_parent (test_slope_transfer.SlopeTrainingTests.test_common_mutations_are_centered_on_each_arms_own_parent) ... ok
+test_cost_counts_failed_search_and_all_parallel_target_checks (test_slope_transfer.SlopeTrainingTests.test_cost_counts_failed_search_and_all_parallel_target_checks) ... new generation 0: 1 trials, 13 physics ticks, best (False, False, -1.0, 1.0)
+new generation 1: 11 trials, 239 physics ticks, best (True, True, 1.0, 1.0)
+ok
+test_modified_first_skill_cannot_be_inherited_after_acceptance (test_slope_transfer.SlopeTrainingTests.test_modified_first_skill_cannot_be_inherited_after_acceptance) ... ok
+test_second_slope_requires_independent_first_skill_acceptance (test_slope_transfer.SlopeTrainingTests.test_second_slope_requires_independent_first_skill_acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.051s
+
+OK

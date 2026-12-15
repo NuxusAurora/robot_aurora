@@ -1,0 +1,39 @@
+{
+  "schema": "g1-jump-phase-feedback-v2",
+  "training_seed": 71311,
+  "source": "/home/nuxusaurora/code/robot_aurora/artifacts/reports/jump-resume-20261205T1128Z/search/robust/full.json",
+  "source_sha256": "735a9caba50c68cbb69f17fc04fcf8ba31c47dba081763eeb3cac0600810b488",
+  "sha256": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473",
+  "method": "Guarded phase-weight search and least-squares RBF/feedback fit",
+  "supervised_rollout": {
+    "seed": 71311,
+    "steps": 2250,
+    "initial_quiet_ticks": 250,
+    "flights": 1,
+    "flight_ticks": 29,
+    "clearance_m": 0.005313591297171722,
+    "drift_m": 0.04704442314209097,
+    "quiet_ticks": 1000,
+    "upward_m_s": 0.3315697929242789,
+    "corrective_step": false,
+    "safety_trip": false,
+    "trip_reason": null,
+    "interrupted": false
+  },
+  "frozen_rollout": {
+    "seed": 71311,
+    "steps": 2250,
+    "initial_quiet_ticks": 250,
+    "flights": 1,
+    "flight_ticks": 29,
+    "clearance_m": 0.0053135912971719575,
+    "drift_m": 0.047044423142091056,
+    "quiet_ticks": 1000,
+    "upward_m_s": 0.33156979292427957,
+    "corrective_step": false,
+    "safety_trip": false,
+    "trip_reason": null,
+    "interrupted": false
+  },
+  "maximum_fitting_error": 3.552713678800501e-15
+}

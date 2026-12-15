@@ -1,3 +1,4 @@
+import json
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 from threading import Event
@@ -9,7 +10,7 @@ from pydantic import ValidationError
 
 from core.guardian.safety import SafetyTrip
 from simulation.mujoco_env import ACTUATION, MujocoEnv
-from simulation.robot import G1Robot
+from simulation.robot import G1Robot, SIMULATION_LIMITS
 from tests.safety.fixtures import stand, stop
 
 
@@ -37,16 +38,23 @@ class GuardedG1Tests(unittest.TestCase):
     def test_model_supplies_limits_and_expected_servo_torques_for_all_axes(self):
         e = self.env
         m, d = e.model, e.data
+        published = json.loads(SIMULATION_LIMITS.read_text())["joints"]
+        self.assertEqual(set(published), {limit.name for limit in e.robot.limits})
         d.qvel[e.robot.dof_indices] = np.linspace(-.05, .05, m.nu)
         d.ctrl[:] += .001
         mujoco.mj_forward(m, d)
         for axis, limit in enumerate(e.robot.limits):
             with self.subTest(joint=limit.name):
                 joint = m.joint(limit.name)
-                np.testing.assert_array_equal(limit.position_rad, joint.range)
+                reference = published[limit.name]
+                self.assertEqual(limit.velocity_rad_s, reference["velocity_rad_s"])
+                self.assertEqual(limit.torque_nm, (-reference["effort_nm"], reference["effort_nm"]))
+                expected_position = (max(reference["position_rad"][0], joint.range[0]),
+                                     min(reference["position_rad"][1], joint.range[1]))
+                self.assertEqual(limit.position_rad, expected_position)
                 np.testing.assert_array_equal(limit.torque_nm, m.actuator_forcerange[axis])
                 lo, hi = m.actuator_ctrlrange[axis]
-                self.assertEqual(limit.target_rad, (max(lo, joint.range[0]), min(hi, joint.range[1])))
+                self.assertEqual(limit.target_rad, (max(lo, expected_position[0]), min(hi, expected_position[1])))
                 q, v = d.joint(limit.name).qpos[0], d.joint(limit.name).qvel[0]
                 self.assertAlmostEqual(limit.stiffness * (d.ctrl[axis] - q) - limit.damping * v,
                                        d.actuator_force[axis])
@@ -56,6 +64,27 @@ class GuardedG1Tests(unittest.TestCase):
                 G1Robot(m)
         finally:
             m.actuator_forcelimited[0] = True
+
+    def test_ankle_uses_official_effort_bound_in_guardian_and_engine(self):
+        e = self.env
+        axis = e.model.actuator("left_ankle_pitch_joint").id
+        limit = e.robot.limits[axis]
+        self.assertEqual((limit.velocity_rad_s, limit.torque_nm), (37., (-50., 50.)))
+        q = e.robot.qpos_indices[axis]
+        e.data.qpos[q] += .08
+        mujoco.mj_forward(e.model, e.data)
+        self.assertAlmostEqual(e.data.actuator_force[axis], -40.)
+        e.step()
+        self.assertEqual(e.steps, 1)
+        self.assertIsNone(e.guardian.stop_reason)
+
+        e.reset()
+        e.data.qpos[q] += .11
+        mujoco.mj_forward(e.model, e.data)
+        self.assertAlmostEqual(e.data.actuator_force[axis], -50.)
+        with self.assertRaisesRegex(SafetyTrip, "requested torque outside range: left_ankle_pitch_joint"):
+            e.step()
+        self.assert_disarmed(0)
 
     def test_stop_captures_pose_then_stand_restores_the_keyframe(self):
         e = self.env
@@ -131,7 +160,7 @@ class GuardedG1Tests(unittest.TestCase):
         q, v = e.robot.qpos_indices[0], e.robot.dof_indices[0]
         wrist = e.model.actuator("left_wrist_yaw_joint").id
         for field, index, value, reason in (
-            ("qpos", q, 3.0, "joint position"), ("qvel", v, 2.1, "joint velocity"),
+            ("qpos", q, 3.0, "joint position"), ("qvel", v, 32.1, "joint velocity"),
             ("ctrl", 0, .001, "outside the fixed"), ("qacc", 0, float("inf"), "nonfinite"),
             ("sensordata", 0, float("nan"), "nonfinite"), ("actuator_force", wrist, 5.1, "measured torque"),
             ("qpos", e.robot.qpos_indices[wrist], .02, "requested torque"),
@@ -149,7 +178,7 @@ class GuardedG1Tests(unittest.TestCase):
 
         def corrupt_feedback(model, data):
             original(model, data)
-            data.qvel[e.robot.dof_indices[0]] = 3.0
+            data.qvel[e.robot.dof_indices[0]] = 32.1
 
         with patch("simulation.mujoco_env.mujoco.mj_forward", side_effect=corrupt_feedback):
             with self.assertRaisesRegex(SafetyTrip, "joint velocity"):

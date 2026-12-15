@@ -93,13 +93,15 @@ class MujocoEnv:
                     "actuation_enabled": not bool(self.model.opt.disableflags & ACTUATION),
                     "max_abs_actuator_torque_nm": float(np.max(np.abs(self.data.actuator_force)))}
 
+    def _propose_targets(self, state, correction):
+        if correction is None:
+            return self.spinal.propose(self._applied, self.guardian.timestep)
+        return self.spinal.propose_corrected(self._applied, self.guardian.timestep, correction)
+
     def step(self, *, correction: StandCorrection | None = None) -> None:
         with self._lock, self._guarded():
             state = self._feedback().state
-            if correction is None:
-                targets = tuple(self.spinal.propose(self._applied, self.guardian.timestep))
-            else:
-                targets = self.spinal.propose_corrected(self._applied, self.guardian.timestep, correction)
+            targets = tuple(self._propose_targets(state, correction))
             self.guardian.authorize(self.steps, state, self._torque(), self._applied, targets)
             self.data.ctrl[:] = targets
             self._applied = targets

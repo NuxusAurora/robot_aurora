@@ -1,0 +1,545 @@
+{
+  "status": "budget_exhausted",
+  "attempts": [
+    {
+      "outcome": "missing",
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/attempt-1.json",
+      "sha256": "09cca8ec2d72bf7aba838b6a04080d75b0263b124d8b681686122dc3da635a66",
+      "release": null
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "defect": 0,
+      "plan": {
+        "curriculum": "support_transfer",
+        "reason": "support_transfer selected for no accepted footstep pair on requested surface"
+      },
+      "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-1/work-3f6d746360ea4a22ba42bcbb07a03a30",
+      "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+      "evaluation": {
+        "id": "9ca76c604e9948d8af526ee06e8c8708",
+        "passed": false,
+        "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-1/evaluations/9ca76c604e9948d8af526ee06e8c8708/decision.json",
+        "sha256": "d52b5eeaa771330e1dd031e12a690018ac47ea0172cdf3fddb92940f4fec3ace"
+      }
+    },
+    {
+      "number": 2,
+      "defect": 1,
+      "plan": {
+        "curriculum": "clearance",
+        "reason": "clearance selected for left foot did not complete a supported forward step step 5 left: lift, landing or support failed confirmed 4 of 5 requested forward steps fixed stop or final quiet double support failed"
+      },
+      "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-2/work-98a9e59d219a495c9f8f90184a8a79cb",
+      "model": "d3ac782ff29f46dbaad2900549337d105759dade74bbb739fc48bb74157a4f6a",
+      "evaluation": {
+        "id": "c02c654223334358999aef625aa77e1e",
+        "passed": false,
+        "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-2/evaluations/c02c654223334358999aef625aa77e1e/decision.json",
+        "sha256": "023ef58944f3ac78fbc05d09c8bbfa1a94fb81ba903be8432df95250289766d1"
+      }
+    },
+    {
+      "number": 3,
+      "defect": 2,
+      "plan": {
+        "curriculum": "placement",
+        "reason": "placement selected for left foot did not complete a supported forward step confirmed 1 of 2 requested forward steps insufficient forward progress or excessive lateral drift fixed stop or final quiet double support failed"
+      },
+      "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-3/work-bf8860748ba84b129abf82f5b98374c5",
+      "model": "8be1aa290e47025132bf837632fb5bb00bb4f601af7eac100e4bd55179f6ab82",
+      "evaluation": {
+        "id": "1130c1b69d7e4701a7e088d59a04ba66",
+        "passed": false,
+        "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-3/evaluations/1130c1b69d7e4701a7e088d59a04ba66/decision.json",
+        "sha256": "9ef125f737bd7f82b23cc655dbd04be386b51c5e0654fe0a52d2f30e72cb7a01"
+      }
+    }
+  ],
+  "defects": [
+    {
+      "target": "walk",
+      "instruction": "在起伏地面向前走十步，然后停稳",
+      "surface": "uneven",
+      "different_stride": false,
+      "reasons": [
+        "no accepted footstep pair on requested surface"
+      ],
+      "failed_phase": null,
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/attempt-1.json",
+      "requested": {
+        "instruction": "在起伏地面向前走十步，然后停稳",
+        "kind": "walk",
+        "steps": 10,
+        "surface": "uneven",
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    },
+    {
+      "target": "walk",
+      "instruction": "在起伏地面向前走十步，然后停稳",
+      "surface": "uneven",
+      "different_stride": false,
+      "reasons": [
+        "left foot did not complete a supported forward step",
+        "step 5 left: lift, landing or support failed",
+        "confirmed 4 of 5 requested forward steps",
+        "fixed stop or final quiet double support failed"
+      ],
+      "failed_phase": {
+        "index": 5,
+        "side": "left",
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.0017020625846036065,
+        "ground_rise_m": 0.001389722644718423,
+        "flights": [
+          {
+            "peak_m": 5.801128171161992e-05,
+            "airborne_dx_m": -0.00017453023467950413,
+            "lead_m": -0.08835279504317495
+          },
+          {
+            "peak_m": 0.0006769092597768813,
+            "airborne_dx_m": 0.0023286062427240184,
+            "lead_m": -0.0859863121826493
+          },
+          {
+            "peak_m": 4.795984478179766e-05,
+            "airborne_dx_m": 0.0007679795076672713,
+            "lead_m": -0.0844275830295762
+          },
+          {
+            "peak_m": 1.6965019553877476e-05,
+            "airborne_dx_m": 0.0006537929310146962,
+            "lead_m": -0.08336143983423855
+          },
+          {
+            "peak_m": 3.197265565930713e-05,
+            "airborne_dx_m": 0.0009623567947958933,
+            "lead_m": -0.0818316013715999
+          },
+          {
+            "peak_m": 0.014584446721321743,
+            "airborne_dx_m": 0.00031124952304256714,
+            "lead_m": -0.0811424023356852
+          },
+          {
+            "peak_m": 7.479548203078324e-06,
+            "airborne_dx_m": 3.6378364845823796e-05,
+            "lead_m": -0.07927957532727292
+          },
+          {
+            "peak_m": 1.4131055747428501e-05,
+            "airborne_dx_m": 0.0003897015214681665,
+            "lead_m": -0.0781223782163567
+          },
+          {
+            "peak_m": 0.0050861620371658025,
+            "airborne_dx_m": 0.13084506371581545,
+            "lead_m": 0.05301687903113694
+          },
+          {
+            "peak_m": 1.2230083985635513e-05,
+            "airborne_dx_m": 6.008055174722138e-05,
+            "lead_m": 0.05491298828910002
+          },
+          {
+            "peak_m": 0.003022178933058312,
+            "airborne_dx_m": 0.016307117827418005,
+            "lead_m": 0.0723564505710434
+          },
+          {
+            "peak_m": 4.0584094336449e-06,
+            "airborne_dx_m": 4.120476276014973e-06,
+            "lead_m": 0.0719757528028529
+          },
+          {
+            "peak_m": 3.659869951635076e-06,
+            "airborne_dx_m": 3.686339166253383e-05,
+            "lead_m": 0.07215900433344963
+          },
+          {
+            "peak_m": 1.1611469946701692e-05,
+            "airborne_dx_m": 0.00011919056036446829,
+            "lead_m": 0.07245018592262215
+          },
+          {
+            "peak_m": 0.0010733540020177739,
+            "airborne_dx_m": 4.456812179420844e-05,
+            "lead_m": 0.07258382820891551
+          }
+        ]
+      },
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-1/evaluations/9ca76c604e9948d8af526ee06e8c8708/decision.json",
+      "requested": {
+        "instruction": "在起伏地面向前走十步，然后停稳",
+        "kind": "walk",
+        "steps": 10,
+        "surface": "uneven",
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    },
+    {
+      "target": "walk",
+      "instruction": "在起伏地面向前走十步，然后停稳",
+      "surface": "uneven",
+      "different_stride": false,
+      "reasons": [
+        "left foot did not complete a supported forward step",
+        "confirmed 1 of 2 requested forward steps",
+        "insufficient forward progress or excessive lateral drift",
+        "fixed stop or final quiet double support failed"
+      ],
+      "failed_phase": {
+        "index": 1,
+        "side": "left",
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.003359453205695605,
+        "ground_rise_m": 0.0,
+        "flights": [
+          {
+            "peak_m": 0.01987400812480772,
+            "airborne_dx_m": 0.08042870053044804,
+            "lead_m": 0.08040664828242583
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": 0.0001231094759850948,
+            "lead_m": 0.08157085875414678
+          },
+          {
+            "peak_m": 1.4626884840691391e-05,
+            "airborne_dx_m": 2.1148094939998918e-05,
+            "lead_m": 0.08169063339396494
+          },
+          {
+            "peak_m": 0.00034611103434865637,
+            "airborne_dx_m": 0.0002786077715318247,
+            "lead_m": 0.0826939539837204
+          },
+          {
+            "peak_m": 0.00028620066370873155,
+            "airborne_dx_m": 0.00020062647440659276,
+            "lead_m": 0.08286975917624588
+          },
+          {
+            "peak_m": 0.00022173025827174845,
+            "airborne_dx_m": -2.037895833070791e-06,
+            "lead_m": 0.0827318075746785
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": -1.4146506485818167e-06,
+            "lead_m": 0.0826072497260724
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": -1.4461995138756456e-05,
+            "lead_m": 0.0823010388770013
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": -1.6870602993490635e-05,
+            "lead_m": 0.08198036582183595
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": 6.77506665408556e-07,
+            "lead_m": 0.08172021690659817
+          },
+          {
+            "peak_m": 0.0,
+            "airborne_dx_m": -3.443124911642337e-06,
+            "lead_m": 0.08160120349217981
+          }
+        ]
+      },
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-2/evaluations/c02c654223334358999aef625aa77e1e/decision.json",
+      "requested": {
+        "instruction": "在起伏地面向前走十步，然后停稳",
+        "kind": "walk",
+        "steps": 10,
+        "surface": "uneven",
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    },
+    {
+      "target": "walk",
+      "instruction": "在起伏地面向前走十步，然后停稳",
+      "surface": "uneven",
+      "different_stride": false,
+      "reasons": [
+        "left foot did not complete a supported forward step",
+        "step 5 left: lift, landing or support failed",
+        "confirmed 4 of 5 requested forward steps",
+        "fixed stop or final quiet double support failed"
+      ],
+      "failed_phase": {
+        "index": 5,
+        "side": "left",
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.0017085417266790358,
+        "ground_rise_m": 0.001389722644718423,
+        "min_height_m": 0.7561892789135286,
+        "peak_tilt_rad": 0.0755582784123975,
+        "flights": [
+          {
+            "peak_m": 5.756269843122013e-05,
+            "airborne_dx_m": -0.00017863287587388532,
+            "lead_m": -0.08818587072658912,
+            "landing_orientation": [
+              0.9998676667627807,
+              0.008134849213592407,
+              -0.0010617579193927223,
+              0.014047984223578357
+            ],
+            "landing_velocity_m_s": [
+              0.0015172253237168089,
+              0.00899327996736316,
+              -0.012362262598259907
+            ]
+          },
+          {
+            "peak_m": 0.0006967444623360271,
+            "airborne_dx_m": 0.002377032600600515,
+            "lead_m": -0.08577858877597128,
+            "landing_orientation": [
+              0.9999068538055802,
+              0.0024361752752448144,
+              -0.0011069883361944884,
+              0.013383696779196791
+            ],
+            "landing_velocity_m_s": [
+              -0.0036889668869639846,
+              0.008390544668676172,
+              -0.015599672624522193
+            ]
+          },
+          {
+            "peak_m": 4.430635776763326e-05,
+            "airborne_dx_m": 0.0006474879934901812,
+            "lead_m": -0.08441780774518742,
+            "landing_orientation": [
+              0.9999130827899585,
+              0.000778991876026255,
+              -0.0013812828747407475,
+              0.013088624632047975
+            ],
+            "landing_velocity_m_s": [
+              -0.0038403708676737593,
+              0.007130716806266528,
+              -0.011468377940720084
+            ]
+          },
+          {
+            "peak_m": 2.0372479558714192e-05,
+            "airborne_dx_m": 0.0006421958533768257,
+            "lead_m": -0.08324328345948151,
+            "landing_orientation": [
+              0.9999136871856359,
+              3.652239332603721e-06,
+              -0.0014673188784558825,
+              0.013056229961069536
+            ],
+            "landing_velocity_m_s": [
+              -0.0053851938336741765,
+              0.008407693355496636,
+              -0.011605929243677387
+            ]
+          },
+          {
+            "peak_m": 3.5687985929883266e-05,
+            "airborne_dx_m": 0.0011046874346162805,
+            "lead_m": -0.08170010510205639,
+            "landing_orientation": [
+              0.9999140667826084,
+              -0.0009898317480223982,
+              -0.0018036295368860176,
+              0.01294705386835745
+            ],
+            "landing_velocity_m_s": [
+              -0.005196434622679362,
+              0.008479482197771542,
+              -0.012157503626902108
+            ]
+          },
+          {
+            "peak_m": 0.014521051395606274,
+            "airborne_dx_m": 0.00012622840540910119,
+            "lead_m": -0.08119815936740815,
+            "landing_orientation": [
+              0.9995654259113577,
+              -0.02929511004512395,
+              -0.0022802220828692294,
+              0.0023572096518917245
+            ],
+            "landing_velocity_m_s": [
+              0.010262809590282723,
+              0.012171102319467943,
+              -0.015999605831469442
+            ]
+          },
+          {
+            "peak_m": 6.311466805617328e-06,
+            "airborne_dx_m": 4.0399653745137876e-05,
+            "lead_m": -0.07938240662985185,
+            "landing_orientation": [
+              0.9995344446444869,
+              -0.0300852190242453,
+              0.0019132909202177768,
+              0.004702433769442441
+            ],
+            "landing_velocity_m_s": [
+              0.014930427200799025,
+              -0.008609435097659499,
+              0.0029164429644755194
+            ]
+          },
+          {
+            "peak_m": 0.004306533120497723,
+            "airborne_dx_m": 0.12536999184122322,
+            "lead_m": 0.0470163364015066,
+            "landing_orientation": [
+              0.9993148019282657,
+              -0.036391734671911244,
+              -0.004667171688188198,
+              0.004877069106848062
+            ],
+            "landing_velocity_m_s": [
+              0.02301207666386943,
+              0.015460456692630513,
+              -0.012896755202989232
+            ]
+          },
+          {
+            "peak_m": 1.8825465207070007e-05,
+            "airborne_dx_m": 6.208197291296402e-05,
+            "lead_m": 0.05061665968507162,
+            "landing_orientation": [
+              0.9993245222451317,
+              -0.03590928453946444,
+              -0.002224326080547157,
+              0.007488317360381967
+            ],
+            "landing_velocity_m_s": [
+              0.0022915181334654615,
+              -0.009493850765493445,
+              0.006228538666314167
+            ]
+          },
+          {
+            "peak_m": 4.9526239323009584e-05,
+            "airborne_dx_m": 0.00040528838321607363,
+            "lead_m": 0.05229448469854453,
+            "landing_orientation": [
+              0.9993431173583863,
+              -0.035095520512755024,
+              -0.002427213962617325,
+              0.00870326724516619
+            ],
+            "landing_velocity_m_s": [
+              0.004061161592046707,
+              -0.012603567061282316,
+              0.0017283987600538147
+            ]
+          },
+          {
+            "peak_m": 0.006067138538059624,
+            "airborne_dx_m": 0.018953094701428863,
+            "lead_m": 0.07187693636803966,
+            "landing_orientation": [
+              0.9997013230070321,
+              -0.02097309331715066,
+              -0.0017629535732000567,
+              0.012421196778093606
+            ],
+            "landing_velocity_m_s": [
+              0.005503037233927137,
+              -0.0018193470957807024,
+              -0.0018126609085458672
+            ]
+          },
+          {
+            "peak_m": 8.197192409649563e-07,
+            "airborne_dx_m": -7.124647777301263e-07,
+            "lead_m": 0.07174619394759685,
+            "landing_orientation": [
+              0.9998525985479733,
+              -0.008377436768429017,
+              -0.0029021968165491253,
+              0.014702958331425025
+            ],
+            "landing_velocity_m_s": [
+              -0.004113826866613353,
+              -0.04044366006576251,
+              0.010354055231271787
+            ]
+          },
+          {
+            "peak_m": 1.0916365044311323e-06,
+            "airborne_dx_m": 1.6426023975391058e-05,
+            "lead_m": 0.07182914885506403,
+            "landing_orientation": [
+              0.9998531276788657,
+              -0.007687241511232749,
+              -0.002992398532540849,
+              0.015022481145322326
+            ],
+            "landing_velocity_m_s": [
+              -0.003590859082401647,
+              -0.04005864592237997,
+              0.011988512746839609
+            ]
+          },
+          {
+            "peak_m": 3.6539199088051096e-06,
+            "airborne_dx_m": 4.760980378171187e-05,
+            "lead_m": 0.07203715893936447,
+            "landing_orientation": [
+              0.99985066356865,
+              -0.0057602946204612935,
+              -0.0031725635308154617,
+              0.01598137690752187
+            ],
+            "landing_velocity_m_s": [
+              -0.0050464557655330216,
+              -0.038515164731354426,
+              0.012818961025232795
+            ]
+          },
+          {
+            "peak_m": 0.0012658657387614011,
+            "airborne_dx_m": 0.00019597779046687247,
+            "lead_m": 0.07233287880409717,
+            "landing_orientation": [
+              0.9998351856914978,
+              0.0019291666960226587,
+              -0.00392984211851539,
+              0.017619197201642525
+            ],
+            "landing_velocity_m_s": [
+              0.0002490248417785961,
+              -0.001094844904734135,
+              -0.009452086841766202
+            ]
+          }
+        ]
+      },
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/817c1fe9df6744c4b804baf9e516115d/round-3/evaluations/1130c1b69d7e4701a7e088d59a04ba66/decision.json",
+      "requested": {
+        "instruction": "在起伏地面向前走十步，然后停稳",
+        "kind": "walk",
+        "steps": 10,
+        "surface": "uneven",
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    }
+  ],
+  "extra_rounds": 1
+}

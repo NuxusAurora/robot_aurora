@@ -1,0 +1,235 @@
+{
+  "policy": "g1-brisk-paired-v1",
+  "baseline_sha256": "017aec9fba19ee83dfc404956dd95bb83eaec8f3eba573c8cc544c5ab94b2254",
+  "steps": 10,
+  "stride_m": 0.16,
+  "minimum_speed_ratio": 1.1,
+  "maximum_yaw_ratio": 0.85,
+  "maximum_lateral_ratio": 0.85,
+  "maximum_roll_increase_deg": 0.15,
+  "maximum_pitch_increase_deg": 0.15,
+  "minimum_landing_interval_s": 1.2,
+  "maximum_landing_interval_s": 1.52,
+  "primary": [
+    {
+      "split": "fixed",
+      "seed": 1213000,
+      "angles": [
+        0.0,
+        0.0
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213000,
+      "angles": [
+        0.0,
+        0.0
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213001,
+      "angles": [
+        0.0027561642060569365,
+        -0.002220581382418606
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213001,
+      "angles": [
+        0.0027561642060569365,
+        -0.002220581382418606
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213002,
+      "angles": [
+        0.002402826766656703,
+        0.0020464845110187103
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213002,
+      "angles": [
+        0.002402826766656703,
+        0.0020464845110187103
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213003,
+      "angles": [
+        -0.00045731532352371804,
+        -0.0007353325097805333
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "fixed",
+      "seed": 1213003,
+      "angles": [
+        -0.00045731532352371804,
+        -0.0007353325097805333
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259004,
+      "angles": [
+        0.0022915295752870615,
+        0.002271585149752949
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259004,
+      "angles": [
+        0.0022915295752870615,
+        0.002271585149752949
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259005,
+      "angles": [
+        0.001041098887339221,
+        -0.0005852633648637728
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259005,
+      "angles": [
+        0.001041098887339221,
+        -0.0005852633648637728
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259006,
+      "angles": [
+        0.0034582810408482828,
+        -0.00018978798124361183
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259006,
+      "angles": [
+        0.0034582810408482828,
+        -0.00018978798124361183
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259007,
+      "angles": [
+        -0.0025345647107629233,
+        0.0008905689034523255
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "heldout",
+      "seed": 1259007,
+      "angles": [
+        -0.0025345647107629233,
+        0.0008905689034523255
+      ],
+      "first_foot": "right"
+    }
+  ],
+  "confirmation": [
+    {
+      "split": "confirmation",
+      "seed": 1372601,
+      "angles": [
+        -0.002925428590357394,
+        -0.0007844132069524433
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372601,
+      "angles": [
+        -0.002925428590357394,
+        -0.0007844132069524433
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372602,
+      "angles": [
+        -0.002973494263027264,
+        0.002564643166999619
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372602,
+      "angles": [
+        -0.002973494263027264,
+        0.002564643166999619
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372603,
+      "angles": [
+        -0.0034277672580269305,
+        0.0002646045831312862
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372603,
+      "angles": [
+        -0.0034277672580269305,
+        0.0002646045831312862
+      ],
+      "first_foot": "right"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372604,
+      "angles": [
+        -0.00481571952833794,
+        0.0021048103819737794
+      ],
+      "first_foot": "left"
+    },
+    {
+      "split": "confirmation",
+      "seed": 1372604,
+      "angles": [
+        -0.00481571952833794,
+        0.0021048103819737794
+      ],
+      "first_foot": "right"
+    }
+  ],
+  "physical_criteria_sha256": "03be893caf2744af90e1d59ee5de261aa81f96b13bcc4cf5bd454fe66c7fced5",
+  "pelvis_measurement_sha256": "cc6f5e49ed2ac60360f4a0c31296590b2b556f427f9b66e5af3372a5ab302b47"
+}

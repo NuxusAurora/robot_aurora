@@ -1,0 +1,64 @@
+{
+  "status": "completed",
+  "attempts": [
+    {
+      "outcome": "missing",
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/attempt-1.json",
+      "sha256": "1af58ef6142e7b7a3ce2e8812d3da323c861e46c625fb795acf21130efb30113",
+      "release": null
+    },
+    {
+      "outcome": "passed",
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/attempt-2.json",
+      "sha256": "aa894c8bd08833596c60951985a4067c819e61f3952a99f70e9e8a8e2915cf60",
+      "release": {
+        "surface": "standard",
+        "stride": 0.08,
+        "release": 1,
+        "model": "065bade6f391649708803b27d46fef3e4b7056e02dab5c16cdf3b1a987ef574e",
+        "evaluation": "8a4fbfff19754b65adfa6b83ba06e48d"
+      }
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "defect": 0,
+      "plan": {
+        "curriculum": "pivot_and_place",
+        "reason": "No accepted turn-and-footstep bundle exists on the standard surface. This isolated experiment targets the requested sequence: a 180° left pivot followed by one forward step. The evidence identifies no failed phase, so the experiment covers the full sequence."
+      },
+      "curriculum_revision": 0,
+      "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/round-1/work-99c3696d2f024a688ef7c209118289c6",
+      "model": "065bade6f391649708803b27d46fef3e4b7056e02dab5c16cdf3b1a987ef574e",
+      "evaluation": {
+        "id": "8a4fbfff19754b65adfa6b83ba06e48d",
+        "passed": true,
+        "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/round-1/evaluations/8a4fbfff19754b65adfa6b83ba06e48d/decision.json",
+        "sha256": "fcb48cae551190982437f477995e557a704bc9d1dc891249ef4be643492e3f55"
+      },
+      "release": 1
+    }
+  ],
+  "defects": [
+    {
+      "target": "turn_then_walk",
+      "instruction": "向左转半圈，然后前进一步。",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "no accepted turn and footstep bundle on requested surface"
+      ],
+      "failed_phase": null,
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/attempt-1.json",
+      "requested": {
+        "instruction": "向左转半圈，然后前进一步。",
+        "kind": "turn_then_walk",
+        "turn_degrees": 180.0,
+        "steps": 1,
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    }
+  ]
+}

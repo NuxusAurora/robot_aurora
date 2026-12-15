@@ -1,0 +1,85 @@
+{
+  "frozen_at_utc": "2026-12-05T04:28:02.047793+00:00",
+  "actor": "evolution/candidates/low-friction-9rlw94My/qs-a/update-24000/actor.pt",
+  "actor_sha256": "18ee58597de95853534e0bbbe552471f5ebca5a8f1c327c0df4c6475ee4b15b0",
+  "protocol": "feedback-v3",
+  "attempt_index": 0,
+  "scores": [
+    {
+      "update": 4000,
+      "passed": 8,
+      "completed": 8,
+      "validation_mse": 1.9369361325516365e-05,
+      "data": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-dev-4000.json",
+      "sha256": "7914c8bba482450683387c619e19e4c2835885f22b796f239551413560c45ab4"
+    },
+    {
+      "update": 12000,
+      "passed": 7,
+      "completed": 7,
+      "validation_mse": 7.4823815339186694e-06,
+      "data": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-dev-12000.json",
+      "sha256": "f1028c5125d019b42b92feb12018c2d2c7a9c0747a3100f83f23f59c365e337b"
+    },
+    {
+      "update": 24000,
+      "passed": 8,
+      "completed": 8,
+      "validation_mse": 2.880773990909802e-06,
+      "data": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-dev-24000.json",
+      "sha256": "3f41338a6ce6b49b09cfb72d3832f4fa6e569600270823ae005a58ac8065e7f3"
+    }
+  ],
+  "screening": {
+    "trials": 8,
+    "passed": 8,
+    "file": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-screen.json",
+    "sha256": "e871705f9cfe46e6242d1298e614c77ffebd9a51ae61937657f457fa13f1e086"
+  },
+  "selection_plan_sha256": "347c9bcd5e3ca66b65152b15df446bcebc8096d587939bfe4a7097f07b0b5d24",
+  "acceptance_plan_sha256": "2b7aaaab0089ccc5c6d36b2d504126234a445e78abfc5fa4945a4db4c990fc2c",
+  "evaluator_sha256": "04338a19f063f0b1d71b6338b17601514f32a918d20ea61c6ad86ca5460f885e",
+  "qualifying_suites": {
+    "low-friction": [
+      6240000,
+      6240015
+    ],
+    "standard": [
+      500000,
+      500019
+    ]
+  },
+  "confirmation": {
+    "low-friction": [
+      6280000,
+      6280015
+    ],
+    "standard_paired": [
+      6280000,
+      6280015
+    ],
+    "historical_standard": [
+      4726700,
+      4726715
+    ]
+  },
+  "supplemental_stop_probe": {
+    "seeds": [
+      4769000,
+      4769001
+    ],
+    "request_times_s": [
+      3.6,
+      5.5,
+      7.4,
+      8.2,
+      19.0,
+      24.2
+    ],
+    "friction": [
+      0.4,
+      0.6
+    ],
+    "criterion": "2 s of stand then 2 s of stop completed without a Guardian trip, ending on both feet with pelvis at least 0.69 m. Diagnostic only."
+  }
+}

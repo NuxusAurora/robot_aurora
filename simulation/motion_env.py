@@ -11,7 +11,7 @@ import math
 from threading import RLock
 
 class MotionEnv(MujocoEnv):
-    def __init__(self,episode_id,terrain=TerrainSpec()):
+    def __init__(self,episode_id,terrain=TerrainSpec(),*,roll_rad=0.,pitch_rad=0.):
         self._lock=RLock()
         self.episode_id=episode_id
         self.terrain=Terrain(terrain)
@@ -20,7 +20,7 @@ class MotionEnv(MujocoEnv):
         self.robot=G1Robot(self.model)
         self.ground={self.robot.floor}|{self.model.geom(f'terrain_{i}').id for i in range(len(self.terrain.boxes))}
         self._timestep=self.model.opt.timestep
-        self.reset()
+        self.reset(roll_rad=roll_rad,pitch_rad=pitch_rad)
 
     def sample(self):
         sample=super().sample()
@@ -71,3 +71,8 @@ class MotionEnv(MujocoEnv):
             from core.interfaces.spinal_command import StandCommand,StandParameters
             self.guardian.watch(StandCommand(action='stand',sequence_id=command.sequence_id,
                                 parameters=StandParameters(timeout_steps=command.timeout_steps)),self.steps)
+
+    def _propose_targets(self, state, correction):
+        if self.spinal.action == 'jump_in_place' and correction is not None:
+            return self.spinal.propose_jump(self._applied, self.guardian.timestep, correction, state)
+        return super()._propose_targets(state, correction)

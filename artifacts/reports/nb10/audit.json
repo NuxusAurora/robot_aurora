@@ -1,0 +1,153 @@
+{
+  "policy": "g1-standard-flat-single-forward-step-v1",
+  "scope": "one right forward step and fixed stop on standard flat MuJoCo surface, independent candidate",
+  "protocol": {
+    "path": "artifacts/reports/nb10/protocol-v1.json",
+    "sha256": "6f879fff2bb44b88154ca52fc0ba5f477df8b4b91d7476aca538f1ac2e4c70f8"
+  },
+  "actor": {
+    "path": "evolution/candidates/nb10-forward-step-r4/actor.pt",
+    "sha256": "5199222524e1c35d8d790389061a6817f52680f36085d9a3eaac7af7a78ad46b"
+  },
+  "training": {
+    "path": "evolution/candidates/nb10-forward-step-r4/training.json",
+    "sha256": "7567f622baa88ef947e2389a34c5aba55318142e95114a5411911c2346e2460f"
+  },
+  "development": {
+    "path": "artifacts/reports/nb10/development-r4/summary.json",
+    "sha256": "5419b8cadfaaa4e0f5477a6e612ca4b16ef700a18397b6ae5ad672e73938b0f2"
+  },
+  "decision": {
+    "path": "artifacts/reports/nb10/evaluation-20261205T060815Z-5a5d23d3/summary.json",
+    "sha256": "23140cfa3fce08b2683dcbd2731fc55b102fd1306cfbf99e6c0fd4f76e3fb76e"
+  },
+  "trials": {
+    "path": "artifacts/reports/nb10/evaluation-20261205T060815Z-5a5d23d3/trials.jsonl",
+    "sha256": "3356315fbd4dbfb4f5a5c12308eb950d080ebc74a31ccc983e90ef11ccd86509"
+  },
+  "groups": {
+    "fixed": {
+      "passed": 20,
+      "trials": 20
+    },
+    "confirmation": {
+      "passed": 16,
+      "trials": 16
+    }
+  },
+  "guardian_stops": 0,
+  "max_contact_losses_left": 0,
+  "paired_zero_output": {
+    "completed": 36,
+    "passed": 0
+  },
+  "ranges": {
+    "right_final_dx_m": {
+      "min": 0.08182761910479376,
+      "max": 0.08200550460364647
+    },
+    "pelvis_final_dx_m": {
+      "min": 0.036487920073569026,
+      "max": 0.040242902618854784
+    },
+    "pelvis_final_dy_m": {
+      "min": 0.0017165671497952994,
+      "max": 0.002123320134779153
+    },
+    "max_left_excursion_m": {
+      "min": 0.002600371881982816,
+      "max": 0.0027016412504086464
+    },
+    "max_hold_drift_m": {
+      "min": 0.0020805971878900494,
+      "max": 0.003464340503616054
+    },
+    "max_final_linear_m_s": {
+      "min": 0.0032866589387035927,
+      "max": 0.0049382964002301685
+    },
+    "max_final_angular_rad_s": {
+      "min": 0.008418285336962128,
+      "max": 0.010518499937509779
+    },
+    "max_final_joint_rad_s": {
+      "min": 0.004575221241026395,
+      "max": 0.005985104456137984
+    },
+    "max_joint_speed_rad_s": {
+      "min": 0.8387512072488318,
+      "max": 0.8389138073674045
+    },
+    "work_j": {
+      "min": 24.04224693726489,
+      "max": 24.31140802636618
+    },
+    "min_base_height_m": {
+      "min": 0.7623254318025336,
+      "max": 0.7624802805313866
+    },
+    "max_tilt_rad": {
+      "min": 0.02097840418306625,
+      "max": 0.020992836746790925
+    },
+    "touchdown_dx_m": {
+      "min": 0.08041312864420544,
+      "max": 0.08075860668988472
+    },
+    "peak_sole_clearance_m": {
+      "min": 0.020113356849457514,
+      "max": 0.020509113913057497
+    },
+    "max_contiguous_clear_ticks": {
+      "min": 1289,
+      "max": 1295
+    },
+    "first_airborne_step": {
+      "min": 2773,
+      "max": 2774
+    },
+    "touchdown_step": {
+      "min": 4268,
+      "max": 4282
+    },
+    "airborne_forward_m": {
+      "min": 0.08059252133881878,
+      "max": 0.08104581804060763
+    }
+  },
+  "viewer": {
+    "path": "artifacts/reports/nb10/viewer-20261205T060842Z-cf074bb4/summary.json",
+    "sha256": "aa60f1c973df17c5fc0990af087a128552c068d8d6e90508e11d0757545e43b8"
+  },
+  "recording": {
+    "path": "artifacts/reports/nb10/demo-r4/single-step.mp4",
+    "sha256": "56d1fe9cd6b47a8298a9b28b019cca1d2a175b47110a99983a5328d4d1f62b8f"
+  },
+  "recorded_episode": {
+    "path": "artifacts/reports/nb10/demo-r4/run.json",
+    "sha256": "baf4d887f8e8b46d717bd7a5355d63774cdb291279eba34ff4751adf01951f42"
+  },
+  "regressions": {
+    "tests": 149,
+    "passed": 149,
+    "skipped": 0,
+    "log": {
+      "path": "artifacts/reports/nb10/regression-v2.log",
+      "sha256": "12fbcca0333190a5835f4b930d304999eab528690223aad0990e16cd5dd68a94"
+    },
+    "old_episodes": [
+      {
+        "path": "data/episodes/20261205T060246Z-86123c389a/run.json",
+        "sha256": "94d33cefade61de0c47173aba1075f1a9f6e8c26e9ec66451efc76be06681339"
+      },
+      {
+        "path": "data/episodes/20261205T060255Z-45e6ec045d/run.json",
+        "sha256": "1669dcce0de4819bf9e412f9e010cc89fd324fc58a8980b729c6a9e250b6ad25"
+      }
+    ]
+  },
+  "active_standing_id": "9512440835f446d2ac262c575379e587",
+  "active_motion_pair": "b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4",
+  "active_motion_release": 2,
+  "verified_protected_files": 16
+}

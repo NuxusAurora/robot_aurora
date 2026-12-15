@@ -1,0 +1,117 @@
+{
+  "verified_utc": "2026-12-05T10:01:46.051639+00:00",
+  "registry": "isolated copies of accepted standing and turn/walk releases",
+  "active_standing_model": "9512440835f446d2ac262c575379e587",
+  "cases": [
+    {
+      "instruction": "抬手转一转",
+      "mission": "1542d36bb66e43e0b4a08ac9840e26f3",
+      "source": "CodexBrainService",
+      "brain_model": "gpt-6.2-sol",
+      "planner": "codex",
+      "objective": {
+        "instruction": "抬手转一转",
+        "kind": "unmodeled",
+        "turn_degrees": null,
+        "steps": null,
+        "first_foot": null,
+        "stride_cm": null,
+        "duration_s": null,
+        "surface": null,
+        "unmet": "先抬手，再转一转。转动部位、方向和角度未指定。"
+      },
+      "status": "capability_pending",
+      "attempts": 1,
+      "training_rounds": 0,
+      "capability_proposal": {
+        "needed_capability": "为“抬手转一转”提出待评审的顺序动作原语。先抬手，再转动。评审用例须明确转动部位、方向和角度，原指令未指定这些参数。保留标准地面和原步幅约束。",
+        "candidate_change": "现有原语无法完整组合出该动作。站立和停止可作为起止状态，原地踏步和左右侧步均未提供抬手或可验证的定向定角转动。建议将抬手和按参数转动纳入同一原语，并以达到抬手目标姿态作为开始转动的条件。",
+        "measured_outcome": "独立评估员在标准地面上使用带时间戳的视频或独立姿态测量，记录手达到用例预设高度的时刻及指定部位开始转动的时刻。验证抬手先完成、实际转动部位和方向与用例一致、角度误差处于预先规定的容差内，且任何发生的步进均保持原步幅。资格测试覆盖已明确参数的用例和缺少任一转动参数的用例。参数缺失时，预期结果是报告缺项并保持待澄清状态。"
+      },
+      "distinct_images": 0,
+      "displayed_first_step": null,
+      "displayed_last_step": null,
+      "observed_policies": [],
+      "gui_status": "能力待开发"
+    },
+    {
+      "instruction": "请原地站立两秒",
+      "mission": "77f1a1071ab948e986354fc4d6386911",
+      "source": "CodexBrainService",
+      "brain_model": "gpt-6.2-sol",
+      "planner": "codex",
+      "objective": {
+        "instruction": "请原地站立两秒",
+        "kind": "stand",
+        "turn_degrees": null,
+        "steps": null,
+        "first_foot": null,
+        "stride_cm": null,
+        "duration_s": 2.0,
+        "surface": null,
+        "unmet": ""
+      },
+      "status": "completed",
+      "attempts": 1,
+      "training_rounds": 0,
+      "capability_proposal": null,
+      "distinct_images": 3,
+      "displayed_first_step": 744,
+      "displayed_last_step": 1000,
+      "observed_policies": [
+        "stand"
+      ],
+      "gui_status": "任务已完成",
+      "episode": "20261205T095918Z-85c5696836",
+      "last_policy": "stand",
+      "inferences": 100,
+      "episode_inferences": 100,
+      "physics_steps": 1000,
+      "final_control": {
+        "action": "stand",
+        "sequence_id": 1,
+        "deadline_step": 1000,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 1.7787218453751719
+      },
+      "standing_actor_sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b"
+    },
+    {
+      "instruction": "向左转半圈，然后前进一步。",
+      "mission": "f7f0509b6bf64ce38d5f5e2df4cd0f15",
+      "source": "CodexBrainService",
+      "brain_model": "gpt-6.2-sol",
+      "planner": "codex",
+      "objective": {
+        "instruction": "向左转半圈，然后前进一步。",
+        "kind": "turn_then_walk",
+        "turn_degrees": 180.0,
+        "steps": 1,
+        "first_foot": null,
+        "stride_cm": null,
+        "duration_s": null,
+        "surface": null,
+        "unmet": ""
+      },
+      "status": "completed",
+      "attempts": 1,
+      "training_rounds": 0,
+      "capability_proposal": null,
+      "distinct_images": 219,
+      "displayed_first_step": 544,
+      "displayed_last_step": 56750,
+      "observed_policies": [
+        "pivot",
+        "step_right"
+      ],
+      "gui_status": "任务已完成",
+      "turned_degrees": 180.10152323496487,
+      "landing_lead_m": 0.08058009331256039,
+      "fixed_double_support_steps": 1000,
+      "physics_steps": 56750,
+      "inferences": 5500,
+      "fullscreen_restored": true
+    }
+  ]
+}

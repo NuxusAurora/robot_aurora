@@ -1,0 +1,41 @@
+{
+  "method": "mirrored-phase-search-v1",
+  "seed": 875101,
+  "parent_sha256": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473",
+  "min_clearance_m": 0.25,
+  "generations": 32,
+  "population": 24,
+  "sha256": "9cbe915cba7611b9cf359f70a78c59ceca30e7d1e7a3274eefbede70dea2e246",
+  "generations_run": 32,
+  "trials_run": 769,
+  "selected": {
+    "seed": 875101,
+    "steps": 2250,
+    "initial_quiet_ticks": 250,
+    "flights": 1,
+    "flight_ticks": 30,
+    "clearance_m": 0.005635732585955862,
+    "drift_m": 0.04989678272625227,
+    "quiet_ticks": 1000,
+    "upward_m_s": 0.33337126166787806,
+    "corrective_step": false,
+    "safety_trip": false,
+    "trip_reason": null,
+    "interrupted": false
+  },
+  "highest_observed": {
+    "seed": 875101,
+    "steps": 768,
+    "initial_quiet_ticks": 250,
+    "flights": 1,
+    "flight_ticks": 26,
+    "clearance_m": 0.007230093142261308,
+    "drift_m": 0.06023253440713527,
+    "quiet_ticks": 0,
+    "upward_m_s": 0.2731512692386211,
+    "corrective_step": false,
+    "safety_trip": true,
+    "trip_reason": "joint velocity outside range: left_ankle_pitch_joint",
+    "interrupted": false
+  }
+}

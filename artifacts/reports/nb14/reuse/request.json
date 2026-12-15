@@ -1,0 +1,25 @@
+{
+  "instruction": "向左转半圈，然后前进一步。",
+  "objective": {
+    "instruction": "向左转半圈，然后前进一步。",
+    "kind": "turn_then_walk",
+    "turn_degrees": 180.0,
+    "steps": 1,
+    "first_foot": null,
+    "stride_cm": null,
+    "duration_s": null,
+    "surface": null,
+    "unmet": ""
+  },
+  "source": "CodexBrainService",
+  "brain_model": "gpt-6.2-sol",
+  "brain_error": null,
+  "planner": "codex",
+  "planner_model": "gpt-6.2-sol",
+  "surface": "standard",
+  "surface_override": null,
+  "max_rounds": 0,
+  "workers": 4,
+  "seed": 73109,
+  "output_root": "/home/nuxusaurora/code/robot_aurora/data/episodes"
+}

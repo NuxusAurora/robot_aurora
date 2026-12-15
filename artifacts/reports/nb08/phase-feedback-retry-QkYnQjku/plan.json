@@ -1,0 +1,12 @@
+{
+  "scope": "NB-08 simulation-only step-in-place research",
+  "parent": "evolution/candidates/continuous-DCfjwN8V-round-000014-e2cfc0/actor.pt",
+  "training_trajectories": ["teacher-demonstrations-v1/seed-1000..1007", "landing-round-h6RXInpA/demonstrations/seed-23000..23007"],
+  "reserved_imitation_validation": [1007, 23007],
+  "development_first_seed": 4726100,
+  "development_count": 6,
+  "unseen_paired_first_seed": 4726700,
+  "unseen_paired_count": 16,
+  "independent_acceptance": "unmodified scripts/evaluate_motion.py --protocol feedback-v3, default 20 fixed seeds",
+  "selection": "Use development rollouts and held-out demonstration error before freezing the candidate for independent and unseen evaluations."
+}

@@ -1,0 +1,62 @@
+{
+  "previous_session_events": [
+    {
+      "utc": "2026-12-05T11:23:26.676Z",
+      "event": "turn_aborted",
+      "reason": "interrupted"
+    }
+  ],
+  "recording": {
+    "status": "interrupted",
+    "recorded_rounds": 4,
+    "last_transitions": [
+      {
+        "second": 49.538,
+        "status": "evaluated",
+        "rounds": 4,
+        "evaluated": 4
+      },
+      {
+        "second": 49.953,
+        "status": "training",
+        "rounds": 5,
+        "evaluated": 4
+      },
+      {
+        "second": 50.024,
+        "status": "interrupted",
+        "rounds": 5,
+        "evaluated": 4
+      }
+    ],
+    "recorder_source_sha256": "5f086abb3394e8d9a269b8f20568ab1efbb8618bd9f0599606f7ad7f4524214c",
+    "stop_code": "        wait_for(lambda n: (n >= 4 and time.monotonic()-approved >= 30) or app.session is None, 78)\n        if app.session:\n            click(app.stop)\n            wait_for(lambda _: app.session is None, 12)\n        assert app.record[1]['status'] in ('completed', 'interrupted')",
+    "evidence": "artifacts/reports/workbench/jump-recording-20261205T110646Z/recording.json"
+  },
+  "previous_search": {
+    "training_seed": 71311,
+    "optimizer_seed": 123874,
+    "first_generation": 0,
+    "last_generation": 129,
+    "completed_generations": 130,
+    "log_sha256": "28ad26719edda4fbda9f5530caa6d89049c1e7394b3b394dec33daa439577445",
+    "last_line": "129 [(4.511, 8, 731, 0.047, 'joint velocity outside range: left_knee_joint'), (4.406, 9, 730, 0.043, 'joint velocity outside range: left_knee_joint'), (4.499, 7, 730, 0.046, 'joint velocity outside range: left_knee_joint'), (2.75, 25, 745, 0.047, 'joint velocity outside range: left_knee_joint')]"
+  },
+  "shortened_deadline_test": "artifacts/reports/workbench/approval.md",
+  "oom_query": {
+    "start_utc": "2026-12-05T10:45:00Z",
+    "end_utc": "2026-12-05T11:28:00Z",
+    "results": [
+      {
+        "scope": "-k",
+        "exit_code": 1,
+        "lines": []
+      },
+      {
+        "scope": "--user",
+        "exit_code": 1,
+        "lines": []
+      }
+    ]
+  }
+}

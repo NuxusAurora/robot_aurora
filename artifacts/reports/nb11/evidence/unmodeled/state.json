@@ -1,0 +1,36 @@
+{
+  "status": "capability_pending",
+  "attempts": [
+    {
+      "outcome": "unsupported",
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/1ca3664dc46e43de822ae62134108253/attempt-1.json",
+      "sha256": "8677d0970682b0a4d3fc21f4e9b35437c84768db609c06b37c0e620476a1c11c",
+      "release": null
+    }
+  ],
+  "rounds": [],
+  "defects": [
+    {
+      "target": "unmodeled",
+      "instruction": "走到桌边再拿起杯子",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "需要识别桌子位置、靠近桌子并抓取杯子"
+      ],
+      "failed_phase": null,
+      "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/1ca3664dc46e43de822ae62134108253/attempt-1.json",
+      "requested": {
+        "instruction": "走到桌边再拿起杯子",
+        "kind": "unmodeled",
+        "unmet": "需要识别桌子位置、靠近桌子并抓取杯子"
+      },
+      "action": "design a measurable primitive and an independent qualification suite"
+    }
+  ],
+  "capability_proposal": {
+    "needed_capability": "需要识别桌子位置、靠近桌子并抓取杯子",
+    "candidate_change": "Design an isolated primitive and its independent physical observations.",
+    "measured_outcome": "走到桌边再拿起杯子"
+  }
+}

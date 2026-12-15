@@ -1,0 +1,34 @@
+{
+  "method": "supervised continuation using real low-friction trajectories and offline perturbed feedback labels",
+  "friction": 0.4,
+  "seed": 61231,
+  "updates": [
+    4000,
+    12000,
+    24000
+  ],
+  "learning_rate": 0.0005,
+  "parent": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt",
+  "parent_sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f",
+  "reference": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/reference.npz",
+  "reference_sha256": "7734eaeb35c266ffe73a5c61ca15b35dee39bb67aede2cbdcdbcd64a2b8c3283",
+  "source_sha256": "47940475cc426decd55d8f5950f0129a2664d6c058bc93d2ad5833fb842ee918",
+  "helper_sha256": "fbb07480058344320216357d140c2b187678cc4fc8957e414e900192b685ed6a",
+  "training_rows": 48000,
+  "teacher_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101100.npz": "e834bafb94293c5dd08218820b9a27beb298e9d18d280781d12e3d0b1612ac30",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101101.npz": "77ad476e1f8463099502cb5df4e93047e78eccc9a270f94cdb8a49e96c8e8de7",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101102.npz": "792a2e86bccabe34e0461178ce66e1666b1b59784b846a5333326d980c252fe6",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101103.npz": "759913cdc9d2010ba8e061dcb441c497bd0c51999345e5ca5808858fa0a8af40",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101104.npz": "7f398f0357aea2dc5f6c23e267e3cadcba62454cbb886063e85305a28cf4bba4",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101105.npz": "64925b51d9b69254b047c66dcf456df04221b3616d13aba8f36ff54e5b1cc8e9",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101106.npz": "904fe5921570f7f092b68c1d28cc7480ecfbfd4b8e97fe8d2ad461192a32f9f4",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101107.npz": "59b9851508c9233a2aae73aafa51f2f2ee74d10a173649398f58c8a13eba53c5"
+  },
+  "heldout_rows": 12000,
+  "heldout_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101108.npz": "098fbf489af05cb969cbb03cd6a14f6c90e97fa9a7c5525868162292e5e4820a",
+    "artifacts/reports/nb08/low-friction-9rlw94My/qs-a/seed-6101109.npz": "daf6ab95b2a7ef1691c5e0a77c5e62bf13ade7b1b7461a67681c9dd37612feb8"
+  },
+  "old_states_relabelled": {}
+}

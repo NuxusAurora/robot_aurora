@@ -1,0 +1,51 @@
+{
+  "policy": "g1-slope-memory-ten-step-v1",
+  "sha256": "712593c607f337b5d244332823ebb5e3f1d5957d841804e5289b59e4f5dd8982",
+  "trials_sha256": "9f8b6a5dcac1129226d059a4a366e303ae2e1c773756bf27c4f94475e747630f",
+  "cases": [
+    {
+      "case": {
+        "degrees": 2.0,
+        "steps": 10,
+        "first": "left",
+        "seed": 8096411
+      },
+      "reasons": [
+        "step 1 left: lift, landing or support failed",
+        "step 2 right: lift, landing or support failed",
+        "step 3 left: lift, landing or support failed",
+        "step 4 right: lift, landing or support failed",
+        "step 5 left: lift, landing or support failed",
+        "step 6 right: lift, landing or support failed",
+        "step 7 left: lift, landing or support failed",
+        "step 8 right: lift, landing or support failed",
+        "step 9 left: lift, landing or support failed",
+        "step 10 right: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 2.0,
+        "steps": 10,
+        "first": "right",
+        "seed": 8096412
+      },
+      "reasons": [
+        "step 1 right: lift, landing or support failed",
+        "step 2 left: lift, landing or support failed",
+        "step 3 right: lift, landing or support failed",
+        "step 4 left: lift, landing or support failed",
+        "step 5 right: lift, landing or support failed",
+        "step 6 left: lift, landing or support failed",
+        "step 7 right: lift, landing or support failed",
+        "step 8 left: lift, landing or support failed",
+        "step 9 right: lift, landing or support failed",
+        "step 10 left: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    }
+  ],
+  "passed": false,
+  "ticks": 123000
+}

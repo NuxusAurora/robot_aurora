@@ -1,0 +1,29 @@
+<style>
+  #g1-takeoff-chart { font-family: var(--font-sans, sans-serif); color: var(--foreground); }
+  #g1-takeoff-chart h2 { margin: 0 0 .3rem; font-size: 1rem; font-weight: 500; }
+  #g1-takeoff-chart p { margin: 0 0 .8rem; color: var(--muted-foreground, var(--foreground)); font-size: .8rem; }
+  #g1-takeoff-chart .metric { display: grid; gap: .4rem; margin-bottom: .7rem; }
+  #g1-takeoff-chart .row { display: grid; grid-template-columns: 6.5em minmax(0, 1fr) 3.1em; align-items: center; gap: .4rem; font-size: .85rem; }
+  #g1-takeoff-chart .value { text-align: end; font-variant-numeric: tabular-nums; }
+  #g1-takeoff-chart .track { height: .62rem; background: color-mix(in srgb, var(--foreground) 10%, transparent); }
+  #g1-takeoff-chart .bar { display: block; width: var(--pct); height: 100%; background: var(--chart-1, var(--viz-series-1, var(--foreground))); }
+  #g1-takeoff-chart .com .bar { background: var(--chart-2, var(--viz-series-2, var(--foreground))); }
+  #g1-takeoff-chart .axis { grid-column: 2; display: flex; justify-content: space-between; color: var(--muted-foreground, var(--foreground)); font-size: .75rem; }
+</style>
+<section id="g1-takeoff-chart" aria-label="八次配对仿真的平均足底间隙与质心抬升">
+  <p>8 个相同预留初态的平均值 · 单位为毫米</p>
+  <section class="metric">
+    <h2>双脚最低足底峰值</h2>
+    <div class="row"><span>父模型</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:58%"></span></span><span class="value">5.80</span></div>
+    <div class="row"><span>足底间隙优先</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:90.8%"></span></span><span class="value">9.08</span></div>
+    <div class="row"><span>蹬地优先</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:25.8%"></span></span><span class="value">2.58</span></div>
+    <div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>5</span><span>10</span></div></div>
+  </section>
+  <section class="metric com">
+    <h2>全身质心离地后抬升</h2>
+    <div class="row"><span>父模型</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:15.3%"></span></span><span class="value">1.53</span></div>
+    <div class="row"><span>足底间隙优先</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:15.0%"></span></span><span class="value">1.50</span></div>
+    <div class="row"><span>蹬地优先</span><span class="track" aria-hidden="true"><span class="bar" style="--pct:45.8%"></span></span><span class="value">4.58</span></div>
+    <div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>5</span><span>10</span></div></div>
+  </section>
+</section>

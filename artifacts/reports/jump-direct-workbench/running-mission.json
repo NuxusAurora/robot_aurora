@@ -1,0 +1,56 @@
+{
+  "mission": "1f5b999cdf20432680d5a6d7b1bf434d",
+  "status": "completed",
+  "round_at_handoff": 131,
+  "evaluated_failed_rounds": 130,
+  "handoff": {
+    "number": 131,
+    "defect": 130,
+    "plan": {
+      "curriculum": "jump_in_place",
+      "reason": "根据受保护的物理试验选择神经候选，并在预留初态验收。"
+    },
+    "curriculum_revision": 130,
+    "candidate": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/79a2cc7806e94130a929358f9cd8bdcc/round-1/work-d4a363ff45124989b48e91fbbef69440",
+    "model": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473",
+    "evaluation": {
+      "id": "round-1",
+      "passed": true,
+      "report": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/79a2cc7806e94130a929358f9cd8bdcc/round-1/evaluations/decision.json",
+      "sha256": "3bec0d399287693695484f902eb3217b9a4cdec55816d77cd4920647816d73fd"
+    },
+    "reused_from": {
+      "skill": "jump_in_place",
+      "surface": "standard",
+      "mission": "79a2cc7806e94130a929358f9cd8bdcc",
+      "round": 1,
+      "model": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473",
+      "evaluation_sha256": "3bec0d399287693695484f902eb3217b9a4cdec55816d77cd4920647816d73fd",
+      "attempt_sha256": "f6a2446b13678672cee08e179a01c1cacfe2380b5fa7785139cbdcb09eebec53"
+    }
+  },
+  "attempt_outcomes": [
+    "unsupported",
+    "passed"
+  ],
+  "original_retry": {
+    "outcome": "passed",
+    "reasons": [],
+    "measurements": {
+      "seed": 73109,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 29,
+      "clearance_m": 0.005293748555030735,
+      "drift_m": 0.0469294446954631,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.33112262374144097,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false
+    },
+    "model": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "method": "mirrored-phase-search-v1",
+    "seed": 875191,
+    "parent_sha256": "09f8ecb3834ac3c462746994b38fe8ea6cc32fbcc98d15593d0557b1602d1276",
+    "min_clearance_m": 0.25,
+    "generations": 12,
+    "population": 24,
+    "development_seeds": [
+      856271,
+      856217
+    ]
+  },
+  "measurement": {
+    "seed": 875191,
+    "steps": 2250,
+    "initial_quiet_ticks": 250,
+    "flights": 1,
+    "flight_ticks": 30,
+    "clearance_m": 0.005791964993376743,
+    "drift_m": 0.049889559026386414,
+    "quiet_ticks": 1000,
+    "first_body_contact_step": null,
+    "upward_m_s": 0.32932877583620496,
+    "corrective_step": false,
+    "safety_trip": false,
+    "trip_reason": null,
+    "interrupted": false,
+    "peak_verified_joint_speed_rad_s": 2.0067588086237507,
+    "fastest_joint": "left_knee_joint",
+    "stop_max_linear_m_s": 0.035810622314721395,
+    "stop_max_angular_rad_s": 0.12926859112944297
+  }
+}

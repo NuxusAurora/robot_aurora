@@ -1,0 +1,129 @@
+{
+  "policy": "nb11-residual-slope-transfer-v1",
+  "base_id": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+  "base_decision_sha256": "8da35e3fe715d212487690e1082057b2899ccbbd631f56edf6fe77c9c0cbf181",
+  "sources": {
+    "core/locomotion/residual_footsteps.py": "3925107d9d1dcde282a775a6da2175582d48b508793d69f0393d29795374cb09",
+    "core/locomotion/footsteps.py": "1bfccbc9b7383d83ec5ada2395186daae8bb89328ec6b120ec87da7ed76ec21c",
+    "simulation/walking.py": "ce8dfcce684a001995bef930188857cf47475352bd8afd603da3829ae627fd56",
+    "simulation/terrains/catalog.py": "5a9ea6119929bc2edd24ad90a75269a32295b82551d2bffb76dd93b887f6a026",
+    "simulation/motion_env.py": "ad16d9a06f60281ddfae03000241fa9f5e2caf8baf1760f016b13a1a880a6183",
+    "core/evaluator/slope_transfer.py": "7c210391185d776026f5ebc310a42ae4b4928572cd8438b4d20422233da1d533",
+    "core/evaluator/walking.py": "27fea02fe6194e1c2c8cdc0f2b814dd66e4923b7b00aef88b0b7ff62c20642a5",
+    "core/guardian/safety.py": "bc54886b86218853ad41b870512d68f1e55a012ef25867eac8a34b9e7184dba2",
+    "core/locomotion/spinal.py": "3a4495cd3b64a502e97f2e54280be35b84e79f4e072ebbc6d581a1c10046f27c",
+    "assets/robots/unitree_g1/SIMULATION_LIMITS.json": "30f17bec314c228e47b66778925c441adc54557a083b8c8c57699f69dfcddfaf",
+    "evolution/experiments/slope_transfer.py": "23781315b083464ded59f46a6f2b8e3f76b061b499731f1b7d387fdc9906f65d",
+    "scripts/run_slope_transfer.py": "b7bd632dd1854f2f21b38fb0a41a2834a43f388bad98c7df9f694a8561c6fbe0"
+  },
+  "generations": 10,
+  "population": 8,
+  "mutation_seed": 76193,
+  "training_cases": [
+    [
+      {
+        "degrees": 1.0,
+        "steps": 2,
+        "first": "right",
+        "seed": 419137
+      },
+      {
+        "degrees": 1.0,
+        "steps": 10,
+        "first": "left",
+        "seed": 419138
+      }
+    ],
+    [
+      {
+        "degrees": 2.0,
+        "steps": 2,
+        "first": "right",
+        "seed": 419137
+      },
+      {
+        "degrees": 2.0,
+        "steps": 10,
+        "first": "left",
+        "seed": 419138
+      }
+    ]
+  ],
+  "first_suite": [
+    {
+      "degrees": 0.0,
+      "seed": 731500,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 0.0,
+      "seed": 731501,
+      "first": "right",
+      "steps": 10
+    },
+    {
+      "degrees": 1.0,
+      "seed": 731502,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 1.0,
+      "seed": 731503,
+      "first": "right",
+      "steps": 10
+    }
+  ],
+  "final_suite": [
+    {
+      "degrees": 0.0,
+      "seed": 836900,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 0.0,
+      "seed": 836901,
+      "first": "right",
+      "steps": 10
+    },
+    {
+      "degrees": 1.0,
+      "seed": 836902,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 1.0,
+      "seed": 836903,
+      "first": "right",
+      "steps": 10
+    },
+    {
+      "degrees": 2.0,
+      "seed": 836904,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 2.0,
+      "seed": 836905,
+      "first": "right",
+      "steps": 10
+    },
+    {
+      "degrees": 1.5,
+      "seed": 836906,
+      "first": "left",
+      "steps": 10
+    },
+    {
+      "degrees": 1.5,
+      "seed": 836907,
+      "first": "right",
+      "steps": 10
+    }
+  ],
+  "selection": "Two-step search; at most two ten-step training checks per generation. Count every completed physics tick through the entire passing batch."
+}

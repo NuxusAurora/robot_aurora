@@ -8,8 +8,7 @@ from pydantic import Field, FiniteFloat, model_validator
 from core.interfaces.robot_state import Record, RobotState
 from core.interfaces.spinal_command import SpinalCommand
 
-# Operating limits for these fixed simulation skills, in rad/s.
-MAX_JOINT_SPEED = 2.0
+# Position target slew for the fixed simulation skills, in rad/s.
 MAX_TARGET_SPEED = 1.0
 
 
@@ -17,6 +16,7 @@ class JointLimits(Record):
     name: str
     position_rad: tuple[FiniteFloat, FiniteFloat]
     target_rad: tuple[FiniteFloat, FiniteFloat]
+    velocity_rad_s: Annotated[FiniteFloat, Field(gt=0)]
     torque_nm: tuple[FiniteFloat, FiniteFloat]
     stiffness: Annotated[FiniteFloat, Field(gt=0)]
     damping: Annotated[FiniteFloat, Field(ge=0)]
@@ -80,7 +80,7 @@ class Guardian:
         for limit, q, v, torque in zip(self.limits, state.joint_position, state.joint_velocity, torque_nm):
             if not limit.position_rad[0] <= q <= limit.position_rad[1]:
                 self.veto(f"joint position outside range: {limit.name}")
-            if not -MAX_JOINT_SPEED <= v <= MAX_JOINT_SPEED:
+            if not -limit.velocity_rad_s <= v <= limit.velocity_rad_s:
                 self.veto(f"joint velocity outside range: {limit.name}")
             if not limit.torque_nm[0] <= torque <= limit.torque_nm[1]:
                 self.veto(f"measured torque outside range: {limit.name}")

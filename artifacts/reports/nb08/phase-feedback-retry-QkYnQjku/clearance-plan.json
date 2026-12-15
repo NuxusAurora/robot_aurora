@@ -1,0 +1,11 @@
+{
+  "parent": "the frozen winner of the first experiment",
+  "evidence": "development-clearance.json and development-clearance.npz for development seed 4726103",
+  "hypothesis": "a modest, smooth increase in swing-leg flexion late in each swing may prevent a brief dip in sole clearance",
+  "neural_training": "ridge fit of both phase targets on frozen v3 hidden features; extend knee flexion with coordinated hip and ankle pitch",
+  "knee_delta_rad": [0.025, 0.065, 0.115],
+  "development_seeds": [4768000,4768001,4768002,4768003,4768004,4768005],
+  "fresh_comparison_first_seed": 4768200,
+  "fresh_comparison_count": 16,
+  "selection": "Compare each against its unmodified parent on new development seeds. Advance a candidate only on more passed trials, with no additional Guardian stops. Tie between candidates: fewer stops then smaller change. Freeze before independent and fresh comparison."
+}

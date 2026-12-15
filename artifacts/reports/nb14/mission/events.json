@@ -1,0 +1,106 @@
+[
+  {
+    "kind": "mission_created",
+    "created": "2026-12-05T08:40:49.054985+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "request_sha256": "ce2cd619e181f60788027804fcc71199625194ffe18500f83dc4a298cf5f6a78"
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:40:49.091451+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "needs_evolution",
+      "attempts": 1,
+      "rounds": 0
+    }
+  },
+  {
+    "kind": "evolver_defect",
+    "created": "2026-12-05T08:40:49.091634+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "defect": {
+        "target": "turn_then_walk",
+        "instruction": "向左转半圈，然后前进一步。",
+        "surface": "standard",
+        "different_stride": false,
+        "reasons": [
+          "no accepted turn and footstep bundle on requested surface"
+        ],
+        "failed_phase": null,
+        "evidence": "/home/nuxusaurora/code/robot_aurora/data/memory/missions/81e5ccde6cb74a0e9dea851695b0a14f/attempt-1.json",
+        "requested": {
+          "instruction": "向左转半圈，然后前进一步。",
+          "kind": "turn_then_walk",
+          "turn_degrees": 180.0,
+          "steps": 1,
+          "unmet": ""
+        },
+        "action": "propose an isolated training experiment"
+      }
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:40:49.095642+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "planning",
+      "attempts": 1,
+      "rounds": 1
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:40:55.509840+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "training",
+      "attempts": 1,
+      "rounds": 1
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:41:08.748731+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "qualifying",
+      "attempts": 1,
+      "rounds": 1
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:43:01.938790+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "evaluated",
+      "attempts": 1,
+      "rounds": 1
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:43:02.084765+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "ready",
+      "attempts": 1,
+      "rounds": 1
+    }
+  },
+  {
+    "kind": "mission_transition",
+    "created": "2026-12-05T08:44:11.778184+00:00",
+    "payload": {
+      "mission": "81e5ccde6cb74a0e9dea851695b0a14f",
+      "status": "completed",
+      "attempts": 2,
+      "rounds": 1
+    }
+  }
+]

@@ -1,0 +1,578 @@
+{
+  "first": {
+    "training": {
+      "reached_training_target": true,
+      "ticks_to_target": 147000,
+      "physics_ticks": 147000,
+      "trials": 10,
+      "history": [
+        {
+          "generation": 0,
+          "trials": 1,
+          "ticks": 6500,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            0.34630429330363127
+          ]
+        },
+        {
+          "generation": 1,
+          "trials": 10,
+          "ticks": 147000,
+          "reached": true,
+          "best_rank": [
+            true,
+            true,
+            3.4369308484216554,
+            3.6395109896069453
+          ]
+        }
+      ]
+    },
+    "decision": {
+      "policy": "nb11-residual-slope-transfer-v1",
+      "stage": "first",
+      "candidate_sha256": "2e03d36d317df37f0a6ba4377054ba74579b0920ca0744d34ff0593f35b2d727",
+      "trials_sha256": "55c983090f758e3abecc9ca73f89631f4c381e0fb2652bdbecba3d100f0ff70a",
+      "decisions": [
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 731500,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 731501,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 731502,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 731503,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        }
+      ],
+      "physics_ticks": 246000,
+      "passed": true
+    }
+  },
+  "inherited": {
+    "training": {
+      "reached_training_target": false,
+      "ticks_to_target": null,
+      "physics_ticks": 716358,
+      "trials": 81,
+      "history": [
+        {
+          "generation": 0,
+          "trials": 1,
+          "ticks": 13500,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 1,
+          "trials": 9,
+          "ticks": 99500,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 2,
+          "trials": 17,
+          "ticks": 155358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 3,
+          "trials": 25,
+          "ticks": 233358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 4,
+          "trials": 33,
+          "ticks": 299358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 5,
+          "trials": 41,
+          "ticks": 363358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 6,
+          "trials": 49,
+          "ticks": 421358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 7,
+          "trials": 57,
+          "ticks": 492358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 8,
+          "trials": 65,
+          "ticks": 558358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 9,
+          "trials": 73,
+          "ticks": 644358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        },
+        {
+          "generation": 10,
+          "trials": 81,
+          "ticks": 716358,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.30853858939678
+          ]
+        }
+      ]
+    },
+    "decision": {
+      "policy": "nb11-residual-slope-transfer-v1",
+      "stage": "final",
+      "candidate_sha256": "45b7f7cebe88086a46bcc0936b1834beb2c08db5121d8319a04a856b8f8a53ef",
+      "trials_sha256": "897d686d3b1ad4766f67a0604fff92360bc11533d486bda8e1a8a72573beb1d2",
+      "decisions": [
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 836900,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 836901,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 836902,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 836903,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 2.0,
+            "seed": 836904,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": [
+            "step 1 left: lift, landing or support failed",
+            "step 2 right: lift, landing or support failed",
+            "step 3 left: lift, landing or support failed",
+            "step 4 right: lift, landing or support failed",
+            "step 5 left: lift, landing or support failed",
+            "step 6 right: lift, landing or support failed",
+            "step 7 left: lift, landing or support failed",
+            "step 8 right: lift, landing or support failed",
+            "step 9 left: lift, landing or support failed",
+            "step 10 right: lift, landing or support failed",
+            "confirmed 0 of 10 requested forward steps"
+          ]
+        },
+        {
+          "case": {
+            "degrees": 2.0,
+            "seed": 836905,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": [
+            "step 1 right: lift, landing or support failed",
+            "step 2 left: lift, landing or support failed",
+            "step 3 right: lift, landing or support failed",
+            "step 4 left: lift, landing or support failed",
+            "step 5 right: lift, landing or support failed",
+            "step 6 left: lift, landing or support failed",
+            "step 7 right: lift, landing or support failed",
+            "step 8 left: lift, landing or support failed",
+            "step 9 right: lift, landing or support failed",
+            "step 10 left: lift, landing or support failed",
+            "confirmed 0 of 10 requested forward steps"
+          ]
+        },
+        {
+          "case": {
+            "degrees": 1.5,
+            "seed": 836906,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.5,
+            "seed": 836907,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        }
+      ],
+      "physics_ticks": 492000,
+      "passed": false
+    }
+  },
+  "flat_start": {
+    "training": {
+      "reached_training_target": false,
+      "ticks_to_target": null,
+      "physics_ticks": 693209,
+      "trials": 81,
+      "history": [
+        {
+          "generation": 0,
+          "trials": 1,
+          "ticks": 13500,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            2.0088845597736746
+          ]
+        },
+        {
+          "generation": 1,
+          "trials": 9,
+          "ticks": 92269,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 2,
+          "trials": 17,
+          "ticks": 144209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 3,
+          "trials": 25,
+          "ticks": 216209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 4,
+          "trials": 33,
+          "ticks": 281209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 5,
+          "trials": 41,
+          "ticks": 352209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 6,
+          "trials": 49,
+          "ticks": 404209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 7,
+          "trials": 57,
+          "ticks": 469209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 8,
+          "trials": 65,
+          "ticks": 534209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.215019296068301
+          ]
+        },
+        {
+          "generation": 9,
+          "trials": 73,
+          "ticks": 620209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.439444112935746
+          ]
+        },
+        {
+          "generation": 10,
+          "trials": 81,
+          "ticks": 693209,
+          "reached": false,
+          "best_rank": [
+            false,
+            false,
+            -1.0,
+            3.439444112935746
+          ]
+        }
+      ]
+    },
+    "decision": {
+      "policy": "nb11-residual-slope-transfer-v1",
+      "stage": "final",
+      "candidate_sha256": "7af2af8e615e46afe2c031b7595fecb428a4c239db09c0770df455198192099b",
+      "trials_sha256": "2ffbd92daeb80b8b7904bfa9dafdadb0788295d49a4442c13c6bf5e403c5af73",
+      "decisions": [
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 836900,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 0.0,
+            "seed": 836901,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 836902,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.0,
+            "seed": 836903,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 2.0,
+            "seed": 836904,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": [
+            "step 1 left: lift, landing or support failed",
+            "step 2 right: lift, landing or support failed",
+            "step 3 left: lift, landing or support failed",
+            "step 4 right: lift, landing or support failed",
+            "step 5 left: lift, landing or support failed",
+            "step 6 right: lift, landing or support failed",
+            "step 7 left: lift, landing or support failed",
+            "step 8 right: lift, landing or support failed",
+            "step 9 left: lift, landing or support failed",
+            "step 10 right: lift, landing or support failed",
+            "confirmed 0 of 10 requested forward steps"
+          ]
+        },
+        {
+          "case": {
+            "degrees": 2.0,
+            "seed": 836905,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": [
+            "step 1 right: lift, landing or support failed",
+            "step 2 left: lift, landing or support failed",
+            "step 3 right: lift, landing or support failed",
+            "step 4 left: lift, landing or support failed",
+            "step 5 right: lift, landing or support failed",
+            "step 6 left: lift, landing or support failed",
+            "step 7 right: lift, landing or support failed",
+            "step 8 left: lift, landing or support failed",
+            "step 9 right: lift, landing or support failed",
+            "step 10 left: lift, landing or support failed",
+            "confirmed 0 of 10 requested forward steps"
+          ]
+        },
+        {
+          "case": {
+            "degrees": 1.5,
+            "seed": 836906,
+            "first": "left",
+            "steps": 10
+          },
+          "reasons": []
+        },
+        {
+          "case": {
+            "degrees": 1.5,
+            "seed": 836907,
+            "first": "right",
+            "steps": 10
+          },
+          "reasons": []
+        }
+      ],
+      "physics_ticks": 492000,
+      "passed": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "outcome": {
+    "verified_steps": 1158,
+    "trip_reason": "requested torque outside range: waist_pitch_joint",
+    "flights": 0,
+    "takeoff_s": null,
+    "first_touch_s": null,
+    "air_s": 0.0,
+    "clearance_m": 0.0,
+    "com_forward_in_air_m": 0.0,
+    "com_takeoff_vx_m_s": null,
+    "com_takeoff_vz_m_s": null,
+    "com_rise_in_air_m": 0.0,
+    "feet_forward_at_touch_m": null,
+    "min_foot_forward_in_air_m": null,
+    "both_feet_beyond_destination_edge": false,
+    "corrective_step": false,
+    "quiet_stop_s": 0.0,
+    "initial_quiet": true,
+    "crouch_m": 0.7055965458397635,
+    "max_verified_joint_speed_rad_s": 4.110259480903343,
+    "max_requested_applied_gap_rad": 0.6339201868056723,
+    "fraction_active_steps_tracking_gap_over_002rad": 0.7588105726872246
+  },
+  "first_rejected_target": {
+    "step": 1158,
+    "joint": "waist_pitch_joint",
+    "measured_nm": 35.0,
+    "requested_nm": 42.76908736555339,
+    "official_torque_nm": [
+      -35.0,
+      35.0
+    ],
+    "requested_target_rad": 0.0,
+    "allowable_target_from_torque_rad": [
+      -0.15553817473110676,
+      -0.015538174731106776
+    ],
+    "reachable_target_from_slew_rad": [
+      -0.002,
+      0.002
+    ]
+  }
+}

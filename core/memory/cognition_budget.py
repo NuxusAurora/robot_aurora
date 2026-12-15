@@ -1,4 +1,4 @@
-"""Cross-process daily call cap. Count attempted calls, including network failures."""
+"""Record every cognition call and enforce an optional shared UTC-day limit."""
 import sqlite3
 from contextlib import contextmanager
 from datetime import datetime, timezone
@@ -24,15 +24,16 @@ class CallBudget:
         finally:
             db.close()
 
-    def reserve(self, model: str, limit: int) -> int:
-        if type(limit) is not int or not 1 <= limit <= 100:
-            raise ValueError('daily call limit must be in [1, 100]')
-        day = datetime.now(timezone.utc).date().isoformat()
+    def reserve(self, model: str, limit: int | None = None) -> int:
+        if limit is not None and (type(limit) is not int or not 1 <= limit <= 100):
+            raise ValueError('daily call limit must be null or in [1, 100]')
         with self.connection() as db:
             db.execute('BEGIN IMMEDIATE')
-            count = db.execute('SELECT COUNT(*) FROM calls WHERE day=?', (day,)).fetchone()[0]
-            if count >= limit:
-                raise BudgetExceeded('daily cognition call budget exhausted')
+            day = datetime.now(timezone.utc).date().isoformat()
+            if limit is not None:
+                count = db.execute('SELECT COUNT(*) FROM calls WHERE day=?', (day,)).fetchone()[0]
+                if count >= limit:
+                    raise BudgetExceeded('daily cognition call budget exhausted')
             return db.execute('INSERT INTO calls(day,model,status) VALUES(?,?,?)',
                               (day, model, 'started')).lastrowid
 

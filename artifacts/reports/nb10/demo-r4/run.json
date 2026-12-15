@@ -1,0 +1,48 @@
+{
+  "actor_sha256": "5199222524e1c35d8d790389061a6817f52680f36085d9a3eaac7af7a78ad46b",
+  "mp4_sha256": "56d1fe9cd6b47a8298a9b28b019cca1d2a175b47110a99983a5328d4d1f62b8f",
+  "fps": 25,
+  "frames": 375,
+  "passed": true,
+  "reasons": [],
+  "steps": 7500,
+  "motion_start_step": 500,
+  "stop_capture_step": 6500,
+  "flights": [
+    {
+      "first_airborne_step": 2774,
+      "takeoff_dx_m": -0.0002411189740883085,
+      "max_contiguous_clear_ticks": 1293,
+      "peak_sole_clearance_m": 0.02039197303077608,
+      "touchdown_step": 4276,
+      "touchdown_dx_m": 0.0806375586987726,
+      "airborne_forward_m": 0.08087380936935987
+    }
+  ],
+  "unfinished_flight": null,
+  "left_ungrounded_ticks": 0,
+  "max_left_excursion_m": 0.00262946608560741,
+  "right_final_dx_m": 0.08200400976820703,
+  "pelvis_final_dx_m": 0.03806368685783687,
+  "pelvis_final_dy_m": 0.0018583473804723973,
+  "work_j": 24.08521233320569,
+  "min_base_height_m": 0.7624027701234687,
+  "max_tilt_rad": 0.020981439777914213,
+  "max_joint_speed_rad_s": 0.8388891800334433,
+  "hold_ticks": 1000,
+  "double_support_hold_ticks": 1000,
+  "final_window_ticks": 500,
+  "max_hold_drift_m": 0.0028824425041197605,
+  "max_final_linear_m_s": 0.004243785609010992,
+  "max_final_angular_rad_s": 0.009588987477490925,
+  "max_final_joint_rad_s": 0.005392544805080826,
+  "max_final_tilt_rad": 0.007858927515854968,
+  "final_control": {
+    "action": "stop",
+    "sequence_id": 3,
+    "deadline_step": null,
+    "stop_reason": null,
+    "actuation_enabled": true,
+    "max_abs_actuator_torque_nm": 3.8456350546544655
+  }
+}

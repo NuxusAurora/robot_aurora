@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "step_frames": 70,
+    "inward_m": 0.06,
+    "sway_m": 0.119,
+    "tau_s": 0.27,
+    "crouch_m": 0.021,
+    "lift_m": 0.02,
+    "double_support": 0.24,
+    "brake_s": 0.28,
+    "pressure_roll": 0.7,
+    "lateral_scale": 1.08,
+    "terminal_bias_m": 0.002,
+    "yaw_gain": 1.4,
+    "yaw_damping_s": 0.018,
+    "pitch_damping_s": 0.008,
+    "roll_gain": 0.0
+  },
+  "traces": [
+    {
+      "steps": 4,
+      "first": "left",
+      "seed": 130400,
+      "frames": 435,
+      "file": "4-left.npz",
+      "sha256": "50ea5683ef9d283ba0cb9fd8feb0c6caab2258840246139a4f30e467c9bfbce6",
+      "hold_ticks": 1000
+    },
+    {
+      "steps": 4,
+      "first": "right",
+      "seed": 130401,
+      "frames": 435,
+      "file": "4-right.npz",
+      "sha256": "187a5e3c46145eaba2fd595db3cba32fc52e30b4a0ad7d91e203f70c2753e1d4",
+      "hold_ticks": 1000
+    },
+    {
+      "steps": 6,
+      "first": "left",
+      "seed": 130402,
+      "frames": 575,
+      "file": "6-left.npz",
+      "sha256": "fde6ce6da15bbf5a76440b322d92db413cb14154cc88d5fdf18bb1ba29f6c7a1",
+      "hold_ticks": 1000
+    },
+    {
+      "steps": 6,
+      "first": "right",
+      "seed": 130403,
+      "frames": 575,
+      "file": "6-right.npz",
+      "sha256": "952342f8371178db298641c22c27c85ae17f69431deb4174d922d13fadd28490",
+      "hold_ticks": 1000
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "reason": "Shape A with full inverse-dynamics compensation gave 20 mm or greater peak clearance in each of the first four swings on training seed 6101000, with no clipped reference frames.",
+  "teacher_seeds": [6101100, 6101109],
+  "training_seeds": [6101100, 6101107],
+  "validation_seeds": [6101108, 6101109],
+  "checkpoints": [4000, 12000, 24000],
+  "development": [6200000, 6200007],
+  "selection": "Rank by passed development trials, then completed full durations, then smaller held-out weighted MSE. Screen the best on eight new low-friction seeds 6210000 through 6210007. Freeze before opening the fixed acceptance block.",
+  "confirmation": "Run a separate 16-seed low-friction confirmation on the frozen finalist, even for the first attempt. Run the standard-surface fixed and prior 16 reserved cases on the same weights."
+}

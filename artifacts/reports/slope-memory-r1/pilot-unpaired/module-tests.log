@@ -1,0 +1,30 @@
+test_timing_is_conditioned_on_real_rise_and_fits_the_existing_watchdog (test_slope_memory.SlopeMemoryPolicyTests.test_timing_is_conditioned_on_real_rise_and_fits_the_existing_watchdog) ... ok
+test_trace_uses_first_crossing_and_retains_load_direction_and_phase (test_slope_memory.SlopeMemoryPolicyTests.test_trace_uses_first_crossing_and_retains_load_direction_and_phase) ... ok
+test_zero_timing_change_replays_the_archived_guarded_trial (test_slope_memory.SlopeMemoryPolicyTests.test_zero_timing_change_replays_the_archived_guarded_trial) ... ok
+test_changed_snapshot_is_rejected_by_independent_evaluator (test_slope_memory.SlopeMemorySearchTests.test_changed_snapshot_is_rejected_by_independent_evaluator) ... ok
+test_cost_includes_every_proposal_monitor_and_independent_submission (test_slope_memory.SlopeMemorySearchTests.test_cost_includes_every_proposal_monitor_and_independent_submission) ... run round 0 trials 1 training ticks 2 best (False, True, 2, 1.0) qualified False
+run round 1 trials 10 training ticks 28 best (True, True, 2, 1.0) qualified True
+ok
+test_drift_ranks_only_otherwise_correct_footsteps (test_slope_memory.SlopeMemorySearchTests.test_drift_ranks_only_otherwise_correct_footsteps) ... ok
+test_history_changes_joint_search_while_the_timing_probes_stay_paired (test_slope_memory.SlopeMemorySearchTests.test_history_changes_joint_search_while_the_timing_probes_stay_paired) ... FAIL
+test_only_matched_first_slope_evidence_can_shape_the_prior (test_slope_memory.SlopeMemorySearchTests.test_only_matched_first_slope_evidence_can_shape_the_prior) ... ok
+test_qualification_and_generalization_seeds_are_disjoint (test_slope_memory.SlopeMemorySearchTests.test_qualification_and_generalization_seeds_are_disjoint) ... ok
+
+======================================================================
+FAIL: test_history_changes_joint_search_while_the_timing_probes_stay_paired (test_slope_memory.SlopeMemorySearchTests.test_history_changes_joint_search_while_the_timing_probes_stay_paired)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/tests/test_slope_memory.py", line 99, in test_history_changes_joint_search_while_the_timing_probes_stay_paired
+    self.assertEqual(stock[:2], guided[:2])
+AssertionError: Lists differ: [{'sc[465 chars]: 0.17270252953707038}, {'schema': 'g1-footste[464 chars]547}] != [{'sc[465 chars]: 0.15846786052958226}, {'schema': 'g1-footste[464 chars]845}]
+
+First differing element 0:
+{'sch[423 chars][0.0, 0.0, 0.0, 0.0, 0.0]]}, 'shortening': 0.17270252953707038}
+{'sch[423 chars][0.0, 0.0, 0.0, 0.0, 0.0]]}, 'shortening': 0.15846786052958226}
+
+Diff is 1869 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 9 tests in 12.571s
+
+FAILED (failures=1)

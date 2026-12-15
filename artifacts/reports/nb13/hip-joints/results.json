@@ -1,0 +1,62 @@
+[
+  {
+    "model": "baseline",
+    "first": "left",
+    "model_sha256": "017aec9fba19ee83dfc404956dd95bb83eaec8f3eba573c8cc544c5ab94b2254",
+    "trace": "baseline-left.npz",
+    "trace_sha256": "0d9527609f063b502f0d2867f194659bfdfe330266fc0e7f16d0a64d1a6c305a",
+    "full_range_deg": {
+      "left_hip_roll_joint": 20.740921053436743,
+      "left_hip_yaw_joint": 10.984244863869232,
+      "left_hip_pitch_joint": 27.33076234867838,
+      "right_hip_roll_joint": 20.580803676773844,
+      "right_hip_yaw_joint": 11.105661376658666,
+      "right_hip_pitch_joint": 25.296697603387756
+    }
+  },
+  {
+    "model": "baseline",
+    "first": "right",
+    "model_sha256": "017aec9fba19ee83dfc404956dd95bb83eaec8f3eba573c8cc544c5ab94b2254",
+    "trace": "baseline-right.npz",
+    "trace_sha256": "35138af27cef2a942a567e23740e319a33d80072d3e10d426d34eedbb720df91",
+    "full_range_deg": {
+      "left_hip_roll_joint": 20.585367633426532,
+      "left_hip_yaw_joint": 11.105704978145903,
+      "left_hip_pitch_joint": 25.302217684898928,
+      "right_hip_roll_joint": 20.732436855204856,
+      "right_hip_yaw_joint": 10.98091000470172,
+      "right_hip_pitch_joint": 27.33056997111994
+    }
+  },
+  {
+    "model": "candidate",
+    "first": "left",
+    "model_sha256": "3d4da8e35f9d34aa05eb3c31252dd6a6f1cc36e2d1b17ac9db6b0556c3a65809",
+    "trace": "candidate-left.npz",
+    "trace_sha256": "dab1247a3281450d2a9632f65e4f007a7f19eb6030c5d7ab81480eed87ace44b",
+    "full_range_deg": {
+      "left_hip_roll_joint": 19.51603138403758,
+      "left_hip_yaw_joint": 8.932440563007827,
+      "left_hip_pitch_joint": 27.79262650948469,
+      "right_hip_roll_joint": 13.570094782952806,
+      "right_hip_yaw_joint": 5.218314205035022,
+      "right_hip_pitch_joint": 25.404542299432176
+    }
+  },
+  {
+    "model": "candidate",
+    "first": "right",
+    "model_sha256": "3d4da8e35f9d34aa05eb3c31252dd6a6f1cc36e2d1b17ac9db6b0556c3a65809",
+    "trace": "candidate-right.npz",
+    "trace_sha256": "8788563d08bd7eede84382efe127b3b67eaf40eb3eb4f71cdeb48637e7b62549",
+    "full_range_deg": {
+      "left_hip_roll_joint": 13.5724787241183,
+      "left_hip_yaw_joint": 5.219744762158617,
+      "left_hip_pitch_joint": 25.402205529799538,
+      "right_hip_roll_joint": 19.5166338902697,
+      "right_hip_yaw_joint": 8.922736525176731,
+      "right_hip_pitch_joint": 27.79255431171041
+    }
+  }
+]

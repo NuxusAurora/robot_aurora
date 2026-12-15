@@ -1,0 +1,469 @@
+{
+  "stage": "NB-09",
+  "verified_utc": "2026-12-05T05:45:36.175470+00:00",
+  "scope": "local MuJoCo G1 flat stepping, ordinary stop, emergency stop and motion release lifecycle",
+  "active_motion_pair": "b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4",
+  "active_motion_release": 2,
+  "active_evaluation_id": "eabb19289a4344009c2198bb730266ab",
+  "active_standing_id": "9512440835f446d2ac262c575379e587",
+  "standing_actor_sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+  "protected_sources": {
+    "core/guardian/safety.py": "b4bbbc39082c5410da699766c9e0a1a0cdb2a5db9bbaa94e890b04fed611e284",
+    "core/spinal_cord/controller.py": "e26dcbf9aca96164d48095539c7ede0519eac5f5b3c0541557706dacccc40462",
+    "core/spinal_cord/standing.py": "10a3d5575a0817f824c56e2dc1246c89248c2ca8fc2f4cf98afa754f44e0de62",
+    "simulation/mujoco_env.py": "4b9ff8b90fc5ad4d0d34d314eaed1e188f337861ea20475d2c34fea7453df090"
+  },
+  "gait_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+  "stop_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869",
+  "independent_suites": {
+    "standard": {
+      "trials": 20,
+      "passed": 20
+    },
+    "low-friction": {
+      "trials": 16,
+      "passed": 16
+    },
+    "stop": {
+      "trials": 72,
+      "passed": 72,
+      "support": {
+        "0.4": {
+          "double": 18,
+          "other": 6,
+          "right_airborne": 7,
+          "left_airborne": 5
+        },
+        "0.6": {
+          "double": 20,
+          "other": 4,
+          "right_airborne": 7,
+          "left_airborne": 5
+        }
+      }
+    }
+  },
+  "first_decision": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/evaluations/2a9d9a97424b4cbdb962cae775e47e42/decision.json",
+    "sha256": "85871b53f71065a1e9a7fddbcf05c60e654a46ae62088dc6aa933e079ad0356d"
+  },
+  "active_decision": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/final-evaluations/eabb19289a4344009c2198bb730266ab/decision.json",
+    "sha256": "d461c65a3a936e714a4ff4d3c7e9556668327cc061ef6f3bf7be8dccd9a62882"
+  },
+  "trials": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/final-evaluations/eabb19289a4344009c2198bb730266ab/trials.json",
+    "sha256": "b14ce418042e595b6fc035bb8aaf81570b797c3efb74046f04c0ae283e1a4f52"
+  },
+  "two_suites_byte_identical": true,
+  "all_rows_match_NB08": true,
+  "live_sol_tasks": [
+    {
+      "case": "eight-standard",
+      "surface": "standard",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "standard",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes",
+        "--viewer"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053237Z-63264a476c/run.json",
+      "sent_on_telemetry_step": null,
+      "request_step": 4000,
+      "capture_step": 5000,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.0005469255510408061,
+          "right": -3.005834627165232e-05
+        }
+      },
+      "final_step": 6000,
+      "status": "completed",
+      "release": 1,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 751,
+      "report_sha256": "1c64faec04371b2657342286344f23559d05b53d879897b4bd83b12fe1cd8d1d"
+    },
+    {
+      "case": "eight-low",
+      "surface": "low-friction",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "low-friction",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "autonomous"
+      },
+      "report": "data/episodes/20261205T053306Z-acb83a6553/run.json",
+      "sent_on_telemetry_step": null,
+      "request_step": 4000,
+      "capture_step": 5000,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.00028863653031340874,
+          "right": -5.547240700817628e-06
+        }
+      },
+      "final_step": 6000,
+      "status": "completed",
+      "release": 1,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 0,
+      "report_sha256": "11de2c881e74c1e752d9265851cec84b301ddb08565303c58e12bb02a8ad8922"
+    },
+    {
+      "case": "right-airborne-stop",
+      "surface": "standard",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 18 秒，然后停稳。",
+        "--surface",
+        "standard",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 18 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 18.0,
+        "intervention_level": "autonomous"
+      },
+      "report": "data/episodes/20261205T053331Z-c2a837eddf/run.json",
+      "sent_on_telemetry_step": 3200,
+      "request_step": 3201,
+      "capture_step": 4201,
+      "entry": {
+        "support": "right_airborne",
+        "contact": {
+          "left": true,
+          "right": false
+        },
+        "clearance_m": {
+          "left": -0.000584284773853058,
+          "right": 0.01971875357941125
+        }
+      },
+      "final_step": 5201,
+      "status": "completed",
+      "release": 1,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 0,
+      "report_sha256": "5382a8fdc7b72a4ac8ff87ab14ea7437378e655a6a916e40a2b5ee00715a8b7f"
+    },
+    {
+      "case": "left-airborne-stop",
+      "surface": "low-friction",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 18 秒，然后停稳。",
+        "--surface",
+        "low-friction",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 18 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 18.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053351Z-074efe81be/run.json",
+      "sent_on_telemetry_step": 6250,
+      "request_step": 6251,
+      "capture_step": 7251,
+      "entry": {
+        "support": "left_airborne",
+        "contact": {
+          "left": false,
+          "right": true
+        },
+        "clearance_m": {
+          "left": 0.020591393460789715,
+          "right": -0.0003017590914857716
+        }
+      },
+      "final_step": 8251,
+      "status": "completed",
+      "release": 1,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 0,
+      "report_sha256": "82e29fc2616744fcf00b02bf3f1c1f81e1211a874da60a72f496159a27dba827"
+    },
+    {
+      "case": "emergency-during-brake",
+      "surface": "standard",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "standard",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053419Z-df0c202924/run.json",
+      "sent_on_telemetry_step": 4250,
+      "request_step": 4000,
+      "capture_step": null,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.0005469255510408061,
+          "right": -3.005834627165232e-05
+        }
+      },
+      "final_step": 4250,
+      "status": "emergency_stopped",
+      "release": 1,
+      "double_support_hold_ticks": 0,
+      "viewer_syncs": 0,
+      "report_sha256": "bc37dfc95f66fbdd423bb78821d2482ad515a3a968a79cc8e40053e4a35ae49e"
+    },
+    {
+      "case": "emergency-during-brake-low",
+      "surface": "low-friction",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "low-friction",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053439Z-849e896435/run.json",
+      "sent_on_telemetry_step": 4250,
+      "request_step": 4000,
+      "capture_step": null,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.00028863653031340874,
+          "right": -5.547240700817628e-06
+        }
+      },
+      "final_step": 4252,
+      "status": "emergency_stopped",
+      "release": 1,
+      "double_support_hold_ticks": 0,
+      "viewer_syncs": 0,
+      "report_sha256": "2c3a83a56ea06600e120f9202eec3cac4e760fe769483e903b5a728b674721f3"
+    }
+  ],
+  "restored_sol_tasks": [
+    {
+      "case": "restored-eight-standard",
+      "surface": "standard",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "standard",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053926Z-9caa239910/run.json",
+      "sent_on_telemetry_step": null,
+      "request_step": 4000,
+      "capture_step": 5000,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.0005469255510408061,
+          "right": -3.005834627165232e-05
+        }
+      },
+      "final_step": 6000,
+      "status": "completed",
+      "release": 2,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 0,
+      "report_sha256": "a2b6033d7a628cffa59814ea3432ec5fb5e6c73fb114f5581065c782eca27e66"
+    },
+    {
+      "case": "restored-eight-low",
+      "surface": "low-friction",
+      "command": [
+        "scripts/run_robot.py",
+        "原地踏步 8 秒，然后停稳。",
+        "--surface",
+        "low-friction",
+        "--output-root",
+        "/home/nuxusaurora/code/robot_aurora/data/episodes"
+      ],
+      "goal": {
+        "goal": "原地踏步 8 秒，然后停稳。",
+        "skill": "step_in_place",
+        "target_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "max_duration": 8.0,
+        "intervention_level": "supervised"
+      },
+      "report": "data/episodes/20261205T053948Z-e26e964174/run.json",
+      "sent_on_telemetry_step": null,
+      "request_step": 4000,
+      "capture_step": 5000,
+      "entry": {
+        "support": "double",
+        "contact": {
+          "left": true,
+          "right": true
+        },
+        "clearance_m": {
+          "left": -0.00028863653031340874,
+          "right": -5.547240700817628e-06
+        }
+      },
+      "final_step": 6000,
+      "status": "completed",
+      "release": 2,
+      "double_support_hold_ticks": 1000,
+      "viewer_syncs": 0,
+      "report_sha256": "a6a83e7f61203067d87305f890ee4e879254eecbd5619c7b9d5e8b9873be98e3"
+    }
+  ],
+  "real_brain_plans": 9,
+  "disabled_plan": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/rollback-brain.log",
+    "sha256": "94d8e6f5fd5acaaebd8d6fc5b6b5b05611c2fc2b3b0204c4b3920dc8a6359597"
+  },
+  "disabled_json_rejection": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/rollback-rejection.json",
+    "sha256": "950062db427486ea94a55508610ab641aff2bdcc79b311a77fd0c50a80a6c032"
+  },
+  "standing_while_motion_disabled": {
+    "path": "data/episodes/20261205T053535Z-1f16050360/run.json",
+    "sha256": "08f91a14e156324cefb5e0fa92ab816ea5694ef10725396a1c58f655a50fe06d"
+  },
+  "explicit_goal_after_restore": {
+    "path": "data/episodes/20261205T054451Z-793bcc6228/run.json",
+    "sha256": "c1d8c420fd6d9e1f202079a8a8ea4100f047001cc4c2fb0daee2b7d3780c6cc1"
+  },
+  "restored_ledger": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/restored-release.json",
+    "sha256": "e58590a094a76862298befcf9cde136b5dd9e8b5000bc0419c2e21ab4bde5a4d"
+  },
+  "tests": {
+    "passed": 138,
+    "skipped": 0,
+    "log": {
+      "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/final-regression.log",
+      "sha256": "0b48b3a81f3e481e968761bc7ccbe1937f8f598f1eb3a5ebfddd90f7b05e30bc"
+    }
+  },
+  "sources_sha256": {
+    "core/interfaces/brain.py": "fc247de1e24143bfdee5ed18d28b1b682dee1412846132433ca799d50291ec9d",
+    "core/memory/motion_registry.py": "31c63faa26c6a9a5ed54ea4a0bba4f9e6c172b6cc30e3fe5d7f7a8e6be94c271",
+    "core/evaluator/locomotion.py": "3e1427a7a8482a71b6094578d6371d3ec562a460b8389fac9f51a92a82c3dd1e",
+    "core/evaluator/step_stop_metrics.py": "6db7f0dc517f2e38be59063220a49cf5d44124853c30a8d72641ec1aed7783d1",
+    "simulation/step_stop.py": "8e559c39b584cc456027b983662a18f09aebab8f9c5d2b0a7e18f814c7259f10",
+    "apps/runtime/goals.py": "5c334bcea87175671a03c03d91157cf9695e734cd3842088518c30d609d970a6",
+    "apps/runtime/tasks.py": "340a44c332226092ab861f495807c779b2a5f920581e9f394ef87e137006b62a",
+    "apps/runtime/stepping.py": "dfbfedb0709f2fdc0a26fc1a8eb03d967f5cc10482778aef3fd9113311d8b27a",
+    "apps/brain_service/service.py": "d5bd0ec113549aeca5fc4acc6a60a4c0896389ff6262939de0aa816aba6bb52b",
+    "apps/brain_service/codex_backend.py": "5e847ba6feb0c9917067b1350c9b0157a8492be9403e5c775911720131c2931c",
+    "scripts/run_task.py": "197061e3ac4d2cdec25a92565694261638440653352f02584b87b5531eb19ab4",
+    "scripts/run_robot.py": "2ddcb0649c33bb9b3b661364fe0060a399a9f49868f610d989f846c38fba52a4",
+    "scripts/plan_task.py": "4a2140df8564a1fda23b13b11a7434a93895e104bd2e715c50af040eef10ecc5",
+    "scripts/model_registry.py": "9c0f9fefecb3991011a41fd7c357221f6ecb74abba80a1272a21a12dd39b85c0",
+    "scripts/evaluate_motion_pair.py": "820dd5e8d81292d03d002d7b4b00c80d5e035d71801177c7c28c97ba7f8ce1ac",
+    "scripts/evaluate_step_stop.py": "8c958d20ee56df4343204312b2d934c5b3c4657c6a20f2b68914b3250ad50a93",
+    "scripts/evaluate_motion.py": "04338a19f063f0b1d71b6338b17601514f32a918d20ea61c6ad86ca5460f885e"
+  },
+  "nb08_frozen_sources": {
+    "path": "artifacts/reports/nb09/step-runtime-VemCdFDO/nb08-frozen-sources.zip",
+    "sha256": "01680011e6c41faaa72abbef3becb4a7c44399128e5135252b1591f5cdf8f1d1"
+  }
+}

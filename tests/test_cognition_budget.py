@@ -5,6 +5,22 @@ from pathlib import Path
 from core.memory.cognition_budget import CallBudget, BudgetExceeded
 
 class BudgetTests(unittest.TestCase):
+    def test_unlimited_calls_continue_on_the_existing_ledger(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            budget = CallBudget(Path(tmp)/'budget.sqlite3')
+            for _ in range(12):
+                budget.finish(budget.reserve('sol', 12), 'failed', {})
+            def call(_):
+                call_id = budget.reserve('sol')
+                budget.finish(call_id, 'completed', {'input_tokens': 3, 'output_tokens': 1})
+                return call_id
+            with ThreadPoolExecutor(max_workers=8) as pool:
+                self.assertEqual(len(set(pool.map(call, range(101)))), 101)
+            summary = budget.summary()
+            self.assertEqual(sum(row['calls'] for row in summary), 113)
+            self.assertEqual(sum(row['input_tokens'] or 0 for row in summary), 303)
+            self.assertEqual(sum(row['output_tokens'] or 0 for row in summary), 101)
+
     def test_failed_calls_count_and_usage_is_aggregated(self):
         with tempfile.TemporaryDirectory() as tmp:
             budget = CallBudget(Path(tmp)/'budget.sqlite3')

@@ -1,0 +1,16 @@
+{
+  "trigger": "The first frozen actor did not pass the complete low-friction suite. On development seed 6200000 the 12000-update checkpoint tripped the left ankle pitch velocity guard at step 1829. No fixed or confirmation trial is used for training or design.",
+  "teacher_candidates": ["quasistatic/A", "quasistatic/D", "margin-shapes/E", "margin-shapes/F", "margin-shapes/G", "margin-shapes/H"],
+  "teacher_parameters": [1.0, 0.8, 1.0],
+  "teacher_comparison_seeds": [6102000,6102001,6102002,6102003],
+  "teacher_choice": "Among unclipped references, rank by the number of complete passing teacher trials, then lowest worst measured joint speed across those trials, then highest worst swing height. The diagnostic uses all physical ticks, including the veto tick.",
+  "teacher_demo_range": [6102100,6102111],
+  "fit": {"updates":[4000,12000,24000],"learning_rate":0.0005,"seed":61231,"parent":"first frozen low-friction candidate"},
+  "development": [6200200,6200215],
+  "checkpoint_choice": "Most passed, most completed, then lowest validation MSE; blocked development and screen cases are never added to training.",
+  "screen": [6210100,6210115],
+  "fixed_low": [6240000,6240015],
+  "new_confirmation_both_surfaces": [6280016,6280031],
+  "standard_regression": [[500000,500019],[4726700,4726715]],
+  "stop_probes": "Same two seeds, six phase requests and two surfaces as for the first frozen actor."
+}

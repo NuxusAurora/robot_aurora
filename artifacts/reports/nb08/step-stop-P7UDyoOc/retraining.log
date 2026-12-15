@@ -1,0 +1,39 @@
+{
+  "schema": "g1-step-stop-v1",
+  "method": "supervised distillation from guarded stopping demonstrations",
+  "gait": "evolution/candidates/low-friction-9rlw94My/rate/update-24000/actor.pt",
+  "gait_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+  "actor_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869",
+  "sources": {
+    "scripts/train_step_stop.py": "447e521f20cf7fa17f6f706e121a3b3d993132d4c5a1837ee2bdd1ea99fdd3a5",
+    "simulation/step_stop.py": "b6543d1f5c145431d5a4ddd27b45871223cb6bab591d8fd58a2673cdfab958a5",
+    "core/locomotion/stopping.py": "6db27ffe231c0f9753b3cfe922562e174458c36071bb46567d47e130a980adc3"
+  },
+  "timesteps_per_trajectory": 80,
+  "measured_rows": {
+    "train_x": 3840,
+    "validation_x": 960
+  },
+  "augmented_training_rows": 19200,
+  "updates": 10000,
+  "seed": 71301,
+  "learning_curve": [
+    {
+      "update": 1,
+      "validation_mse": 0.12697938084602356,
+      "validation_max_abs_error": 1.104127287864685
+    },
+    {
+      "update": 5000,
+      "validation_mse": 1.4536251001118217e-05,
+      "validation_max_abs_error": 0.02554735541343689
+    },
+    {
+      "update": 10000,
+      "validation_mse": 7.393624855467351e-06,
+      "validation_max_abs_error": 0.021119728684425354
+    }
+  ],
+  "demonstrations_sha256": "87807d8882b774600980d10b82002d0c8b6a6c9e12078e5e0b39b3543af1f80c",
+  "rollouts_sha256": "6b010bce463d538dfd35a742669607f245abeffd6d567ab3df4ef6408adecbbc"
+}

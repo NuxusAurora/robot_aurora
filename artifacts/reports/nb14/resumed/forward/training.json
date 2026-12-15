@@ -1,0 +1,65 @@
+{
+  "method": "supervised radial-basis networks fitted to IK/inverse-dynamics demonstrations",
+  "stride_m": 0.08,
+  "sway_m": 0.12,
+  "extra_lift_m": 0.0,
+  "support_transfer": 0.85,
+  "landing_bias_m": 0.0,
+  "feedback_damping": [
+    1.0,
+    1.0
+  ],
+  "contexts": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.5,
+      -1.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "rows_per_foot": 10800,
+  "training_mse": {
+    "left": 8.279130838673154e-07,
+    "right": 8.279131407107343e-07
+  },
+  "sha256": {
+    "left": "9362dba5eb37e0b48b6833a6c63f9cf99ebf28440265fd1e285dd54256c12a50",
+    "right": "31375ca536f84224f0d867994ec77a742167e88decf6aa2c5e7cccee9284d1f0"
+  },
+  "sources_sha256": {
+    "evolution/training/footsteps.py": "d769b1579b4b4edda0a5a498d4ed7a9c943a3feb54e355fd7c0e535e2ef01733",
+    "evolution/experiments/single_step_teacher.py": "70317a8661cf4096c2b26f4773a6b72468a2101335a28a3a84ee16b9c292c792",
+    "evolution/experiments/gait_reference.py": "713c166350bd0373bfedcf5a54825e8ba16c6736952500e1512c0db11e2f23f4",
+    "core/locomotion/footsteps.py": "1bfccbc9b7383d83ec5ada2395186daae8bb89328ec6b120ec87da7ed76ec21c"
+  }
+}

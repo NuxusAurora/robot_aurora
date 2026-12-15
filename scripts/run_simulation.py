@@ -10,6 +10,7 @@ from contextlib import contextmanager, nullcontext
 from datetime import datetime, timezone
 from importlib.metadata import distributions
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Self
 from uuid import uuid4
 
@@ -96,12 +97,34 @@ def native_viewer(env: MujocoEnv):
                 raise RuntimeError("MuJoCo viewer did not finish closing")
 
 
+def viewer_context(env, viewer):
+    """Open the requested observer on the exact environment used for this episode."""
+    if callable(viewer):
+        return viewer(env)
+    return native_viewer(env) if viewer else nullcontext()
+
+
+def observed_actor(actor, viewer, skill):
+    notify = getattr(viewer, 'on_inference', None)
+    if notify is None:
+        return actor
+
+    def predict(*observations):
+        correction = actor.predict(*observations)
+        notify(skill)
+        return correction
+
+    return SimpleNamespace(predict=predict)
+
+
 def model_metadata(env: MujocoEnv) -> dict:
     m, robot = env.model, env.robot
     manifest = (ASSET_DIR / "SOURCE.json").read_bytes()
     return {
         "scene": "unitree_g1/scene.xml", "menagerie_revision": json.loads(manifest)["revision"],
         "source_manifest_sha256": hashlib.sha256(manifest).hexdigest(),
+        "urdf_limits_sha256": robot.joint_limits_sha256,
+        "joint_limits_source": robot.joint_limits_source,
         "nq": m.nq, "nv": m.nv, "nu": m.nu, "njnt": m.njnt, "nsensor": m.nsensor,
         "timestep_s": m.opt.timestep, "gravity_m_s2": m.opt.gravity.tolist(),
         "joints_in_log_order": robot.joints, "sensor_names": [m.sensor(i).name for i in range(m.nsensor)],
@@ -121,7 +144,7 @@ def write_sample(log, report: dict, sample: TelemetrySample | None) -> None:
     report["last_sample_step"] = sample.step
 
 
-def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
+def run_episode(settings: RunSettings, output_root: Path = EPISODES, *, requests=None, viewer_factory=None) -> Path:
     started = datetime.now(timezone.utc)
     episode_id = started.strftime("%Y%m%dT%H%M%SZ") + "-" + uuid4().hex[:10]
     directory = output_root.resolve() / episode_id
@@ -150,8 +173,10 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
                                "inference_calls": 0, "max_abs_offset_rad": 0.}
         dt = env.model.opt.timestep
         render_every = max(1, round(1 / (60 * dt)))
-        context = native_viewer(env) if settings.viewer else nullcontext()
+        context = viewer_context(env, viewer_factory or settings.viewer)
         with context as viewer, log_path.open("x", encoding="utf-8", buffering=1) as log:
+            if actor is not None:
+                actor = observed_actor(actor, viewer, 'stand')
             if viewer is not None:
                 with viewer.lock():
                     viewer.cam.lookat[:] = (0, 0, 0.70)
@@ -164,7 +189,12 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
             write_sample(log, report, env.last_verified_sample)
             for step in range(1, settings.steps + 1):
                 if viewer is not None and not viewer.is_running():
+                    env.submit(dict(action='emergency_stop', sequence_id=env.spinal.sequence_id+1))
                     report["status"] = "viewer_closed"
+                    break
+                if requests and (requested := requests(env.steps)):
+                    env.submit(dict(action=requested, sequence_id=env.spinal.sequence_id+1))
+                    report['status'] = 'operator_stopped'
                     break
                 command = commands.get(env.steps)
                 if command is not None:
@@ -201,6 +231,7 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
                 report["status"] = "completed"
             report["stepping_wall_s"] = time.monotonic() - clock_start
     except (Exception, KeyboardInterrupt) as error:
+        error.episode_directory = directory
         report["status"] = "safety_stopped" if isinstance(error, SafetyTrip) else "failed"
         report["error"] = f"{type(error).__name__}: {error}"
         raise
@@ -229,7 +260,9 @@ def run_episode(settings: RunSettings, output_root: Path = EPISODES) -> Path:
         temporary.replace(directory / "run.json")
     print(f"{report['status']}: {env.steps} steps, {report['samples']} samples", flush=True)
     if report["status"] not in ("completed", "emergency_stopped"):
-        raise RuntimeError("episode ended before the requested step count")
+        error = RuntimeError("episode ended before the requested step count")
+        error.episode_directory = directory
+        raise error
     return directory
 
 

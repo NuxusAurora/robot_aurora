@@ -1,0 +1,37 @@
+{
+  "schema": "g1-locomotion-feedback-v3",
+  "method": "supervised v3 distillation with counterfactual feedback",
+  "parent": "evolution/candidates/continuous-DCfjwN8V-round-000014-e2cfc0/actor.pt",
+  "parent_sha256": "e1f513f03016f21896f47434ea870e10ace1725c49b6feae94a197e0f834b126",
+  "reference": "artifacts/reports/nb08/reference_shallow_crouch.npz",
+  "reference_sha256": "ed300f062ea9da19e531d0597a2ec7f8933fc58ae1736be2224b3b89f08f9fd1",
+  "trainer_sha256": "fbb07480058344320216357d140c2b187678cc4fc8957e414e900192b685ed6a",
+  "train_sha256": {
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23000.npz": "e435e11a7963792d95b51cb15dc6c58c1d812ac287b58126f909000173622284",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23001.npz": "6ecb40c5de9ef9162e94f6f3e48355e84b025c3823468cdf9567b0e11df6ad79",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23002.npz": "22a4c7c10914e002180ca5231284baa25de3e5155e64fff14a8c668e2f610acd",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23003.npz": "47da1478cb7dbd3c743f1c1575eee9f21b72d66e2de1b0a5d619876bef5b986a",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23004.npz": "636839f01a768cebfc505be437806eef55386fa0922bc509a1d1ff10ac221e7e",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23005.npz": "a11f34ec3ad1d52f190cc6be61d175ca2b9739aad155ec2af7e4de9370bd0644",
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23006.npz": "5485ebced57b0f56e6a6629b579f427954b31a8a0eeea581c0480308f8f9dee3",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1000.npz": "3192868a232b0cb9fad5adb80cc73b30790a5f321da18faec8547984e2fb05b8",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1001.npz": "b357f6facea87e234b0a526916fac83afc8f3d829017e6418556aeb58a367ffe",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1002.npz": "4bc0f8b8ae60cbba32dd30daa04b8924ae5e191092d143e4883e17026151c08c",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1003.npz": "4180d31c9a3484209134766e6250549fcff88da762021fcc58754a530ce0d0b7",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1004.npz": "9cd6b9a0025f5f0602f53ef0c97d88ade97e7a4c69b11b343b9346e157094a6b",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1005.npz": "e1918e2265e99f4f63c2505f95cca149fe1806fff6041f715c84cd24c533ad90",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1006.npz": "91bf9dae1ecbb1485bb20dd85265641069bb2e16860a941724b73ee2ac143640"
+  },
+  "heldout_sha256": {
+    "artifacts/reports/nb08/landing-round-h6RXInpA/demonstrations/seed-23007.npz": "43f3bf1715d4e0df806efc031d0324f6f55d415da816d7faa15e0a72e07a0136",
+    "artifacts/reports/nb08/teacher-demonstrations-v1/seed-1007.npz": "1777e1c7c5a98e65d38a13d2eb29d76184ceb8730e395bf1d6628186e921a8a1"
+  },
+  "training_rows": 105000,
+  "validation_rows": 15000,
+  "seed": 37001,
+  "updates": [
+    2000,
+    6500,
+    18000
+  ]
+}

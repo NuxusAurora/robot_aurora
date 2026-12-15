@@ -1,0 +1,54 @@
+{
+  "passed": false,
+  "model": "302f4eb0501977114712c91501415eb7799d9f836d1899228fa251c21bf6c3e9",
+  "trials": [
+    {
+      "seed": 4359,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 29,
+      "clearance_m": 0.005306311590440133,
+      "drift_m": 0.04700232675144645,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.3314016885304796,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false
+    },
+    {
+      "seed": 7681,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 29,
+      "clearance_m": 0.005317126359958607,
+      "drift_m": 0.04704340049325401,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.3316247582945285,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false
+    },
+    {
+      "seed": 9653,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 29,
+      "clearance_m": 0.00534546683864198,
+      "drift_m": 0.04721835422447575,
+      "quiet_ticks": 982,
+      "upward_m_s": 0.3322611384012016,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false
+    }
+  ],
+  "reasons": [
+    "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+  ]
+}

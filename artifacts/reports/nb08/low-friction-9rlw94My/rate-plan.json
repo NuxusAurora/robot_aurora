@@ -1,0 +1,17 @@
+{
+  "hypothesis": "The ankle pitch speed peaks during the first weight transfer on training seeds. A smaller sagittal velocity correction in the offline teacher may reduce the high-frequency motion on the slippery surface.",
+  "reference": "quasistatic/A.npz",
+  "parameters": [1.0, 0.8, 1.0],
+  "rates": [[1.0,1.0], [1.0,0.5], [1.0,0.0], [0.5,1.0], [0.5,0.5], [0.5,0.0], [0.25,0.25], [0.0,0.0]],
+  "rate_meaning": ["fraction of the offline teacher's 0.25 sagittal linear-velocity gain","fraction of its 0.1 pitch-rate gain"],
+  "training_probe_seeds": [6103100,6103101,6103102],
+  "choice": "Use the passes / lowest worst joint speed / clearance ordering from margin_probe. Train this additional variant if a changed gain passes all training probes and lowers worst speed by at least 0.20 rad/s against the unmodified teacher.",
+  "collection": [6103200,6103211],
+  "fit": {"parent":"first frozen quasi-static actor","updates":[4000,12000,24000],"learning_rate":0.0005,"seed":61231},
+  "development": [6200400,6200415],
+  "screening": [6210200,6210215],
+  "checkpoint_choice": "Most passes, then most full durations, then lowest validation MSE. Independent fixed and new confirmation follow plan.json if a finalist is needed.",
+  "fixed_low": [6240000,6240015],
+  "standard_regression": [[500000,500019],[4726700,4726715]],
+  "confirmation": "6280000+16*fixed-attempt-index; a new block is opened only after freezing."
+}

@@ -1,0 +1,71 @@
+{
+  "first": {
+    "training_trials": 10,
+    "training_ticks": 147000,
+    "ticks_to_target": 147000,
+    "evaluation_ticks": 246000,
+    "passed_per_two": {
+      "0.0": 2,
+      "1.0": 2
+    },
+    "second_slope_peak_support_drift_mm": {}
+  },
+  "inherited": {
+    "training_trials": 81,
+    "training_ticks": 716358,
+    "ticks_to_target": null,
+    "evaluation_ticks": 492000,
+    "passed_per_two": {
+      "0.0": 2,
+      "1.0": 2,
+      "2.0": 0,
+      "1.5": 2
+    },
+    "second_slope_peak_support_drift_mm": {
+      "left": 19.15,
+      "right": 18.38
+    }
+  },
+  "flat_start": {
+    "training_trials": 81,
+    "training_ticks": 693209,
+    "ticks_to_target": null,
+    "evaluation_ticks": 492000,
+    "passed_per_two": {
+      "0.0": 2,
+      "1.0": 2,
+      "2.0": 0,
+      "1.5": 2
+    },
+    "second_slope_peak_support_drift_mm": {
+      "left": 15.65,
+      "right": 15.64
+    }
+  },
+  "reference_flat": {
+    "evaluation_ticks": 382000,
+    "passed_per_two": {
+      "0.0": 2,
+      "1.0": 0,
+      "2.0": 0,
+      "1.5": 0
+    },
+    "second_slope_peak_support_drift_mm": {
+      "left": 19.04,
+      "right": 19.27
+    }
+  },
+  "reference_first": {
+    "evaluation_ticks": 492000,
+    "passed_per_two": {
+      "0.0": 2,
+      "1.0": 2,
+      "2.0": 0,
+      "1.5": 2
+    },
+    "second_slope_peak_support_drift_mm": {
+      "left": 17.88,
+      "right": 17.87
+    }
+  }
+}

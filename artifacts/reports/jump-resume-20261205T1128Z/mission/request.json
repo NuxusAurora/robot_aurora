@@ -1,0 +1,26 @@
+{
+  "instruction": "jump",
+  "objective": {
+    "instruction": "jump",
+    "kind": "jump",
+    "turn_degrees": null,
+    "steps": null,
+    "first_foot": null,
+    "stride_cm": null,
+    "duration_s": null,
+    "surface": null,
+    "unmet": ""
+  },
+  "source": "explicit_objective",
+  "brain_model": null,
+  "brain_error": null,
+  "planner": "local",
+  "planner_model": null,
+  "surface": "standard",
+  "surface_override": null,
+  "max_rounds": 3,
+  "require_approval": true,
+  "workers": 4,
+  "seed": 73109,
+  "output_root": "/home/nuxusaurora/code/robot_aurora/data/episodes"
+}

@@ -1,0 +1,35 @@
+{
+  "source": "standard flat MuJoCo training probe; default 4 steps, right first",
+  "archived_at": "2026-12-05T07:34:03.917999+00:00",
+  "profiles": {
+    "line-8": {
+      "L": 0.16,
+      "T": 1.6,
+      "crouch": 0.021,
+      "sway": 0.117,
+      "comp": 1.08,
+      "tau": 0.27,
+      "ds": 0.28,
+      "brake": 0.24,
+      "roll": 0.7,
+      "lift": 0.02
+    },
+    "line-14": {
+      "L": 0.16,
+      "T": 1.6,
+      "crouch": 0.022,
+      "sway": 0.119,
+      "comp": 1.08,
+      "tau": 0.27,
+      "ds": 0.2,
+      "brake": 0.38,
+      "roll": 0.4,
+      "lift": 0.02
+    }
+  },
+  "sha256": {
+    "grid2.jsonl": "eaaec9b183963fb83d64db250c94287504d80dc200ce6cfc29664c38553356f4",
+    "probe.py": "c4190411793129a2f978ced0416e3d718f757cac85efd370e665f3159326489b",
+    "probe2.jsonl": "5d16fc8639f79d33d2cef6416bc67595ca0994e6fd62a5d64bd0c13dfa0757c0"
+  }
+}

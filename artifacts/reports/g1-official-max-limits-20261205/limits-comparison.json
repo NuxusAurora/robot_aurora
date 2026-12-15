@@ -1,0 +1,1075 @@
+{
+  "model": "Unitree G1 29 DoF rev_1_0 / mode_machine 5",
+  "sources": {
+    "unitree_ros_urdf": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/7c40519e02d7dd16c06b25fe3fa3b67fdeb7cd74/robots/g1_description/g1_29dof_rev_1_0.urdf",
+      "sha256": "c0ae739c640c3e2c00d1bdd8810b5d6e59601487bd1a3995859f9543269ee5c8"
+    },
+    "unitree_rl_gym_urdf": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_gym/bd00c6a2a175613eb0599ac796c4240e4ffc527d/resources/robots/g1_description/g1_29dof_rev_1_0.urdf",
+      "sha256": "824ce02c2c1e489aa8dece47a10fe02d1872289c0e6d01ba51abd291e66b7b2c"
+    },
+    "unitree_ros_mjcf": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/adb48c7910ef8404ca34a07df95fc3acbb09f318/robots/g1_description/g1_29dof_rev_1_0.xml",
+      "sha256": "165fa7a5275745e45fa25e1bc78010c1055d81bb81c013b3c7bc8b9347a3b9c3"
+    },
+    "unitree_mujoco_mjcf": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_mujoco/ab03eec53238487c4a7c7f61dd8e29a2f66abc04/unitree_robots/g1/g1_29dof.xml",
+      "sha256": "423e28bd718b19f7a65cda539b6f794ddbb268b4b9bdbd85f4bd982b30729617"
+    },
+    "unitree_rl_lab": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_lab/4e08d9650515e08d4189d160dd669266792db3fe/source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py",
+      "sha256": "5bb4d9b8cabfde167b0f905d0cfa63a2d8a6ab0209077c4885997edbc25c6a62"
+    },
+    "unitree_ros_model_catalog": {
+      "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_ros/38a9b00ecbff0b70e85a7627eb9c65db9a2341f7/robots/g1_description/README.md",
+      "sha256": "44b09b105d13733d726bd8535b7a6ee92045dde07a412cf7963d7604559588fa"
+    }
+  },
+  "joints": {
+    "left_hip_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.5307,
+          2.8798
+        ],
+        "velocity_rad_s": 32.0,
+        "effort_nm": 88.0
+      }
+    },
+    "left_hip_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.5236,
+          2.9671
+        ],
+        "velocity_rad_s": 20.0,
+        "effort_nm": 139.0
+      }
+    },
+    "left_hip_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.7576,
+          2.7576
+        ],
+        "velocity_rad_s": 32.0,
+        "effort_nm": 88.0
+      }
+    },
+    "left_knee_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.087267,
+          2.8798
+        ],
+        "velocity_rad_s": 20.0,
+        "effort_nm": 139.0
+      }
+    },
+    "left_ankle_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.87267,
+          0.5236
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "left_ankle_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.2618,
+          0.2618
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "right_hip_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.5307,
+          2.8798
+        ],
+        "velocity_rad_s": 32.0,
+        "effort_nm": 88.0
+      }
+    },
+    "right_hip_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.9671,
+          0.5236
+        ],
+        "velocity_rad_s": 20.0,
+        "effort_nm": 139.0
+      }
+    },
+    "right_hip_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.7576,
+          2.7576
+        ],
+        "velocity_rad_s": 32.0,
+        "effort_nm": 88.0
+      }
+    },
+    "right_knee_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 139.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 20.0,
+          "effort_nm": 139.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.087267,
+          2.8798
+        ],
+        "velocity_rad_s": 20.0,
+        "effort_nm": 139.0
+      }
+    },
+    "right_ankle_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.87267,
+          0.5236
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "right_ankle_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.2618,
+          0.2618
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "waist_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 88.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 32.0,
+          "effort_nm": 88
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.618,
+          2.618
+        ],
+        "velocity_rad_s": 32.0,
+        "effort_nm": 88.0
+      }
+    },
+    "waist_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.52,
+          0.52
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "waist_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 30.0,
+          "effort_nm": 35.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 50.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 50
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -0.52,
+          0.52
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 50.0
+      }
+    },
+    "left_shoulder_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -3.0892,
+          2.6704
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "left_shoulder_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.5882,
+          2.2515
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "left_shoulder_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.618,
+          2.618
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "left_elbow_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.0472,
+          2.0944
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "left_wrist_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.972222054,
+          1.972222054
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "left_wrist_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 22,
+          "effort_nm": 5
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.614429558,
+          1.614429558
+        ],
+        "velocity_rad_s": 22.0,
+        "effort_nm": 5.0
+      }
+    },
+    "left_wrist_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 22,
+          "effort_nm": 5
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.614429558,
+          1.614429558
+        ],
+        "velocity_rad_s": 22.0,
+        "effort_nm": 5.0
+      }
+    },
+    "right_shoulder_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -3.0892,
+          2.6704
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "right_shoulder_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.2515,
+          1.5882
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "right_shoulder_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -2.618,
+          2.618
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "right_elbow_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.0472,
+          2.0944
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "right_wrist_roll_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 25.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 37,
+          "effort_nm": 25
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 37.0,
+          "effort_nm": 25.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.972222054,
+          1.972222054
+        ],
+        "velocity_rad_s": 37.0,
+        "effort_nm": 25.0
+      }
+    },
+    "right_wrist_pitch_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 22,
+          "effort_nm": 5
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.614429558,
+          1.614429558
+        ],
+        "velocity_rad_s": 22.0,
+        "effort_nm": 5.0
+      }
+    },
+    "right_wrist_yaw_joint": {
+      "sources": {
+        "unitree_ros_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_gym_urdf": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        },
+        "unitree_ros_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_mujoco_mjcf": {
+          "velocity_rad_s": null,
+          "effort_nm": 5.0
+        },
+        "unitree_rl_lab_standard": {
+          "velocity_rad_s": 22,
+          "effort_nm": 5
+        },
+        "unitree_rl_lab_mimic": {
+          "velocity_rad_s": 22.0,
+          "effort_nm": 5.0
+        }
+      },
+      "selected": {
+        "position_rad": [
+          -1.614429558,
+          1.614429558
+        ],
+        "velocity_rad_s": 22.0,
+        "effort_nm": 5.0
+      }
+    }
+  }
+}

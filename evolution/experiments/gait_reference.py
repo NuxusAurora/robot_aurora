@@ -54,17 +54,21 @@ class GaitReference:
         feet[swing][2]+=self.clearance*math.sin(math.pi*progress)**2
         return pelvis,feet
 
+    def orientations(self, time):
+        return (1, 0, 0, 0), self.rotations
+
     def action(self,time):
         pelvis,feet=self.targets(time)
         self.data.qpos[:3]=pelvis
-        self.data.qpos[3:7]=(1,0,0,0)
+        quaternion, rotations = self.orientations(time)
+        self.data.qpos[3:7]=quaternion
         jp=np.zeros((3,self.model.nv));jr=jp.copy()
         for _ in range(25):
             mujoco.mj_forward(self.model,self.data)
             worst=0.
             for side,body in enumerate(self.feet):
                 rotation=self.data.xmat[body].reshape(3,3)
-                angular=.5*sum((np.cross(rotation[:,j],self.rotations[side][:,j]) for j in range(3)))
+                angular=.5*sum((np.cross(rotation[:,j],rotations[side][:,j]) for j in range(3)))
                 error=np.r_[feet[side]-self.data.xpos[body],angular]
                 worst=max(worst,float(np.linalg.norm(error)))
                 mujoco.mj_jacBody(self.model,self.data,jp,jr,body)

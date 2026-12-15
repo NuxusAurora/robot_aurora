@@ -1,0 +1,106 @@
+{
+  "policy": "nb11-residual-slope-transfer-v1",
+  "stage": "final",
+  "candidate_sha256": "7af2af8e615e46afe2c031b7595fecb428a4c239db09c0770df455198192099b",
+  "trials_sha256": "2ffbd92daeb80b8b7904bfa9dafdadb0788295d49a4442c13c6bf5e403c5af73",
+  "decisions": [
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 836900,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 836901,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 836902,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 836903,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 2.0,
+        "seed": 836904,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 left: lift, landing or support failed",
+        "step 2 right: lift, landing or support failed",
+        "step 3 left: lift, landing or support failed",
+        "step 4 right: lift, landing or support failed",
+        "step 5 left: lift, landing or support failed",
+        "step 6 right: lift, landing or support failed",
+        "step 7 left: lift, landing or support failed",
+        "step 8 right: lift, landing or support failed",
+        "step 9 left: lift, landing or support failed",
+        "step 10 right: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 2.0,
+        "seed": 836905,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 right: lift, landing or support failed",
+        "step 2 left: lift, landing or support failed",
+        "step 3 right: lift, landing or support failed",
+        "step 4 left: lift, landing or support failed",
+        "step 5 right: lift, landing or support failed",
+        "step 6 left: lift, landing or support failed",
+        "step 7 right: lift, landing or support failed",
+        "step 8 left: lift, landing or support failed",
+        "step 9 right: lift, landing or support failed",
+        "step 10 left: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 1.5,
+        "seed": 836906,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.5,
+        "seed": 836907,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    }
+  ],
+  "physics_ticks": 492000,
+  "passed": false
+}

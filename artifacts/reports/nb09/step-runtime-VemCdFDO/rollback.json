@@ -1,0 +1,30 @@
+{
+  "active_motion_id": null,
+  "release": null,
+  "events": [
+    {
+      "id": 25,
+      "kind": "motion_registered",
+      "payload": "{\"pair_id\": \"b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4\", \"gait_sha256\": \"a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b\", \"stop_sha256\": \"f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869\"}",
+      "created": "2026-12-05T05:27:40.838406+00:00"
+    },
+    {
+      "id": 26,
+      "kind": "motion_evaluated",
+      "payload": "{\"evaluation_id\": \"2a9d9a97424b4cbdb962cae775e47e42\", \"pair_id\": \"b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4\", \"passed\": true, \"report\": \"/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb09/step-runtime-VemCdFDO/evaluations/2a9d9a97424b4cbdb962cae775e47e42/decision.json\"}",
+      "created": "2026-12-05T05:30:27.023059+00:00"
+    },
+    {
+      "id": 27,
+      "kind": "motion_activated",
+      "payload": "{\"pair_id\": \"b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4\", \"evaluation_id\": \"2a9d9a97424b4cbdb962cae775e47e42\", \"release\": 1, \"previous_release\": null}",
+      "created": "2026-12-05T05:32:02.348001+00:00"
+    },
+    {
+      "id": 40,
+      "kind": "motion_rollback",
+      "payload": "{\"pair_id\": null, \"release\": null, \"previous_release\": 1}",
+      "created": "2026-12-05T05:35:24.993960+00:00"
+    }
+  ]
+}

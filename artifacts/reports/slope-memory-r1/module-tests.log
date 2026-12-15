@@ -1,0 +1,16 @@
+test_timing_is_conditioned_on_real_rise_and_fits_the_existing_watchdog (test_slope_memory.SlopeMemoryPolicyTests.test_timing_is_conditioned_on_real_rise_and_fits_the_existing_watchdog) ... ok
+test_trace_uses_first_crossing_and_retains_load_direction_and_phase (test_slope_memory.SlopeMemoryPolicyTests.test_trace_uses_first_crossing_and_retains_load_direction_and_phase) ... ok
+test_zero_timing_change_replays_the_archived_guarded_trial (test_slope_memory.SlopeMemoryPolicyTests.test_zero_timing_change_replays_the_archived_guarded_trial) ... ok
+test_changed_snapshot_is_rejected_by_independent_evaluator (test_slope_memory.SlopeMemorySearchTests.test_changed_snapshot_is_rejected_by_independent_evaluator) ... ok
+test_cost_includes_every_proposal_monitor_and_independent_submission (test_slope_memory.SlopeMemorySearchTests.test_cost_includes_every_proposal_monitor_and_independent_submission) ... run round 0 trials 1 training ticks 2 best (False, True, 2, 1.0) qualified False
+run round 1 trials 10 training ticks 28 best (True, True, 2, 1.0) qualified True
+ok
+test_drift_ranks_only_otherwise_correct_footsteps (test_slope_memory.SlopeMemorySearchTests.test_drift_ranks_only_otherwise_correct_footsteps) ... ok
+test_history_changes_joint_search_while_the_timing_probes_stay_paired (test_slope_memory.SlopeMemorySearchTests.test_history_changes_joint_search_while_the_timing_probes_stay_paired) ... ok
+test_only_matched_first_slope_evidence_can_shape_the_prior (test_slope_memory.SlopeMemorySearchTests.test_only_matched_first_slope_evidence_can_shape_the_prior) ... ok
+test_qualification_and_generalization_seeds_are_disjoint (test_slope_memory.SlopeMemorySearchTests.test_qualification_and_generalization_seeds_are_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 9.114s
+
+OK

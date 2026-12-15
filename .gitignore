@@ -2,9 +2,41 @@
 __pycache__/
 *.py[cod]
 .env
+.env.*
+!.env.example
+.ruff_cache/
+.pytest_cache/
 MUJOCO_LOG.TXT
 evolution/candidates/.nb03-*/
 
 # Runtime database and duplicate immutable snapshots stay local.
 data/memory/
 evolution/candidates/.blend-*/
+*.sqlite3
+*.sqlite3-*
+*.db-journal
+*.db-wal
+*.db-shm
+/data/nb11-continuous-check/
+/artifacts/reports/workbench/jump-recording-*/experiment/
+/artifacts/reports/**/search.lock
+
+# Keep rendered videos out of the repository.
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[wW][mM][vV]
+*.[fF][lL][vV]
+*.[oO][gG][vV]
+
+# Keep new runs local. Selected episodes and evaluations remain tracked as evidence.
+/data/episodes/
+/artifacts/reports/nb08/evaluation-*/
+/artifacts/reports/nb08/continuous-*/progress.json
+/artifacts/reports/nb08/continuous-*/round-*/
+/evolution/candidates/continuous-*-round-*/

@@ -1,0 +1,22 @@
+{
+  "method": "supervised radial-basis phase network and learned body-feedback projection",
+  "model_sha256": "017aec9fba19ee83dfc404956dd95bb83eaec8f3eba573c8cc544c5ab94b2254",
+  "samples_sha256": "5b432a59c15ecb9bffde044642ed84d13a4e1daffd360e9a9dfff4450f37d394",
+  "training_steps": [
+    4,
+    6
+  ],
+  "observed_frames": 4440,
+  "profiles": [
+    "line-8",
+    "line-14"
+  ],
+  "phase_profile": "line-8",
+  "observed_action_rmse": 0.00020724680507555604,
+  "sources": {
+    "evolution/training/level_gait.py": "51eabf749531421e6eba25b1e1c6913d5ccb8a76cf6731d18d15c2505a9dd958",
+    "core/locomotion/level_gait.py": "90ab510992fcdcbcf08b256efe8f4574287cd11f0cdc77bb1a46c397578181b1",
+    "evolution/experiments/single_step_teacher.py": "771cb71ea90026ca04ebe7d4cbad5fb4c5897f7b6b524189183cae6b3a1ee791",
+    "artifacts/reports/nb12/demonstrations/collect.py": "2bd89b02e7980a855baebf60b6a94f2c76584f5150782afcd410c19b68712d1b"
+  }
+}

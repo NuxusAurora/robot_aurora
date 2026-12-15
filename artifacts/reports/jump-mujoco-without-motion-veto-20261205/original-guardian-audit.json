@@ -1,0 +1,306 @@
+{
+  "seed": 9653,
+  "model": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+  "physics_steps": 2250,
+  "timestep_s": 0.002,
+  "first_original_guardian_veto": {
+    "tick": 300,
+    "time_s": 0.6,
+    "reason": "target change exceeds rate limit: left_ankle_pitch_joint"
+  },
+  "before_takeoff_peaks": {
+    "target_slew_rad_s": {
+      "tick": 520,
+      "axis": "left_knee_joint",
+      "value": -110.13608587284106
+    },
+    "requested_torque_nm": {
+      "tick": 520,
+      "axis": "left_knee_joint",
+      "value": -160.01433727558867
+    }
+  },
+  "checks": {
+    "target_slew_rad_s": {
+      "exceeded_steps": 92,
+      "exceeded_axes": {
+        "left_hip_pitch_joint": {
+          "steps": 78,
+          "first_step": 330,
+          "peak_step": 550,
+          "peak_value": -133.14499254294762,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "left_knee_joint": {
+          "steps": 68,
+          "first_step": 320,
+          "peak_step": 550,
+          "peak_value": 425.0993926282105,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "left_ankle_pitch_joint": {
+          "steps": 79,
+          "first_step": 300,
+          "peak_step": 540,
+          "peak_value": -240.72752168854774,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "right_hip_pitch_joint": {
+          "steps": 78,
+          "first_step": 330,
+          "peak_step": 550,
+          "peak_value": -133.14499254294762,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "right_knee_joint": {
+          "steps": 68,
+          "first_step": 320,
+          "peak_step": 550,
+          "peak_value": 425.0993926282105,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "right_ankle_pitch_joint": {
+          "steps": 79,
+          "first_step": 300,
+          "peak_step": 540,
+          "peak_value": -240.72752168854774,
+          "bounds": [
+            -1.0,
+            1.0
+          ]
+        }
+      },
+      "peak_absolute": {
+        "axis": "left_knee_joint",
+        "step": 550,
+        "value": 425.0993926282105,
+        "bounds": [
+          -1.0,
+          1.0
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 23,
+        "in_air_until_first_touchdown": 21,
+        "after_first_touchdown": 48
+      }
+    },
+    "requested_torque_nm": {
+      "exceeded_steps": 89,
+      "exceeded_axes": {
+        "left_hip_pitch_joint": {
+          "steps": 2,
+          "first_step": 540,
+          "peak_step": 550,
+          "peak_value": -138.33586323485386,
+          "bounds": [
+            -88.0,
+            88.0
+          ]
+        },
+        "left_knee_joint": {
+          "steps": 8,
+          "first_step": 510,
+          "peak_step": 550,
+          "peak_value": 432.49669549484116,
+          "bounds": [
+            -139.0,
+            139.0
+          ]
+        },
+        "left_ankle_pitch_joint": {
+          "steps": 80,
+          "first_step": 480,
+          "peak_step": 540,
+          "peak_value": -239.84635103118111,
+          "bounds": [
+            -50.0,
+            50.0
+          ]
+        },
+        "right_hip_pitch_joint": {
+          "steps": 2,
+          "first_step": 540,
+          "peak_step": 550,
+          "peak_value": -138.33419306919703,
+          "bounds": [
+            -88.0,
+            88.0
+          ]
+        },
+        "right_knee_joint": {
+          "steps": 8,
+          "first_step": 510,
+          "peak_step": 550,
+          "peak_value": 432.49471173997347,
+          "bounds": [
+            -139.0,
+            139.0
+          ]
+        },
+        "right_ankle_pitch_joint": {
+          "steps": 80,
+          "first_step": 480,
+          "peak_step": 540,
+          "peak_value": -239.84787398477306,
+          "bounds": [
+            -50.0,
+            50.0
+          ]
+        },
+        "waist_pitch_joint": {
+          "steps": 7,
+          "first_step": 541,
+          "peak_step": 542,
+          "peak_value": 62.274788033490864,
+          "bounds": [
+            -50.0,
+            50.0
+          ]
+        },
+        "left_shoulder_pitch_joint": {
+          "steps": 4,
+          "first_step": 555,
+          "peak_step": 556,
+          "peak_value": 29.876448382094466,
+          "bounds": [
+            -25.0,
+            25.0
+          ]
+        },
+        "right_shoulder_pitch_joint": {
+          "steps": 4,
+          "first_step": 555,
+          "peak_step": 556,
+          "peak_value": 29.87530397930319,
+          "bounds": [
+            -25.0,
+            25.0
+          ]
+        }
+      },
+      "peak_absolute": {
+        "axis": "left_knee_joint",
+        "step": 550,
+        "value": 432.49669549484116,
+        "bounds": [
+          -139.0,
+          139.0
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 37,
+        "in_air_until_first_touchdown": 15,
+        "after_first_touchdown": 37
+      }
+    },
+    "measured_velocity_rad_s": {
+      "exceeded_steps": 15,
+      "exceeded_axes": {
+        "left_knee_joint": {
+          "steps": 15,
+          "first_step": 554,
+          "peak_step": 557,
+          "peak_value": 29.923904770987463,
+          "bounds": [
+            -20.0,
+            20.0
+          ]
+        },
+        "right_knee_joint": {
+          "steps": 15,
+          "first_step": 554,
+          "peak_step": 557,
+          "peak_value": 29.924662158646182,
+          "bounds": [
+            -20.0,
+            20.0
+          ]
+        }
+      },
+      "peak_absolute": {
+        "axis": "left_ankle_pitch_joint",
+        "step": 544,
+        "value": -34.594429885553225,
+        "bounds": [
+          -37.0,
+          37.0
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 0,
+        "in_air_until_first_touchdown": 15,
+        "after_first_touchdown": 0
+      }
+    },
+    "measured_torque_nm": {
+      "exceeded_steps": 0,
+      "exceeded_axes": {},
+      "peak_absolute": {
+        "axis": "left_knee_joint",
+        "step": 511,
+        "value": -139.0,
+        "bounds": [
+          -139.0,
+          139.0
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 0,
+        "in_air_until_first_touchdown": 0,
+        "after_first_touchdown": 0
+      }
+    },
+    "measured_position_rad": {
+      "exceeded_steps": 0,
+      "exceeded_axes": {},
+      "peak_absolute": {
+        "axis": "right_knee_joint",
+        "step": 586,
+        "value": 1.6293656285013778,
+        "bounds": [
+          -0.087267,
+          2.8798
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 0,
+        "in_air_until_first_touchdown": 0,
+        "after_first_touchdown": 0
+      }
+    },
+    "target_position_rad": {
+      "exceeded_steps": 0,
+      "exceeded_axes": {},
+      "peak_absolute": {
+        "axis": "left_knee_joint",
+        "step": 560,
+        "value": 1.6,
+        "bounds": [
+          -0.087267,
+          2.8798
+        ]
+      },
+      "exceeded_steps_by_phase": {
+        "before_takeoff": 0,
+        "in_air_until_first_touchdown": 0,
+        "after_first_touchdown": 0
+      }
+    }
+  }
+}

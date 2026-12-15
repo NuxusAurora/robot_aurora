@@ -1,5 +1,7 @@
 """Resolve the pinned G1's coordinates, actuators and collision geometry by name."""
 
+import hashlib
+import json
 from pathlib import Path
 
 import mujoco
@@ -9,6 +11,7 @@ from core.guardian.safety import JointLimits
 
 ASSET_DIR = Path(__file__).resolve().parents[1] / "assets" / "robots" / "unitree_g1"
 SCENE = ASSET_DIR / "scene.xml"
+SIMULATION_LIMITS = ASSET_DIR / "SIMULATION_LIMITS.json"
 
 
 class G1Robot:
@@ -38,14 +41,33 @@ class G1Robot:
                 and np.all(model.actuator_biasprm[:, 0] == 0)
                 and np.all(model.actuator_biasprm[:, 1] == -model.actuator_gainprm[:, 0])):
             raise ValueError("expected limited unit-gear G1 position servos")
-        self.limits = tuple(
-            JointLimits(name=model.joint(j).name, position_rad=tuple(model.jnt_range[j]),
-                        target_rad=(max(model.jnt_range[j, 0], model.actuator_ctrlrange[a, 0]),
-                                    min(model.jnt_range[j, 1], model.actuator_ctrlrange[a, 1])),
-                        torque_nm=tuple(model.actuator_forcerange[a]), stiffness=model.actuator_gainprm[a, 0],
-                        damping=-model.actuator_biasprm[a, 2])
-            for a, j in enumerate(joint_ids)
-        )
+        limits_bytes = SIMULATION_LIMITS.read_bytes()
+        profile = json.loads(limits_bytes)
+        published_joints = profile["joints"]
+        joint_names = [model.joint(j).name for j in joint_ids]
+        if set(joint_names) != published_joints.keys():
+            raise ValueError("G1 actuator joints do not match the pinned Unitree simulation limits")
+        self.joint_limits_sha256 = hashlib.sha256(limits_bytes).hexdigest()
+        self.joint_limits_source = profile["source"]
+
+        limits = []
+        for axis, joint in enumerate(joint_ids):
+            name = joint_names[axis]
+            published = published_joints[name]
+            urdf_low, urdf_high = published["position_rad"]
+            joint_low, joint_high = model.jnt_range[joint]
+            ctrl_low, ctrl_high = model.actuator_ctrlrange[axis]
+            force_low, force_high = model.actuator_forcerange[axis]
+            effort = published["effort_nm"]
+            position = (max(urdf_low, joint_low), min(urdf_high, joint_high))
+            limits.append(JointLimits(
+                name=name, position_rad=position,
+                target_rad=(max(position[0], ctrl_low), min(position[1], ctrl_high)),
+                velocity_rad_s=published["velocity_rad_s"],
+                torque_nm=(max(-effort, force_low), min(effort, force_high)),
+                stiffness=model.actuator_gainprm[axis, 0], damping=-model.actuator_biasprm[axis, 2],
+            ))
+        self.limits = tuple(limits)
         self.joints = [
             {"name": model.joint(j).name, "actuator": model.actuator(a).name,
              "qpos_index": int(model.jnt_qposadr[j]), "qvel_index": int(model.jnt_dofadr[j]),
@@ -65,3 +87,6 @@ class G1Robot:
             if len(ids) != 4:
                 raise ValueError(f"expected four {side} sole collision spheres")
             self.foot_geoms.update({int(geom): side for geom in ids})
+
+        # Apply the same effort bound in the integrator and the Guardian.
+        model.actuator_forcerange[:] = [limit.torque_nm for limit in self.limits]

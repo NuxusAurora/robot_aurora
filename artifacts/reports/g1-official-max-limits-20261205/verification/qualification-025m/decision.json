@@ -1,0 +1,71 @@
+{
+  "passed": false,
+  "model": "09f8ecb3834ac3c462746994b38fe8ea6cc32fbcc98d15593d0557b1602d1276",
+  "min_clearance_m": 0.25,
+  "passed_trials": 0,
+  "trials": [
+    {
+      "seed": 4359,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 30,
+      "clearance_m": 0.005789584522930905,
+      "drift_m": 0.04985999820965091,
+      "quiet_ticks": 1000,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3292208035381202,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 2.011057065654299,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.03483842614670482,
+      "stop_max_angular_rad_s": 0.1398163793152786
+    },
+    {
+      "seed": 7681,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 30,
+      "clearance_m": 0.005797070945632273,
+      "drift_m": 0.04988581049722436,
+      "quiet_ticks": 1000,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3293840944681056,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 2.012751408805197,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.036216623134401285,
+      "stop_max_angular_rad_s": 0.13021179291058588
+    },
+    {
+      "seed": 9653,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 31,
+      "clearance_m": 0.005811160723979113,
+      "drift_m": 0.049965624161617414,
+      "quiet_ticks": 1000,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3296867984609971,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 2.0159884252044837,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.035788080451043716,
+      "stop_max_angular_rad_s": 0.12947989267876506
+    }
+  ],
+  "reasons": [
+    "双脚最低足底离地须达到 0.25 米。"
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "policy": "g1-slope-memory-ten-step-v1",
+  "seeds": [
+    283,
+    311,
+    353
+  ],
+  "arms": [
+    "flat",
+    "weights",
+    "experience"
+  ],
+  "flat_id": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+  "first_sha256": "2e03d36d317df37f0a6ba4377054ba74579b0920ca0744d34ff0593f35b2d727",
+  "history": {
+    "files": {
+      "generation-00.json": "049af37113d037541ce274ced3deb39553fe4e6db2d2543bd6b8432247bc4e94",
+      "generation-01.json": "319cbb703f5ec505d170a9ce2ac00b6dedc12628ad1e70c657346d7ca02aeba3"
+    },
+    "pairs": [
+      {
+        "outcomes": [
+          0.20563079090299166,
+          7.639510989606945
+        ],
+        "physics_ticks": [
+          6500,
+          13500
+        ]
+      },
+      {
+        "outcomes": [
+          0.3455941433035548,
+          0.34869370674829564
+        ],
+        "physics_ticks": [
+          6500,
+          6500
+        ]
+      },
+      {
+        "outcomes": [
+          0.24945056574720154,
+          1.611524327486813
+        ],
+        "physics_ticks": [
+          6500,
+          13500
+        ]
+      },
+      {
+        "outcomes": [
+          0.30793506417048755,
+          1.7095870813530825
+        ],
+        "physics_ticks": [
+          12500,
+          13500
+        ]
+      }
+    ]
+  },
+  "sensitivity": [
+    0.11094794615791116,
+    0.021647912798866416,
+    0.004267055007310633,
+    0.08788710323825491,
+    0.919164910093667,
+    0.04456961910667721,
+    0.05444069831935727,
+    0.035509300926843755,
+    0.003281528333151373,
+    0.09806636647373454,
+    1.0,
+    0.012415074743847444
+  ],
+  "source_sha256": {
+    "core/locomotion/residual_footsteps.py": "256255be78c7f3d5d2fb18fe13e76563ff1efb67cd48828b0293bd093f121b37",
+    "core/locomotion/footsteps.py": "1bfccbc9b7383d83ec5ada2395186daae8bb89328ec6b120ec87da7ed76ec21c",
+    "simulation/walking.py": "936967c0cd5533f647d2be6055b4d6a90c843c60d026a6680625416dbe78027d",
+    "simulation/terrains/catalog.py": "5a9ea6119929bc2edd24ad90a75269a32295b82551d2bffb76dd93b887f6a026",
+    "simulation/motion_env.py": "ad16d9a06f60281ddfae03000241fa9f5e2caf8baf1760f016b13a1a880a6183",
+    "core/evaluator/slope_transfer.py": "7c210391185d776026f5ebc310a42ae4b4928572cd8438b4d20422233da1d533",
+    "core/evaluator/walking.py": "27fea02fe6194e1c2c8cdc0f2b814dd66e4923b7b00aef88b0b7ff62c20642a5",
+    "core/guardian/safety.py": "bc54886b86218853ad41b870512d68f1e55a012ef25867eac8a34b9e7184dba2",
+    "core/locomotion/spinal.py": "3a4495cd3b64a502e97f2e54280be35b84e79f4e072ebbc6d581a1c10046f27c",
+    "assets/robots/unitree_g1/SIMULATION_LIMITS.json": "30f17bec314c228e47b66778925c441adc54557a083b8c8c57699f69dfcddfaf",
+    "evolution/experiments/slope_transfer.py": "23781315b083464ded59f46a6f2b8e3f76b061b499731f1b7d387fdc9906f65d",
+    "scripts/run_slope_transfer.py": "99a08d85af2883ade32153d5cfd67cbbda3bee4759f3a4f26aed7bce9fc7039a",
+    "core/evaluator/slope_memory.py": "8721220534a9312fd40cf4e860335aff5f1856e804457648e3725e3e61377734",
+    "evolution/experiments/slope_memory.py": "3d03deeeac4a96bb62cc8493fc9ef63a4b958562570afe6f8b7c0fc2e6e21700",
+    "scripts/run_slope_memory.py": "41c82bf128e8836c71442c0444877b204d465eb581df7106d40e06ce1d133080",
+    "scripts/trace_slope_support.py": "399676637fd365e2d3de95ccdf09ed62f70cbe0b697eded225cd6a9ef03c1dda"
+  },
+  "generations": 6,
+  "population": 8,
+  "early_submissions": 2,
+  "qualification": [
+    [
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7841000,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7841001,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841002,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841003,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841004,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841005,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7841020,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7841021,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841022,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841023,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841024,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841025,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7841040,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7841041,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841042,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7841043,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841044,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7841045,
+          "first": "right",
+          "steps": 10
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7842000,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7842001,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842002,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842003,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842004,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842005,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7842020,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7842021,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842022,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842023,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842024,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842025,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7842040,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7842041,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842042,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7842043,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842044,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7842045,
+          "first": "right",
+          "steps": 10
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7843000,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7843001,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843002,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843003,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843004,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843005,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7843020,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7843021,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843022,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843023,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843024,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843025,
+          "first": "right",
+          "steps": 10
+        }
+      ],
+      [
+        {
+          "degrees": 2.0,
+          "seed": 7843040,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 2.0,
+          "seed": 7843041,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843042,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 0.0,
+          "seed": 7843043,
+          "first": "right",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843044,
+          "first": "left",
+          "steps": 10
+        },
+        {
+          "degrees": 1.0,
+          "seed": 7843045,
+          "first": "right",
+          "steps": 10
+        }
+      ]
+    ]
+  ],
+  "unseen": [
+    [
+      {
+        "degrees": 1.75,
+        "seed": 7841500,
+        "first": "left",
+        "steps": 10
+      },
+      {
+        "degrees": 1.75,
+        "seed": 7841501,
+        "first": "right",
+        "steps": 10
+      }
+    ],
+    [
+      {
+        "degrees": 1.75,
+        "seed": 7842500,
+        "first": "left",
+        "steps": 10
+      },
+      {
+        "degrees": 1.75,
+        "seed": 7842501,
+        "first": "right",
+        "steps": 10
+      }
+    ],
+    [
+      {
+        "degrees": 1.75,
+        "seed": 7843500,
+        "first": "left",
+        "steps": 10
+      },
+      {
+        "degrees": 1.75,
+        "seed": 7843501,
+        "first": "right",
+        "steps": 10
+      }
+    ]
+  ],
+  "cost": "All completed training and independent qualification physics ticks through first pass; full batches charged; later unseen test reported separately. Failure is right-censored."
+}

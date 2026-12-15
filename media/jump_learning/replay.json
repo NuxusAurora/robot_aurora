@@ -1,0 +1,223 @@
+{
+  "file": "G1-跳跃训练-工作台回放.mp4",
+  "sha256": "f0d881f549c18b681d27adcc0aba613c4b9aee62e4a451dbb69be93c6e3965a7",
+  "size": [
+    1600,
+    900
+  ],
+  "fps": 30,
+  "physics_hz": 500,
+  "capture": "apps.workbench.desktop.Workbench / apps.workbench.camera.Camera / X11 window",
+  "stages": [
+    {
+      "stage": "早期尝试",
+      "actor": "artifacts/reports/workbench/jump-recording-20261205T110646Z/experiment/missions/a367232bf8c34d75a447d3ed47860ef5/round-1/work-098267139fbf47dda67cb98b44032e79/actor.npy",
+      "model": "adf3c1b78cb93b78c5a4859fac04851ff3c3c84b2b0f59a6c170dc31f9c2ff85",
+      "decision": "artifacts/reports/workbench/jump-recording-20261205T110646Z/experiment/missions/a367232bf8c34d75a447d3ed47860ef5/round-1/evaluations/decision.json",
+      "original": null,
+      "replay": {
+        "seed": 4359,
+        "steps": 1325,
+        "initial_quiet_ticks": 250,
+        "flights": 0,
+        "flight_ticks": 0,
+        "clearance_m": 0.0,
+        "drift_m": 0.8958173715984963,
+        "quiet_ticks": 0,
+        "upward_m_s": 0.07197959888442473,
+        "corrective_step": false,
+        "safety_trip": true,
+        "trip_reason": "joint velocity outside range: left_hip_pitch_joint",
+        "interrupted": false
+      },
+      "independent_cases_passed": 0,
+      "spans": [
+        [
+          270,
+          1324,
+          2
+        ]
+      ],
+      "frames": 127,
+      "unique_camera_images": 127,
+      "camera_rectangles": [
+        [
+          446,
+          165,
+          707,
+          530
+        ]
+      ]
+    },
+    {
+      "stage": "续训第一版",
+      "actor": "artifacts/reports/jump-resume-20261205T1128Z/candidate-1/actor.npy",
+      "model": "fc60657123346223328dd693afd020c22ef81d85ff857f34c37b5d442162eb8e",
+      "decision": "artifacts/reports/jump-resume-20261205T1128Z/candidate-1/evaluations/decision.json",
+      "original": null,
+      "replay": {
+        "seed": 4359,
+        "steps": 800,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 16,
+        "clearance_m": 0.002317714762330188,
+        "drift_m": 0.020521667732628514,
+        "quiet_ticks": 0,
+        "upward_m_s": 0.2999839008181473,
+        "corrective_step": true,
+        "safety_trip": true,
+        "trip_reason": "joint velocity outside range: left_ankle_pitch_joint",
+        "interrupted": false
+      },
+      "independent_cases_passed": 0,
+      "spans": [
+        [
+          330,
+          675,
+          4
+        ],
+        [
+          675,
+          750,
+          12
+        ],
+        [
+          750,
+          799,
+          4
+        ]
+      ],
+      "frames": 150,
+      "unique_camera_images": 150,
+      "camera_rectangles": [
+        [
+          446,
+          165,
+          707,
+          530
+        ]
+      ]
+    },
+    {
+      "stage": "续训第二版",
+      "actor": "artifacts/reports/jump-resume-20261205T1128Z/candidate-2/actor.npy",
+      "model": "302f4eb0501977114712c91501415eb7799d9f836d1899228fa251c21bf6c3e9",
+      "decision": "artifacts/reports/jump-resume-20261205T1128Z/candidate-2/evaluations/decision.json",
+      "original": null,
+      "replay": {
+        "seed": 9653,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 29,
+        "clearance_m": 0.00534546683864198,
+        "drift_m": 0.04721835422447575,
+        "quiet_ticks": 982,
+        "upward_m_s": 0.3322611384012016,
+        "corrective_step": false,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false
+      },
+      "independent_cases_passed": 2,
+      "spans": [
+        [
+          340,
+          688,
+          4
+        ],
+        [
+          688,
+          807,
+          8
+        ],
+        [
+          807,
+          1038,
+          2
+        ],
+        [
+          1038,
+          1305,
+          1
+        ]
+      ],
+      "frames": 186,
+      "unique_camera_images": 186,
+      "camera_rectangles": [
+        [
+          446,
+          165,
+          707,
+          530
+        ]
+      ]
+    },
+    {
+      "stage": "续训第三版",
+      "actor": "artifacts/reports/jump-resume-20261205T1128Z/candidate-3/actor.npy",
+      "model": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473",
+      "decision": "artifacts/reports/jump-resume-20261205T1128Z/candidate-3/evaluations/decision.json",
+      "original": "artifacts/reports/jump-resume-20261205T1128Z/original-replay.json",
+      "replay": {
+        "seed": 73109,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 29,
+        "clearance_m": 0.005293748555030735,
+        "drift_m": 0.0469294446954631,
+        "quiet_ticks": 1000,
+        "upward_m_s": 0.33112262374144097,
+        "corrective_step": false,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false
+      },
+      "independent_cases_passed": 3,
+      "spans": [
+        [
+          260,
+          650,
+          2
+        ],
+        [
+          650,
+          728,
+          4
+        ],
+        [
+          728,
+          786,
+          15
+        ],
+        [
+          786,
+          990,
+          3
+        ],
+        [
+          990,
+          1250,
+          1
+        ],
+        [
+          1250,
+          2250,
+          1
+        ]
+      ],
+      "frames": 232,
+      "unique_camera_images": 232,
+      "camera_rectangles": [
+        [
+          446,
+          165,
+          707,
+          530
+        ]
+      ]
+    }
+  ]
+}

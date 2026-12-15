@@ -1,0 +1,73 @@
+{
+  "passed": false,
+  "model": "9ba4f7d42369ea5002495a1fe51dfabe47a96cd02918d11775bdc2e83c88a73b",
+  "min_clearance_m": 0.25,
+  "passed_trials": 0,
+  "trials": [
+    {
+      "seed": 4359,
+      "steps": 782,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 33,
+      "clearance_m": 0.010225525976769144,
+      "drift_m": 0.07638292694431707,
+      "quiet_ticks": 0,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3471845736438734,
+      "corrective_step": false,
+      "safety_trip": true,
+      "trip_reason": "requested torque outside range: left_ankle_pitch_joint",
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 3.1879660753844874,
+      "fastest_joint": "left_ankle_pitch_joint",
+      "stop_max_linear_m_s": null,
+      "stop_max_angular_rad_s": null
+    },
+    {
+      "seed": 7681,
+      "steps": 782,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 34,
+      "clearance_m": 0.010356619666253966,
+      "drift_m": 0.07638180517730368,
+      "quiet_ticks": 0,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3476676913828106,
+      "corrective_step": false,
+      "safety_trip": true,
+      "trip_reason": "requested torque outside range: left_ankle_pitch_joint",
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 3.174335164182607,
+      "fastest_joint": "left_ankle_pitch_joint",
+      "stop_max_linear_m_s": null,
+      "stop_max_angular_rad_s": null
+    },
+    {
+      "seed": 9653,
+      "steps": 782,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 34,
+      "clearance_m": 0.0103461674175849,
+      "drift_m": 0.0779310713572899,
+      "quiet_ticks": 0,
+      "first_body_contact_step": null,
+      "upward_m_s": 0.3495931210920809,
+      "corrective_step": false,
+      "safety_trip": true,
+      "trip_reason": "requested torque outside range: left_ankle_pitch_joint",
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 3.352240024070153,
+      "fastest_joint": "left_ankle_pitch_joint",
+      "stop_max_linear_m_s": null,
+      "stop_max_angular_rad_s": null
+    }
+  ],
+  "reasons": [
+    "仿真中断或 Guardian 停机。",
+    "双脚最低足底离地须达到 0.25 米。",
+    "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+  ]
+}

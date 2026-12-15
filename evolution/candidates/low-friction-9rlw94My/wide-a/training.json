@@ -1,0 +1,39 @@
+{
+  "method": "supervised continuation using real low-friction trajectories and offline perturbed feedback labels",
+  "friction": 0.4,
+  "seed": 61231,
+  "updates": [
+    4000,
+    12000,
+    24000
+  ],
+  "learning_rate": 0.0005,
+  "parent": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt",
+  "parent_sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f",
+  "reference": "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/reference.npz",
+  "reference_sha256": "f795e43e2f371755bc9a7f60b62c5da2a78bd28fe4897638ec9d497f836e7b30",
+  "source_sha256": "47940475cc426decd55d8f5950f0129a2664d6c058bc93d2ad5833fb842ee918",
+  "helper_sha256": "fbb07480058344320216357d140c2b187678cc4fc8957e414e900192b685ed6a",
+  "training_rows": 45992,
+  "teacher_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100300.npz": "e3aeeab14da66521b37422b3810636818774268f27e13befe559a2f2df06964e",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100301.npz": "e4a75c3f788bf810cc7a15ed4032dd8120c22bb9e940f0c5a236c9379026b589",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100302.npz": "ec577bdc116440e5fc16c5db4facc151ed58c48e504094991837f6e8b610e1c8",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100303.npz": "fafc63403faac43d0d296b5b1da05d882293836b4fb7eff379ec23d2d2d85689",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100304.npz": "fc4539c82bd6f961b7950fd7f3e735549004833435ca0bc02dcf657036b7adcf",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100305.npz": "917edced6e2c4a354c6332e54c3f4dea0b0950489ed6280dccc29134d68d4a76",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100306.npz": "933e92d2aab66f35c6aa0d090e89648fc0356d473c8de33262b9bbf7ff8f8d4f",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100307.npz": "9da68a49c9f16c798d985896775a42b8d4ea1d2846e4aa5e35f1b5b9dec90268"
+  },
+  "heldout_rows": 10432,
+  "heldout_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100308.npz": "e5de8b2e04fa350f80cc5e0fc7ba783ce0a8d7e854e6cd4774cf7246ff15a164",
+    "artifacts/reports/nb08/low-friction-9rlw94My/wide-a/seed-6100309.npz": "2a84b96495853afcd82e9c42972154560b553a65b1c30ab97934b066df9c9c0b"
+  },
+  "old_states_relabelled": {
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1000.npz": "3192868a232b0cb9fad5adb80cc73b30790a5f321da18faec8547984e2fb05b8",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1001.npz": "b357f6facea87e234b0a526916fac83afc8f3d829017e6418556aeb58a367ffe",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1002.npz": "4bc0f8b8ae60cbba32dd30daa04b8924ae5e191092d143e4883e17026151c08c",
+    "/home/nuxusaurora/code/robot_aurora/artifacts/reports/nb08/teacher-demonstrations-v1/seed-1003.npz": "4180d31c9a3484209134766e6250549fcff88da762021fcc58754a530ce0d0b7"
+  }
+}

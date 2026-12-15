@@ -1,0 +1,21 @@
+{
+  "files": {
+    "actor.pt": {
+      "original_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869",
+      "reproduced_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869"
+    },
+    "demonstrations.npz": {
+      "original_sha256": "87807d8882b774600980d10b82002d0c8b6a6c9e12078e5e0b39b3543af1f80c",
+      "reproduced_sha256": "87807d8882b774600980d10b82002d0c8b6a6c9e12078e5e0b39b3543af1f80c"
+    },
+    "rollouts.jsonl": {
+      "original_sha256": "6b010bce463d538dfd35a742669607f245abeffd6d567ab3df4ef6408adecbbc",
+      "reproduced_sha256": "6b010bce463d538dfd35a742669607f245abeffd6d567ab3df4ef6408adecbbc"
+    }
+  },
+  "sources": {
+    "scripts/train_step_stop.py": "447e521f20cf7fa17f6f706e121a3b3d993132d4c5a1837ee2bdd1ea99fdd3a5",
+    "simulation/step_stop.py": "b6543d1f5c145431d5a4ddd27b45871223cb6bab591d8fd58a2673cdfab958a5",
+    "core/locomotion/stopping.py": "6db27ffe231c0f9753b3cfe922562e174458c36071bb46567d47e130a980adc3"
+  }
+}

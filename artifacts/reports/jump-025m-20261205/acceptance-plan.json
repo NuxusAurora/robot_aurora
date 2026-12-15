@@ -1,0 +1,37 @@
+{
+  "instruction": "下一轮训练跳跃高度至少要有0.25米",
+  "min_clearance_m": 0.25,
+  "original_seed": 73109,
+  "independent_seeds": [
+    4359,
+    7681,
+    9653
+  ],
+  "extra_frozen_seeds": [
+    680421,
+    680422,
+    680423,
+    680424,
+    680425,
+    680426,
+    680427,
+    680428,
+    680429,
+    680430,
+    680431,
+    680432,
+    680433,
+    680434,
+    680435,
+    680436
+  ],
+  "flight_ticks": 10,
+  "max_horizontal_drift_m": 0.05,
+  "stop_quiet_ticks": 1000,
+  "max_corrective_steps": 0,
+  "safety_trip_allowed": false,
+  "surface": "standard",
+  "physics_timestep_s": 0.002,
+  "metric": "peak of the minimum bottom height of all eight sole collision spheres during a single sustained unsupported flight",
+  "parent": "43239afce000b98534d55c21706e764ea94037bd222f20d7e1f3036acf647473"
+}

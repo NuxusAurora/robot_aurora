@@ -1,0 +1,643 @@
+{
+  "title": "G1 历史跳跃失败回放",
+  "selection": "选取 10 次有冻结权重和原始记录的失败。五次来自 Guardian 启用的试验，五次来自停用关节运动否决的隔离试验。",
+  "mujoco_version": "4.1.0",
+  "ffmpeg_version": "6.1.1-3ubuntu5",
+  "recordings": [
+    {
+      "case": 1,
+      "title": "起跳高度不足",
+      "result_caption": "落地站稳，足底离地未达 25 cm",
+      "original_report": "artifacts/reports/jump-025m-20261205/workbench/decision.json",
+      "frozen_weights": "artifacts/reports/jump-025m-20261205/workbench/actor.npy",
+      "frozen_weights_sha256": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+      "seed": 4359,
+      "guardian_joint_motion_veto": true,
+      "experiment_correction_gain": null,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 30,
+        "clearance_m": 0.00573397022431407,
+        "drift_m": 0.04911877351884611,
+        "quiet_ticks": 1000,
+        "first_body_contact_step": null,
+        "upward_m_s": 0.3286899433346246,
+        "corrective_step": false,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 1.9840009789732926,
+        "fastest_joint": "left_knee_joint",
+        "stop_max_linear_m_s": 0.033543274290777574,
+        "stop_max_angular_rad_s": 0.14181839562012397
+      },
+      "failed_qualification_checks": [
+        "双脚最低足底离地须达到 0.25 米。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          738,
+          768
+        ]
+      ],
+      "clearance_peak_physics_step": 757,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "01-below-height.mp4",
+        "sha256": "501791e4994b0cb951486f6eac6a55e574daca27190b681bb2618375984f7c88",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 151,
+        "first_body_contact_video_frame": null,
+        "final_state_video_frame": 450
+      }
+    },
+    {
+      "case": 2,
+      "title": "落地后失稳",
+      "result_caption": "Guardian 停机 · 腰俯仰请求力矩超限",
+      "original_report": "artifacts/reports/jump-takeoff-only-20261205/post-landing-height.json",
+      "frozen_weights": "artifacts/reports/jump-takeoff-only-20261205/verified-search/height.npy",
+      "frozen_weights_sha256": "827acc746c322a71eace523d55208b25ba24b6ecbdcba96d846774ec00a3b202",
+      "seed": 4359,
+      "guardian_joint_motion_veto": true,
+      "experiment_correction_gain": null,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 1199,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 31,
+        "clearance_m": 0.009134414182102014,
+        "drift_m": 0.8374135244530763,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 1195,
+        "upward_m_s": 0.3204262117213361,
+        "corrective_step": true,
+        "safety_trip": true,
+        "trip_reason": "requested torque outside range: waist_pitch_joint",
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 5.871483108512341,
+        "fastest_joint": "waist_pitch_joint",
+        "stop_max_linear_m_s": null,
+        "stop_max_angular_rad_s": null
+      },
+      "failed_qualification_checks": [
+        "仿真中断或 Guardian 停机。",
+        "检测到双脚以外的部位接地承重。",
+        "双脚最低足底离地须达到 0.25 米。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          735,
+          766
+        ]
+      ],
+      "clearance_peak_physics_step": 757,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "5.520000",
+        "nb_frames": "276",
+        "file": "02-waist-trip.mp4",
+        "sha256": "ca205c6dbba095ed76de812598389e1ecf5b029dcdca7257723eb6ca9bd105b6",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 151,
+        "first_body_contact_video_frame": 239,
+        "final_state_video_frame": 240
+      }
+    },
+    {
+      "case": 3,
+      "title": "下蹲起跳后摔倒",
+      "result_caption": "Guardian 停机 · 左腕俯仰请求力矩超限",
+      "original_report": "artifacts/reports/jump-squat-20261205/official-025m/decision.json",
+      "frozen_weights": "artifacts/reports/jump-squat-20261205/height/technique.npy",
+      "frozen_weights_sha256": "f92a288b4610d3095c8ae10cde499f002eab67b760a14625ad65dbba9a7251ca",
+      "seed": 4359,
+      "guardian_joint_motion_veto": true,
+      "experiment_correction_gain": null,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 2030,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 15,
+        "clearance_m": 0.004147879652754948,
+        "drift_m": 0.85309948854017,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 2027,
+        "upward_m_s": 0.2864183117512645,
+        "corrective_step": true,
+        "safety_trip": true,
+        "trip_reason": "requested torque outside range: left_wrist_pitch_joint",
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 2.8476364848218196,
+        "fastest_joint": "left_ankle_pitch_joint",
+        "stop_max_linear_m_s": 3.4925670557052935,
+        "stop_max_angular_rad_s": 4.25960674353074
+      },
+      "failed_qualification_checks": [
+        "仿真中断或 Guardian 停机。",
+        "检测到双脚以外的部位接地承重。",
+        "双脚最低足底离地须达到 0.25 米。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          1014,
+          1029
+        ]
+      ],
+      "clearance_peak_physics_step": 1025,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "8.840000",
+        "nb_frames": "442",
+        "file": "03-wrist-trip.mp4",
+        "sha256": "f22b54f8256d7114e15b75eee738f69820eb8546e6058e8cd960d2040530936a",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 205,
+        "first_body_contact_video_frame": 406,
+        "final_state_video_frame": 406
+      }
+    },
+    {
+      "case": 4,
+      "title": "落地后踝部保护停机",
+      "result_caption": "Guardian 停机 · 左踝俯仰请求力矩超限",
+      "original_report": "artifacts/reports/jump-vertical-025m-20261205/refinement/qualification-sole/decision.json",
+      "frozen_weights": "artifacts/reports/jump-vertical-025m-20261205/refinement/sole.npy",
+      "frozen_weights_sha256": "08b831c25da4aef0a9ed860a1d5b8720b9e3258d2afae356daa314a95b395951",
+      "seed": 4359,
+      "guardian_joint_motion_veto": true,
+      "experiment_correction_gain": null,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 782,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 33,
+        "clearance_m": 0.010366042270749654,
+        "drift_m": 0.0764697155842343,
+        "quiet_ticks": 0,
+        "first_body_contact_step": null,
+        "upward_m_s": 0.3455630727696732,
+        "corrective_step": false,
+        "safety_trip": true,
+        "trip_reason": "requested torque outside range: left_ankle_pitch_joint",
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 3.2464102939983195,
+        "fastest_joint": "left_ankle_pitch_joint",
+        "stop_max_linear_m_s": null,
+        "stop_max_angular_rad_s": null
+      },
+      "failed_qualification_checks": [
+        "仿真中断或 Guardian 停机。",
+        "双脚最低足底离地须达到 0.25 米。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          735,
+          768
+        ]
+      ],
+      "clearance_peak_physics_step": 759,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "3.860000",
+        "nb_frames": "193",
+        "file": "04-ankle-trip.mp4",
+        "sha256": "73437c010a9c4f9bf237ae9a22a7715cbafe3fe625f7512815bca39e4929046b",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 152,
+        "first_body_contact_video_frame": null,
+        "final_state_video_frame": 157
+      }
+    },
+    {
+      "case": 5,
+      "title": "未形成有效腾空",
+      "result_caption": "Guardian 停机 · 左肩俯仰请求力矩超限",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/production-evaluator/decision.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/landing/balanced.npy",
+      "frozen_weights_sha256": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+      "seed": 9653,
+      "guardian_joint_motion_veto": true,
+      "experiment_correction_gain": null,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 9653,
+        "steps": 1233,
+        "initial_quiet_ticks": 250,
+        "flights": 0,
+        "flight_ticks": 0,
+        "clearance_m": 0.0,
+        "drift_m": 0.9477760753834801,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 1230,
+        "upward_m_s": 0.25862016076296296,
+        "corrective_step": false,
+        "safety_trip": true,
+        "trip_reason": "requested torque outside range: left_shoulder_pitch_joint",
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 4.4442690874999204,
+        "fastest_joint": "left_ankle_pitch_joint",
+        "stop_max_linear_m_s": null,
+        "stop_max_angular_rad_s": null
+      },
+      "failed_qualification_checks": [
+        "仿真中断或 Guardian 停机。",
+        "须测到一次持续至少 20 毫秒的双脚离地。",
+        "检测到双脚以外的部位接地承重。",
+        "双脚最低足底离地须达到 0.25 米。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [],
+      "clearance_peak_physics_step": null,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "5.660000",
+        "nb_frames": "283",
+        "file": "05-no-takeoff.mp4",
+        "sha256": "65d2dedf9263688b12b5a3ae632811ce646fad4d958253ba8d597e604244632d",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": null,
+        "first_body_contact_video_frame": 246,
+        "final_state_video_frame": 247
+      }
+    },
+    {
+      "case": 6,
+      "title": "越过高度门槛后摔倒",
+      "result_caption": "非足部触地，未恢复站稳",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/standard-amplitude/independent-height.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/standard-amplitude/height.npy",
+      "frozen_weights_sha256": "1ed2871f7d1d38b133580ed536efc2dfa95852bf489a5bb82f4ff5e887402854",
+      "seed": 7681,
+      "guardian_joint_motion_veto": false,
+      "experiment_correction_gain": 1.0,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 7681,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 3,
+        "flight_ticks": 263,
+        "clearance_m": 0.26259500491212173,
+        "drift_m": 0.6438360105468606,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 901,
+        "upward_m_s": 2.01890452646121,
+        "corrective_step": true,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 23.365734088137533,
+        "fastest_joint": "right_ankle_pitch_joint",
+        "stop_max_linear_m_s": 0.005639315709499601,
+        "stop_max_angular_rad_s": 0.05688737517844441
+      },
+      "failed_qualification_checks": [
+        "须测到一次持续至少 20 毫秒的双脚离地。",
+        "检测到双脚以外的部位接地承重。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          492,
+          529
+        ],
+        [
+          603,
+          866
+        ],
+        [
+          889,
+          901
+        ]
+      ],
+      "clearance_peak_physics_step": 723,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "06-original-amplitude.mp4",
+        "sha256": "e83c3564914efb7f0b6bfc2967138084b947b04bbf9aeb9172a409ec21d98abe",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 145,
+        "first_body_contact_video_frame": 181,
+        "final_state_video_frame": 450
+      }
+    },
+    {
+      "case": 7,
+      "title": "腾空后后仰触地",
+      "result_caption": "首次腾空以非足部触地结束",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/expanded/independent-height.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/expanded/height.npy",
+      "frozen_weights_sha256": "54d00ef76844a9c14277bcd379f8b7ab7d7dd7c75303d7d1f76f3f3a527b2041",
+      "seed": 4359,
+      "guardian_joint_motion_veto": false,
+      "experiment_correction_gain": 2.0,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 1,
+        "flight_ticks": 161,
+        "clearance_m": 0.6270823408961503,
+        "drift_m": 0.7192108402832779,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 827,
+        "upward_m_s": 1.7631509811224961,
+        "corrective_step": true,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 20.92031974442798,
+        "fastest_joint": "right_knee_joint",
+        "stop_max_linear_m_s": 0.0026775776736900478,
+        "stop_max_angular_rad_s": 0.03406546206429272
+      },
+      "failed_qualification_checks": [
+        "检测到双脚以外的部位接地承重。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          666,
+          827
+        ]
+      ],
+      "clearance_peak_physics_step": 826,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "07-high-jump-fall.mp4",
+        "sha256": "b95adb96c61700a92fde384ec7d68313f60090069bdde32940c62c3986e6bac2",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 165,
+        "first_body_contact_video_frame": 166,
+        "final_state_video_frame": 450
+      }
+    },
+    {
+      "case": 8,
+      "title": "水平偏移过大且落地失稳",
+      "result_caption": "最大水平偏移 149.76 cm，未恢复站稳",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/expanded/independent-impulse.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/expanded/impulse.npy",
+      "frozen_weights_sha256": "bac2222245d6a21713a75bf846e96f353c8db2a8baf134a48ef79d4711533643",
+      "seed": 7681,
+      "guardian_joint_motion_veto": false,
+      "experiment_correction_gain": 2.0,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 7681,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 2,
+        "flight_ticks": 250,
+        "clearance_m": 0.33833834704836235,
+        "drift_m": 1.4975626705877731,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 1111,
+        "upward_m_s": 2.506659906740393,
+        "corrective_step": true,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 28.00556196571995,
+        "fastest_joint": "right_ankle_pitch_joint",
+        "stop_max_linear_m_s": 0.002773975419694019,
+        "stop_max_angular_rad_s": 0.03328292715935777
+      },
+      "failed_qualification_checks": [
+        "须测到一次持续至少 20 毫秒的双脚离地。",
+        "检测到双脚以外的部位接地承重。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          637,
+          887
+        ],
+        [
+          925,
+          1095
+        ]
+      ],
+      "clearance_peak_physics_step": 757,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "08-forward-drift.mp4",
+        "sha256": "a6fe6242149ccd4e435502802c5c76ccd6da918bc61fa20d4a4a303a64f3f06e",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 151,
+        "first_body_contact_video_frame": 223,
+        "final_state_video_frame": 450
+      }
+    },
+    {
+      "case": 9,
+      "title": "同一权重在初态 4359 落地失稳",
+      "result_caption": "非足部触地，未恢复站稳",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/proof-balanced.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/landing/balanced.npy",
+      "frozen_weights_sha256": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+      "seed": 4359,
+      "guardian_joint_motion_veto": false,
+      "experiment_correction_gain": 2.0,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 4359,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 2,
+        "flight_ticks": 189,
+        "clearance_m": 0.29289514943815875,
+        "drift_m": 0.6063630091190495,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 1352,
+        "upward_m_s": 2.1878702303904882,
+        "corrective_step": true,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 34.79502327588382,
+        "fastest_joint": "left_ankle_pitch_joint",
+        "stop_max_linear_m_s": 3.5332637716692763,
+        "stop_max_angular_rad_s": 8.092550662909678
+      },
+      "failed_qualification_checks": [
+        "须测到一次持续至少 20 毫秒的双脚离地。",
+        "检测到双脚以外的部位接地承重。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          533,
+          722
+        ],
+        [
+          778,
+          923
+        ]
+      ],
+      "clearance_peak_physics_step": 625,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "09-landing-fall-4359.mp4",
+        "sha256": "289cce04366f42d0f3bf02b002b9d988f72436167b736a170bce3fae0c990e1b",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 125,
+        "first_body_contact_video_frame": 271,
+        "final_state_video_frame": 450
+      }
+    },
+    {
+      "case": 10,
+      "title": "同一权重在初态 7681 落地失稳",
+      "result_caption": "非足部触地，未恢复站稳",
+      "original_report": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/proof-balanced.json",
+      "frozen_weights": "artifacts/reports/jump-mujoco-without-motion-veto-20261205/landing/balanced.npy",
+      "frozen_weights_sha256": "1572ccb1d1513fc51e9f7d0fda4a2f770d101b816ad7e76621e3ba7ada04dc09",
+      "seed": 7681,
+      "guardian_joint_motion_veto": false,
+      "experiment_correction_gain": 2.0,
+      "height_target_m": 0.25,
+      "replay_matches_recorded_physics_metrics": true,
+      "replay": {
+        "seed": 7681,
+        "steps": 2250,
+        "initial_quiet_ticks": 250,
+        "flights": 2,
+        "flight_ticks": 190,
+        "clearance_m": 0.2959929073074662,
+        "drift_m": 0.6113548590355635,
+        "quiet_ticks": 0,
+        "first_body_contact_step": 1403,
+        "upward_m_s": 2.2076487121438606,
+        "corrective_step": true,
+        "safety_trip": false,
+        "trip_reason": null,
+        "interrupted": false,
+        "peak_verified_joint_speed_rad_s": 34.78790766878434,
+        "fastest_joint": "right_ankle_pitch_joint",
+        "stop_max_linear_m_s": 3.5390615555606826,
+        "stop_max_angular_rad_s": 7.605430635981318
+      },
+      "failed_qualification_checks": [
+        "须测到一次持续至少 20 毫秒的双脚离地。",
+        "检测到双脚以外的部位接地承重。",
+        "落地后出现补步、原地偏移超出 5 厘米，或未连续站稳 2 秒。"
+      ],
+      "physics_timestep_s": 0.002,
+      "measured_flight_step_ranges": [
+        [
+          533,
+          723
+        ],
+        [
+          778,
+          921
+        ]
+      ],
+      "clearance_peak_physics_step": 626,
+      "video": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 720,
+        "r_frame_rate": "50/1",
+        "duration": "9.720000",
+        "nb_frames": "486",
+        "file": "10-landing-fall-7681.mp4",
+        "sha256": "b5cb76befa375db3b4a69904652ce2b1141c24f493047b316e702019aae96c6d",
+        "playback_speed": 0.5,
+        "decoded_all_frames_without_error": true,
+        "clearance_peak_video_frame": 125,
+        "first_body_contact_video_frame": 281,
+        "final_state_video_frame": 450
+      }
+    }
+  ],
+  "comparison_with_previous_video": {
+    "reference_video": "../jump-mujoco-without-motion-veto-20261205/g1-takeoff-9653.mp4",
+    "reference_seed": 9653,
+    "same_frozen_weights_and_isolated_setup": [
+      9,
+      10
+    ]
+  },
+  "visual_review": "逐段抽检准备、最大足底间隙或动作中段、失败发生及末帧画面。"
+}

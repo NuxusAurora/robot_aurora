@@ -1,0 +1,3938 @@
+{
+  "best": "013-047",
+  "trials": [
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846449983166116,
+        "hip_flex": 0.37790481624410244,
+        "knee_flex": 0.8534793715133735,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7721518987341772,
+        "push_rise": 0.03837790328961843,
+        "hip_extension": 0.35416573221163206,
+        "knee_extension": 0.24785998942624066,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.44718482231625256,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9904841335281223,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10712951114045771,
+        "max_foot_drift_m": 0.004201660174024102,
+        "push_reversal_m": 0.008370746946588126,
+        "bottom_loads_n": [
+          130.18684959322562,
+          82.07432431664637,
+          130.03772344840718,
+          81.95248695011286
+        ],
+        "reversal_steps": [
+          926,
+          973
+        ],
+        "pelvis_drop_m": 0.05768569738100726,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4545851985252276,
+          4.718380308200392,
+          8.867304978243663
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.19503734394738836,
+        "release_attempt": {
+          "air_s": 0.046,
+          "gap_m": 0.0012641131996813703,
+          "vz": 0.18554402098758907,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.26973511058679106,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26973511058679106,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665000812003,
+        "hip_flex": 0.37727888020310346,
+        "knee_flex": 0.8537375224583796,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8108108108108109,
+        "push_rise": 0.035862332830904675,
+        "hip_extension": 0.35760614699037985,
+        "knee_extension": 0.21161756750382166,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.062,
+        "leg_work_share": 0.4345391323558152,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9762957112272431,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.10577754354146215,
+        "max_foot_drift_m": 0.004017118175276141,
+        "push_reversal_m": 0.012836399775122964,
+        "bottom_loads_n": [
+          131.07157869346398,
+          82.05065042071706,
+          130.9223863771099,
+          81.93096532116544
+        ],
+        "reversal_steps": [
+          924,
+          975
+        ],
+        "pelvis_drop_m": 0.05768226928442666,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4423808469645434,
+          4.653373261037675,
+          9.233624720397469
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.24160515992929577,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.0014300688598929317,
+          "vz": 0.22820168346580136,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.31121866342711124,
+        "apex_vs_standing_m": -0.00807868185340288
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.22820168346580136,
+        "air_ms": 48.0,
+        "clearance_m": 0.0014300688598929317,
+        "com_rise_m": 0.002429316322181685,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1032,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.22820168346580136,
+          "air_ms": 48.0,
+          "clearance_m": 0.0014300688598929317,
+          "com_rise_m": 0.002429316322181685,
+          "takeoff_com_z_m": 0.6829214468327038,
+          "apex_com_z_m": 0.6853507631548855
+        },
+        "takeoff_com_z_m": 0.6829214468327038,
+        "apex_com_z_m": 0.6853507631548855,
+        "max_ground_upward_m_s": 0.31121866342711124,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04693792961595844,
+        "hip_flex": 0.38605799509960226,
+        "knee_flex": 0.8546468042133034,
+        "descent_whole_foot": 0.977116704805492,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.5934065934065934,
+        "push_rise": 0.04551597681647923,
+        "hip_extension": 0.16357348370907412,
+        "knee_extension": 0.3644718090058244,
+        "coordinated_extension_s": 0.194,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.47510620384407093,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "early_push_whole_foot",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9116019497249276,
+        "bottom_step": 769,
+        "last_support_step": 1239,
+        "push_duration_s": 0.9400000000000001,
+        "max_ground_tilt_rad": 0.2315309188964238,
+        "max_foot_drift_m": 0.007076579527074006,
+        "push_reversal_m": 0.01558242613837657,
+        "bottom_loads_n": [
+          147.42671313177027,
+          48.724800898474506,
+          147.26607249851872,
+          48.640009593824104
+        ],
+        "reversal_steps": [
+          916,
+          981
+        ],
+        "pelvis_drop_m": 0.05791907208775782,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.693365078025604,
+          8.288712340544565,
+          14.342502461744056
+        ],
+        "last_loaded_extension_to_release_s": 0.342,
+        "peak_push_step": 995,
+        "unload_step": 1007,
+        "upward_unload": 0.13854462468673426,
+        "release_attempt": {
+          "air_s": 0.002,
+          "gap_m": 4.8669502085469e-05,
+          "vz": 0.2644937060416138,
+          "step": 995
+        },
+        "peak_push_speed_m_s": 0.2644937060416138,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2472828627200825,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04670165808748339,
+        "hip_flex": 0.40413229795121014,
+        "knee_flex": 0.8497105779733685,
+        "descent_whole_foot": 0.9727891156462585,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7349397590361446,
+        "push_rise": 0.03760362595942679,
+        "hip_extension": 0.32205321806547416,
+        "knee_extension": 0.23165596792518062,
+        "coordinated_extension_s": 0.092,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.43819147406131326,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share"
+        ],
+        "ordered_score": 0.9835839016519459,
+        "bottom_step": 773,
+        "last_support_step": 1016,
+        "push_duration_s": 0.486,
+        "max_ground_tilt_rad": 0.1762675513164316,
+        "max_foot_drift_m": 0.006390825670825792,
+        "push_reversal_m": 0.006255617324791074,
+        "bottom_loads_n": [
+          136.33634551674058,
+          50.69133463174158,
+          136.18731112525228,
+          50.61441474984366
+        ],
+        "reversal_steps": [
+          936,
+          972
+        ],
+        "pelvis_drop_m": 0.05752278327238913,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.737105440374972,
+          3.9535233193476533,
+          8.57810455841229
+        ],
+        "last_loaded_extension_to_release_s": 0.016,
+        "peak_push_step": 903,
+        "unload_step": 909,
+        "upward_unload": 0.16622374468777695,
+        "release_attempt": {
+          "air_s": 0.012,
+          "gap_m": -0.0004278154069817337,
+          "vz": 0.10493259977706396,
+          "step": 1011
+        },
+        "peak_push_speed_m_s": 0.2453949365465633,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2453949365465633,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846449930040945,
+        "hip_flex": 0.37790483470812347,
+        "knee_flex": 0.8534793738453998,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7721518987341772,
+        "push_rise": 0.03783470280047474,
+        "hip_extension": 0.3680388757170722,
+        "knee_extension": 0.20135716230886525,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.064,
+        "leg_work_share": 0.42566766143169954,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.971396997674905,
+        "bottom_step": 770,
+        "last_support_step": 1012,
+        "push_duration_s": 0.484,
+        "max_ground_tilt_rad": 0.10701428917683709,
+        "max_foot_drift_m": 0.006485644710494674,
+        "push_reversal_m": 0.013328143205048604,
+        "bottom_loads_n": [
+          130.18686122211287,
+          82.0743103676117,
+          130.03773507933136,
+          81.95247300483598
+        ],
+        "reversal_steps": [
+          928,
+          974
+        ],
+        "pelvis_drop_m": 0.05768569756219821,
+        "min_upward_load_bw": 0.03403814905407399,
+        "positive_work_hip_knee_ankle_j": [
+          2.5029255274441975,
+          5.043179429055525,
+          10.181586480333873
+        ],
+        "last_loaded_extension_to_release_s": 0.008,
+        "peak_push_step": 1001,
+        "unload_step": 1012,
+        "upward_unload": 0.15976480770701798,
+        "release_attempt": {
+          "air_s": 0.036000000000000004,
+          "gap_m": 0.0011690872680495236,
+          "vz": 0.1405073639835184,
+          "step": 1013
+        },
+        "peak_push_speed_m_s": 0.29841480075732124,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.29841480075732124,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.047138337659298535,
+        "hip_flex": 0.37513226174135605,
+        "knee_flex": 0.8543352444181739,
+        "descent_whole_foot": 0.9658314350797267,
+        "bottom_whole_foot": 1.0,
+        "early_push_whole_foot": 0.7590361445783133,
+        "push_rise": 0.037841937264557424,
+        "hip_extension": 0.35925114997154967,
+        "knee_extension": 0.23890734567097083,
+        "coordinated_extension_s": 0.08,
+        "late_extension_s": 0.062,
+        "leg_work_share": 0.4030763292912939,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9801485034388726,
+        "bottom_step": 771,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47200000000000003,
+        "max_ground_tilt_rad": 0.09688946366437179,
+        "max_foot_drift_m": 0.0038509439450809956,
+        "push_reversal_m": 0.01277863575644178,
+        "bottom_loads_n": [
+          136.79391997844021,
+          75.2306334025697,
+          136.64176443285461,
+          75.11349247771443
+        ],
+        "reversal_steps": [
+          936,
+          975
+        ],
+        "pelvis_drop_m": 0.05797310692155255,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.252361756853925,
+          4.818826240778288,
+          10.471861503848261
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.2310918116417417,
+        "release_attempt": {
+          "air_s": 0.052000000000000005,
+          "gap_m": 0.0017557831349317822,
+          "vz": 0.23229622471349673,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.3066974553049229,
+        "apex_vs_standing_m": -0.006311340111325836
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.23229622471349673,
+        "air_ms": 52.00000000000001,
+        "clearance_m": 0.0017557831349317822,
+        "com_rise_m": 0.0025204812293372347,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1034,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.23229622471349673,
+          "air_ms": 52.00000000000001,
+          "clearance_m": 0.0017557831349317822,
+          "com_rise_m": 0.0025204812293372347,
+          "takeoff_com_z_m": 0.6845976236676253,
+          "apex_com_z_m": 0.6871181048969626
+        },
+        "takeoff_com_z_m": 0.6845976236676253,
+        "apex_com_z_m": 0.6871181048969626,
+        "max_ground_upward_m_s": 0.3066974553049229,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665062638036,
+        "hip_flex": 0.37727885157178026,
+        "knee_flex": 0.8537375229729015,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7590361445783133,
+        "push_rise": 0.034755709341617536,
+        "hip_extension": 0.3598088251578023,
+        "knee_extension": 0.1833681855781777,
+        "coordinated_extension_s": 0.11,
+        "late_extension_s": 0.064,
+        "leg_work_share": 0.410462229581544,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9628664334563165,
+        "bottom_step": 770,
+        "last_support_step": 1011,
+        "push_duration_s": 0.482,
+        "max_ground_tilt_rad": 0.10046160583778571,
+        "max_foot_drift_m": 0.005710781552686338,
+        "push_reversal_m": 0.017050963096642446,
+        "bottom_loads_n": [
+          131.0715581021688,
+          82.05067316605405,
+          130.92236579670902,
+          81.93098803677879
+        ],
+        "reversal_steps": [
+          928,
+          976
+        ],
+        "pelvis_drop_m": 0.05768226960839107,
+        "min_upward_load_bw": 0.004347428492073151,
+        "positive_work_hip_knee_ankle_j": [
+          2.319448785830886,
+          5.047192546838743,
+          10.58054308958461
+        ],
+        "last_loaded_extension_to_release_s": 0.006,
+        "peak_push_step": 1002,
+        "unload_step": 916,
+        "upward_unload": 0.07490207546315163,
+        "release_attempt": {
+          "air_s": 0.054,
+          "gap_m": 0.0024444770582460655,
+          "vz": 0.23786138967663617,
+          "step": 1012
+        },
+        "peak_push_speed_m_s": 0.3573974176329273,
+        "apex_vs_standing_m": -0.00894939135633721
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1012,
+        "takeoff_vz_m_s": 0.23786138967663617,
+        "air_ms": 54.0,
+        "clearance_m": 0.0024444770582460655,
+        "com_rise_m": 0.002645961308304412,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1039,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1012,
+          "takeoff_vz_m_s": 0.23786138967663617,
+          "air_ms": 54.0,
+          "clearance_m": 0.0024444770582460655,
+          "com_rise_m": 0.002645961308304412,
+          "takeoff_com_z_m": 0.6818340923436468,
+          "apex_com_z_m": 0.6844800536519512
+        },
+        "takeoff_com_z_m": 0.6818340923436468,
+        "apex_com_z_m": 0.6844800536519512,
+        "max_ground_upward_m_s": 0.3573974176329273,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665067629632,
+        "hip_flex": 0.37727884137922924,
+        "knee_flex": 0.8537375218082855,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.759493670886076,
+        "push_rise": 0.04025844876015838,
+        "hip_extension": 0.18612695110942154,
+        "knee_extension": 0.28333563652386684,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.4211413024813638,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9035235504135607,
+        "bottom_step": 770,
+        "last_support_step": 1235,
+        "push_duration_s": 0.93,
+        "max_ground_tilt_rad": 0.1873252157565582,
+        "max_foot_drift_m": 0.008171502919759807,
+        "push_reversal_m": 0.021145054855968626,
+        "bottom_loads_n": [
+          131.0715509707685,
+          82.05068055657266,
+          130.92235866767376,
+          81.93099542433214
+        ],
+        "reversal_steps": [
+          1021,
+          1102
+        ],
+        "pelvis_drop_m": 0.05768226953027589,
+        "min_upward_load_bw": 0.0847309433899225,
+        "positive_work_hip_knee_ankle_j": [
+          4.328016238949041,
+          7.694071630899475,
+          16.524359127903537
+        ],
+        "last_loaded_extension_to_release_s": 0.432,
+        "peak_push_step": 1003,
+        "unload_step": 1149,
+        "upward_unload": 0.14533513904285392,
+        "release_attempt": {
+          "air_s": 0.012,
+          "gap_m": 0.0001354269275617619,
+          "vz": 0.024275203642655604,
+          "step": 1020
+        },
+        "peak_push_speed_m_s": 0.26891197578774123,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26891197578774123,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684644832247031,
+        "hip_flex": 0.3779052963208737,
+        "knee_flex": 0.8534794309208654,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.6818181818181818,
+        "push_rise": 0.04203434909389758,
+        "hip_extension": 0.17757465206048753,
+        "knee_extension": 0.2836645108692746,
+        "coordinated_extension_s": 0.112,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3567494771344663,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.892791579522411,
+        "bottom_step": 770,
+        "last_support_step": 1235,
+        "push_duration_s": 0.93,
+        "max_ground_tilt_rad": 0.19188346702774348,
+        "max_foot_drift_m": 0.007239232853148552,
+        "push_reversal_m": 0.024701399730893026,
+        "bottom_loads_n": [
+          130.18715858982176,
+          82.07396884725807,
+          130.03803246755172,
+          81.95213160426144
+        ],
+        "reversal_steps": [
+          1018,
+          1105
+        ],
+        "pelvis_drop_m": 0.057685701798858124,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.9506910774847417,
+          6.8635655968372244,
+          19.499051031650783
+        ],
+        "last_loaded_extension_to_release_s": 0.458,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20627150186928023,
+        "release_attempt": {
+          "air_s": 0.042,
+          "gap_m": 0.0009963165754159732,
+          "vz": 0.18326000263839154,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.27690084062049986,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.27690084062049986,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04715816026406461,
+        "hip_flex": 0.3921678015709154,
+        "knee_flex": 0.8491380422256135,
+        "descent_whole_foot": 0.9729119638826185,
+        "bottom_whole_foot": 1.0,
+        "early_push_whole_foot": 0.7464788732394366,
+        "push_rise": 0.037512081045503076,
+        "hip_extension": 0.36198708386652173,
+        "knee_extension": 0.24900047214009335,
+        "coordinated_extension_s": 0.20400000000000001,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.3752964358248107,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9788828966841662,
+        "bottom_step": 775,
+        "last_support_step": 1008,
+        "push_duration_s": 0.466,
+        "max_ground_tilt_rad": 0.13217912672139662,
+        "max_foot_drift_m": 0.005378629376131626,
+        "push_reversal_m": 0.010700445930152402,
+        "bottom_loads_n": [
+          122.7965434806805,
+          89.56728881111705,
+          122.66133825671957,
+          89.42147170715421
+        ],
+        "reversal_steps": [
+          935,
+          971
+        ],
+        "pelvis_drop_m": 0.05776469005835705,
+        "min_upward_load_bw": 0.047751898624758864,
+        "positive_work_hip_knee_ankle_j": [
+          2.412430715692155,
+          4.374298236984305,
+          11.296919877509932
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.19176326259426574,
+        "release_attempt": {
+          "air_s": 0.046,
+          "gap_m": 0.001195949107849305,
+          "vz": 0.1806721475225201,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.26806596506563063,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26806596506563063,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665000811992,
+        "hip_flex": 0.3772788802030666,
+        "knee_flex": 0.8537375224583758,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.75,
+        "push_rise": 0.04061945200368622,
+        "hip_extension": 0.36411365126089307,
+        "knee_extension": 0.2514984868591372,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.45180241967762946,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "leg_work_share"
+        ],
+        "ordered_score": 0.9919670699462716,
+        "bottom_step": 770,
+        "last_support_step": 1017,
+        "push_duration_s": 0.494,
+        "max_ground_tilt_rad": 0.1058100867054011,
+        "max_foot_drift_m": 0.004368143097455801,
+        "push_reversal_m": 0.0065105776160911955,
+        "bottom_loads_n": [
+          131.0715786934362,
+          82.05065042074348,
+          130.92238637708078,
+          81.93096532119132
+        ],
+        "reversal_steps": [
+          937,
+          973
+        ],
+        "pelvis_drop_m": 0.05768226928442621,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.5492430300552997,
+          4.562097334694653,
+          8.628593852123087
+        ],
+        "last_loaded_extension_to_release_s": 0.014,
+        "peak_push_step": 903,
+        "unload_step": 909,
+        "upward_unload": 0.16079180507323168,
+        "release_attempt": {
+          "air_s": 0.008,
+          "gap_m": -0.0008771544600868304,
+          "vz": 0.09362342185468757,
+          "step": 1013
+        },
+        "peak_push_speed_m_s": 0.239944983515622,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.239944983515622,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04689024294640676,
+        "hip_flex": 0.3779329812231368,
+        "knee_flex": 0.8536428973530351,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7307692307692307,
+        "push_rise": 0.03647039498154703,
+        "hip_extension": 0.3502840759041507,
+        "knee_extension": 0.2341031036911132,
+        "coordinated_extension_s": 0.11,
+        "late_extension_s": 0.06,
+        "leg_work_share": 0.376925905514037,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9741886854827105,
+        "bottom_step": 770,
+        "last_support_step": 1005,
+        "push_duration_s": 0.47000000000000003,
+        "max_ground_tilt_rad": 0.10498433763043821,
+        "max_foot_drift_m": 0.004538901056948951,
+        "push_reversal_m": 0.015272269513707304,
+        "bottom_loads_n": [
+          131.65643115906914,
+          81.17044622371442,
+          131.50682547916858,
+          81.04791918919443
+        ],
+        "reversal_steps": [
+          929,
+          974
+        ],
+        "pelvis_drop_m": 0.057733921358653295,
+        "min_upward_load_bw": 0.016104533612191028,
+        "positive_work_hip_knee_ankle_j": [
+          2.2352994310227334,
+          4.192024596977515,
+          10.624632162792508
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1000,
+        "unload_step": 1005,
+        "upward_unload": 0.2594580073814603,
+        "release_attempt": {
+          "air_s": 0.066,
+          "gap_m": 0.0037945118865579013,
+          "vz": 0.2810590800008687,
+          "step": 1006
+        },
+        "peak_push_speed_m_s": 0.34277411764329263,
+        "apex_vs_standing_m": -0.006109379698707951
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1006,
+        "takeoff_vz_m_s": 0.2810590800008687,
+        "air_ms": 66.0,
+        "clearance_m": 0.0037945118865579013,
+        "com_rise_m": 0.0037483968602113338,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1039,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1006,
+          "takeoff_vz_m_s": 0.2810590800008687,
+          "air_ms": 66.0,
+          "clearance_m": 0.0037945118865579013,
+          "com_rise_m": 0.0037483968602113338,
+          "takeoff_com_z_m": 0.6835716684493691,
+          "apex_com_z_m": 0.6873200653095805
+        },
+        "takeoff_com_z_m": 0.6835716684493691,
+        "apex_com_z_m": 0.6873200653095805,
+        "max_ground_upward_m_s": 0.34277411764329263,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846449983166116,
+        "hip_flex": 0.37790481624410244,
+        "knee_flex": 0.8534793715133735,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7922077922077922,
+        "push_rise": 0.03708170165896796,
+        "hip_extension": 0.3675866980762593,
+        "knee_extension": 0.20451297289562076,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.06,
+        "leg_work_share": 0.4046872246893757,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9689521950801029,
+        "bottom_step": 770,
+        "last_support_step": 1012,
+        "push_duration_s": 0.484,
+        "max_ground_tilt_rad": 0.10712951231055856,
+        "max_foot_drift_m": 0.00569101050879847,
+        "push_reversal_m": 0.01626949094313812,
+        "bottom_loads_n": [
+          130.18684959322562,
+          82.07432431664637,
+          130.03772344840718,
+          81.95248695011286
+        ],
+        "reversal_steps": [
+          927,
+          975
+        ],
+        "pelvis_drop_m": 0.05768569738100726,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.349118454216981,
+          4.895656418205693,
+          10.657383709389538
+        ],
+        "last_loaded_extension_to_release_s": 0.008,
+        "peak_push_step": 1002,
+        "unload_step": 1011,
+        "upward_unload": 0.24451649221540442,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.0017599454222901644,
+          "vz": 0.20583901810904434,
+          "step": 1013
+        },
+        "peak_push_speed_m_s": 0.33070037748594716,
+        "apex_vs_standing_m": -0.00739620177534972
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1013,
+        "takeoff_vz_m_s": 0.20583901810904434,
+        "air_ms": 48.0,
+        "clearance_m": 0.0017599454222901644,
+        "com_rise_m": 0.0019569941493084997,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1037,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1013,
+          "takeoff_vz_m_s": 0.20583901810904434,
+          "air_ms": 48.0,
+          "clearance_m": 0.0017599454222901644,
+          "com_rise_m": 0.0019569941493084997,
+          "takeoff_com_z_m": 0.6840762490836302,
+          "apex_com_z_m": 0.6860332432329387
+        },
+        "takeoff_com_z_m": 0.6840762490836302,
+        "apex_com_z_m": 0.6860332432329387,
+        "max_ground_upward_m_s": 0.33070037748594716,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665000812003,
+        "hip_flex": 0.37727888020310346,
+        "knee_flex": 0.8537375224583796,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7692307692307693,
+        "push_rise": 0.03881455665525002,
+        "hip_extension": 0.3533504910485662,
+        "knee_extension": 0.24940044276516515,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.4386932804116762,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9895823609903344,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.1058119757459954,
+        "max_foot_drift_m": 0.004098448403551968,
+        "push_reversal_m": 0.00921893972115706,
+        "bottom_loads_n": [
+          131.07157869346398,
+          82.05065042071706,
+          130.9223863771099,
+          81.93096532116544
+        ],
+        "reversal_steps": [
+          924,
+          972
+        ],
+        "pelvis_drop_m": 0.05768226928442666,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4699732823519387,
+          4.615672862497598,
+          9.066062716978166
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.21966630293734488,
+        "release_attempt": {
+          "air_s": 0.05,
+          "gap_m": 0.0019265372762864623,
+          "vz": 0.20246682477145753,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.2883352426882732,
+        "apex_vs_standing_m": -0.005716259893292941
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.20246682477145753,
+        "air_ms": 50.0,
+        "clearance_m": 0.0019265372762864623,
+        "com_rise_m": 0.0018909182745922015,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1033,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.20246682477145753,
+          "air_ms": 50.0,
+          "clearance_m": 0.0019265372762864623,
+          "com_rise_m": 0.0018909182745922015,
+          "takeoff_com_z_m": 0.6858222668404033,
+          "apex_com_z_m": 0.6877131851149955
+        },
+        "takeoff_com_z_m": 0.6858222668404033,
+        "apex_com_z_m": 0.6877131851149955,
+        "max_ground_upward_m_s": 0.2883352426882732,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.047069432088781005,
+        "hip_flex": 0.3811601785159161,
+        "knee_flex": 0.8545382457010959,
+        "descent_whole_foot": 0.9681093394077449,
+        "bottom_whole_foot": 1.0,
+        "early_push_whole_foot": 0.6588235294117647,
+        "push_rise": 0.04565564790151433,
+        "hip_extension": 0.176650300672062,
+        "knee_extension": 0.30576748627733585,
+        "coordinated_extension_s": 0.202,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.35104034300601433,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.891840057167669,
+        "bottom_step": 771,
+        "last_support_step": 1238,
+        "push_duration_s": 0.934,
+        "max_ground_tilt_rad": 0.13541081780408948,
+        "max_foot_drift_m": 0.00588341255823521,
+        "push_reversal_m": 0.023674343958916544,
+        "bottom_loads_n": [
+          139.28347500087796,
+          70.16994383353442,
+          139.13054055658256,
+          70.05292985725431
+        ],
+        "reversal_steps": [
+          1018,
+          1103
+        ],
+        "pelvis_drop_m": 0.057965931978827046,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.038113110971242,
+          7.1231397010848765,
+          20.633533839758698
+        ],
+        "last_loaded_extension_to_release_s": 0.462,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.19998263559908436,
+        "release_attempt": {
+          "air_s": 0.02,
+          "gap_m": 0.0005099502634351967,
+          "vz": 0.013904100870483098,
+          "step": 1018
+        },
+        "peak_push_speed_m_s": 0.2725618213464324,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2725618213464324,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046988396720188175,
+        "hip_flex": 0.3838107519010516,
+        "knee_flex": 0.854016345883097,
+        "descent_whole_foot": 0.981859410430839,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7407407407407407,
+        "push_rise": 0.04362288312009088,
+        "hip_extension": 0.18211545635395607,
+        "knee_extension": 0.291905318500015,
+        "coordinated_extension_s": 0.20800000000000002,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3587417959867932,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8931236326644655,
+        "bottom_step": 773,
+        "last_support_step": 1236,
+        "push_duration_s": 0.926,
+        "max_ground_tilt_rad": 0.17268658904876488,
+        "max_foot_drift_m": 0.008144977764452997,
+        "push_reversal_m": 0.024083595994714324,
+        "bottom_loads_n": [
+          148.02639479006774,
+          52.27782550471806,
+          147.8924008317141,
+          52.14658062135768
+        ],
+        "reversal_steps": [
+          1018,
+          1103
+        ],
+        "pelvis_drop_m": 0.05792778208772398,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.030027744212302,
+          7.405264490579063,
+          20.440815770232806
+        ],
+        "last_loaded_extension_to_release_s": 0.456,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.18719441015371927,
+        "release_attempt": {
+          "air_s": 0.014,
+          "gap_m": -0.0003881240274630172,
+          "vz": 0.16444688575237576,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.2613763672542493,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2613763672542493,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04683827217813308,
+        "hip_flex": 0.376569725483824,
+        "knee_flex": 0.8532804649318655,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7375,
+        "push_rise": 0.041252110788825846,
+        "hip_extension": 0.18178348828024837,
+        "knee_extension": 0.2793653225729813,
+        "coordinated_extension_s": 0.21,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3905432183810153,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8984238697301693,
+        "bottom_step": 770,
+        "last_support_step": 1239,
+        "push_duration_s": 0.9380000000000001,
+        "max_ground_tilt_rad": 0.16901962418526148,
+        "max_foot_drift_m": 0.011718852158616514,
+        "push_reversal_m": 0.023117432167999108,
+        "bottom_loads_n": [
+          129.6237652318307,
+          83.1223518469125,
+          129.47407272060542,
+          83.00126013714129
+        ],
+        "reversal_steps": [
+          1017,
+          1120
+        ],
+        "pelvis_drop_m": 0.057661917203815194,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.238469217852854,
+          7.244960812517236,
+          17.92030684150363
+        ],
+        "last_loaded_extension_to_release_s": 0.462,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.17703830995138634,
+        "release_attempt": {
+          "air_s": 0.014,
+          "gap_m": -0.000698113506517324,
+          "vz": 0.1548739126042911,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.2522287595845907,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2522287595845907,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046826348068819246,
+        "hip_flex": 0.3772739772751658,
+        "knee_flex": 0.8537346552603303,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7763157894736842,
+        "push_rise": 0.03853721613078509,
+        "hip_extension": 0.3548406930994101,
+        "knee_extension": 0.25136664703639133,
+        "coordinated_extension_s": 0.11,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.4375183479372669,
+        "passed": false,
+        "reasons": [
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9895863913228778,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10611641533696982,
+        "max_foot_drift_m": 0.004240198245684889,
+        "push_reversal_m": 0.009352866159341722,
+        "bottom_loads_n": [
+          131.06985967365824,
+          82.05499140602194,
+          130.92066506415048,
+          81.93532177441784
+        ],
+        "reversal_steps": [
+          924,
+          973
+        ],
+        "pelvis_drop_m": 0.057681871060547896,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4917537996236443,
+          4.51795893811889,
+          9.011815892521023
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20549014862413073,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.0016135202996258773,
+          "vz": 0.18773753520578587,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.27663642103430774,
+        "apex_vs_standing_m": -0.006300276361770885
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1009,
+        "takeoff_vz_m_s": 0.18773753520578587,
+        "air_ms": 48.0,
+        "clearance_m": 0.0016135202996258773,
+        "com_rise_m": 0.0016133901228677638,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1033,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1009,
+          "takeoff_vz_m_s": 0.18773753520578587,
+          "air_ms": 48.0,
+          "clearance_m": 0.0016135202996258773,
+          "com_rise_m": 0.0016133901228677638,
+          "takeoff_com_z_m": 0.6855157785236498,
+          "apex_com_z_m": 0.6871291686465175
+        },
+        "takeoff_com_z_m": 0.6855157785236498,
+        "apex_com_z_m": 0.6871291686465175,
+        "max_ground_upward_m_s": 0.27663642103430774,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684644998312848,
+        "hip_flex": 0.3779048162510091,
+        "knee_flex": 0.853479371514126,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7380952380952381,
+        "push_rise": 0.03653172987168962,
+        "hip_extension": 0.34930456200866994,
+        "knee_extension": 0.22774564604824166,
+        "coordinated_extension_s": 0.112,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.39951936928435705,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.97583511023014,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.10392119568957581,
+        "max_foot_drift_m": 0.004184212550640464,
+        "push_reversal_m": 0.013127965430287158,
+        "bottom_loads_n": [
+          130.18684959777465,
+          82.07432431155905,
+          130.03772345295576,
+          81.95248694502868
+        ],
+        "reversal_steps": [
+          933,
+          972
+        ],
+        "pelvis_drop_m": 0.057685697381055445,
+        "min_upward_load_bw": 0.076634420364488,
+        "positive_work_hip_knee_ankle_j": [
+          2.435237081321595,
+          4.636573088224765,
+          10.628984117884082
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.21392819119981582,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.0012170230078177762,
+          "vz": 0.21728362398273532,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.29242137725629014,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.29242137725629014,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665067629632,
+        "hip_flex": 0.37727884137922924,
+        "knee_flex": 0.8537375218082855,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8,
+        "push_rise": 0.03649291247184816,
+        "hip_extension": 0.3519496257382916,
+        "knee_extension": 0.23773585701275235,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.066,
+        "leg_work_share": 0.4325428705930929,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9846690974364328,
+        "bottom_step": 770,
+        "last_support_step": 1006,
+        "push_duration_s": 0.47200000000000003,
+        "max_ground_tilt_rad": 0.10575938500310601,
+        "max_foot_drift_m": 0.004178334468861722,
+        "push_reversal_m": 0.012079638204950394,
+        "bottom_loads_n": [
+          131.0715509707685,
+          82.05068055657266,
+          130.92235866767376,
+          81.93099542433214
+        ],
+        "reversal_steps": [
+          924,
+          972
+        ],
+        "pelvis_drop_m": 0.05768226953027589,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4393414305059715,
+          4.6809402631058905,
+          9.341165662689942
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1000,
+        "unload_step": 1006,
+        "upward_unload": 0.23388515298269957,
+        "release_attempt": {
+          "air_s": 0.056,
+          "gap_m": 0.0024598682179748548,
+          "vz": 0.22903915433373342,
+          "step": 1007
+        },
+        "peak_push_speed_m_s": 0.3041631646474777,
+        "apex_vs_standing_m": -0.007427131707213208
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1007,
+        "takeoff_vz_m_s": 0.22903915433373342,
+        "air_ms": 56.0,
+        "clearance_m": 0.0024598682179748548,
+        "com_rise_m": 0.0024485573326260557,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1035,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1007,
+          "takeoff_vz_m_s": 0.22903915433373342,
+          "air_ms": 56.0,
+          "clearance_m": 0.0024598682179748548,
+          "com_rise_m": 0.0024485573326260557,
+          "takeoff_com_z_m": 0.6835537559684491,
+          "apex_com_z_m": 0.6860023133010752
+        },
+        "takeoff_com_z_m": 0.6835537559684491,
+        "apex_com_z_m": 0.6860023133010752,
+        "max_ground_upward_m_s": 0.3041631646474777,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684186839732818,
+        "hip_flex": 0.3783115768734046,
+        "knee_flex": 0.8535052186188813,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7530864197530864,
+        "push_rise": 0.039869616670472396,
+        "hip_extension": 0.1759744473765225,
+        "knee_extension": 0.2814234914803345,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.38973425670152134,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8982890427835869,
+        "bottom_step": 770,
+        "last_support_step": 1237,
+        "push_duration_s": 0.934,
+        "max_ground_tilt_rad": 0.19424187226364423,
+        "max_foot_drift_m": 0.008158131077169981,
+        "push_reversal_m": 0.023355357726548842,
+        "bottom_loads_n": [
+          130.44701828656252,
+          81.75472463192503,
+          130.29802527722853,
+          81.63318877259219
+        ],
+        "reversal_steps": [
+          1018,
+          1103
+        ],
+        "pelvis_drop_m": 0.057685890265485096,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.137163199202781,
+          7.119033101799992,
+          17.625525301477122
+        ],
+        "last_loaded_extension_to_release_s": 0.458,
+        "peak_push_step": 1002,
+        "unload_step": 1010,
+        "upward_unload": 0.17169531189182918,
+        "release_attempt": {
+          "air_s": 0.04,
+          "gap_m": 0.0007505376123522105,
+          "vz": 0.19132576915830443,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.26519970264280407,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26519970264280407,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.0467091226721259,
+        "hip_flex": 0.4490263875920637,
+        "knee_flex": 0.8252055373241638,
+        "descent_whole_foot": 0.7900207900207901,
+        "bottom_whole_foot": 0.5714285714285714,
+        "early_push_whole_foot": 0.13333333333333333,
+        "push_rise": 0.03148391430732811,
+        "hip_extension": 0.41141300862988583,
+        "knee_extension": 0.1997983312385092,
+        "coordinated_extension_s": 0.158,
+        "late_extension_s": 0.058,
+        "leg_work_share": 0.30273219066731055,
+        "passed": false,
+        "reasons": [
+          "descent_whole_foot",
+          "bottom_whole_foot",
+          "early_push_whole_foot",
+          "knee_extension",
+          "leg_work_share",
+          "bilateral_descent",
+          "second_dip"
+        ],
+        "ordered_score": 0.8598517428307927,
+        "bottom_step": 813,
+        "last_support_step": 1008,
+        "push_duration_s": 0.39,
+        "max_ground_tilt_rad": 0.14855341725312451,
+        "max_foot_drift_m": 0.01128833604915263,
+        "push_reversal_m": 0.012860294946709039,
+        "bottom_loads_n": [
+          47.97712009284545,
+          269.7112712961318,
+          47.80931410355713,
+          269.60323007063937
+        ],
+        "reversal_steps": [
+          933,
+          978
+        ],
+        "pelvis_drop_m": 0.056397747275167776,
+        "min_upward_load_bw": 0.05541415806372454,
+        "positive_work_hip_knee_ankle_j": [
+          1.4440193791569718,
+          3.432502798247152,
+          11.231847952164319
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 828,
+        "unload_step": 898,
+        "upward_unload": 0.05669679818035562,
+        "release_attempt": {
+          "air_s": 0.052000000000000005,
+          "gap_m": 0.001751116845579108,
+          "vz": 0.1393749513057902,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.27050346112319884,
+        "apex_vs_standing_m": -0.014094303613340409
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1009,
+        "takeoff_vz_m_s": 0.1393749513057902,
+        "air_ms": 52.00000000000001,
+        "clearance_m": 0.001751116845579108,
+        "com_rise_m": 0.0008521811976258675,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1035,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1009,
+          "takeoff_vz_m_s": 0.1393749513057902,
+          "air_ms": 52.00000000000001,
+          "clearance_m": 0.001751116845579108,
+          "com_rise_m": 0.0008521811976258675,
+          "takeoff_com_z_m": 0.6784829601973221,
+          "apex_com_z_m": 0.679335141394948
+        },
+        "takeoff_com_z_m": 0.6784829601973221,
+        "apex_com_z_m": 0.679335141394948,
+        "max_ground_upward_m_s": 0.2535994262124384,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046966828459640286,
+        "hip_flex": 0.3770109142500724,
+        "knee_flex": 0.8544555804951524,
+        "descent_whole_foot": 0.9658314350797267,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7341772151898734,
+        "push_rise": 0.041371802089992804,
+        "hip_extension": 0.19723303308276852,
+        "knee_extension": 0.2762860419913752,
+        "coordinated_extension_s": 0.116,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.41927860103512726,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9032131001725213,
+        "bottom_step": 771,
+        "last_support_step": 1232,
+        "push_duration_s": 0.922,
+        "max_ground_tilt_rad": 0.18212413937715569,
+        "max_foot_drift_m": 0.009994023206024107,
+        "push_reversal_m": 0.022162806337404417,
+        "bottom_loads_n": [
+          132.19717533863593,
+          80.74011746923131,
+          132.0487525388824,
+          80.61314996413756
+        ],
+        "reversal_steps": [
+          935,
+          1093
+        ],
+        "pelvis_drop_m": 0.05782863917141068,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.1930503079609025,
+          7.660359717764755,
+          16.41755347315459
+        ],
+        "last_loaded_extension_to_release_s": 0.462,
+        "peak_push_step": 1140,
+        "unload_step": 1146,
+        "upward_unload": 0.12871712381095743,
+        "release_attempt": {
+          "air_s": 0.002,
+          "gap_m": 8.629939384511166e-05,
+          "vz": 0.0036870358678227693,
+          "step": 974
+        },
+        "peak_push_speed_m_s": 0.2561389816599523,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2463397692724184,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04694630353838125,
+        "hip_flex": 0.37902166970523016,
+        "knee_flex": 0.852141247734305,
+        "descent_whole_foot": 0.9590909090909091,
+        "bottom_whole_foot": 0.9047619047619048,
+        "early_push_whole_foot": 0.7037037037037037,
+        "push_rise": 0.040508349970903135,
+        "hip_extension": 0.1815623735252585,
+        "knee_extension": 0.2813183437092506,
+        "coordinated_extension_s": 0.122,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.35724414659297243,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.892874024432162,
+        "bottom_step": 772,
+        "last_support_step": 1234,
+        "push_duration_s": 0.924,
+        "max_ground_tilt_rad": 0.18682133448217603,
+        "max_foot_drift_m": 0.006420978755140627,
+        "push_reversal_m": 0.023696136066414852,
+        "bottom_loads_n": [
+          140.59579029300684,
+          56.27741759641379,
+          131.9008862586831,
+          78.29858917433971
+        ],
+        "reversal_steps": [
+          1018,
+          1102
+        ],
+        "pelvis_drop_m": 0.05776349752958787,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.831735677277353,
+          7.2145204561463405,
+          19.874491592666526
+        ],
+        "last_loaded_extension_to_release_s": 0.454,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.19825252597246287,
+        "release_attempt": {
+          "air_s": 0.012,
+          "gap_m": -0.0006182033749011174,
+          "vz": 0.17483505483808734,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.2717426113664319,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2717426113664319,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684644998316423,
+        "hip_flex": 0.3779048162444523,
+        "knee_flex": 0.8534793715134111,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7625,
+        "push_rise": 0.03809939032844689,
+        "hip_extension": 0.3540561574311965,
+        "knee_extension": 0.24420227887374113,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.066,
+        "leg_work_share": 0.4467420800589029,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9891911063010642,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10598559882059312,
+        "max_foot_drift_m": 0.004229990131857551,
+        "push_reversal_m": 0.008378578786568003,
+        "bottom_loads_n": [
+          130.18684959345597,
+          82.07432431638775,
+          130.0377234486362,
+          81.9524869498535
+        ],
+        "reversal_steps": [
+          926,
+          974
+        ],
+        "pelvis_drop_m": 0.057685697381009815,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.440265691584076,
+          4.692668000028375,
+          8.833625112680114
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.19967723365323362,
+        "release_attempt": {
+          "air_s": 0.046,
+          "gap_m": 0.0013477603818486021,
+          "vz": 0.1892726685793028,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2736458973350923,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2736458973350923,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046826523376926166,
+        "hip_flex": 0.37731626786863043,
+        "knee_flex": 0.8537422018756629,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7011494252873564,
+        "push_rise": 0.042062388836336284,
+        "hip_extension": 0.18102993228293313,
+        "knee_extension": 0.28843227190956633,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3611807440253865,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.893530124004231,
+        "bottom_step": 770,
+        "last_support_step": 1234,
+        "push_duration_s": 0.928,
+        "max_ground_tilt_rad": 0.1752296567523351,
+        "max_foot_drift_m": 0.006010334530386227,
+        "push_reversal_m": 0.02423704052926623,
+        "bottom_loads_n": [
+          131.09721494200392,
+          82.02329686790856,
+          130.9480149074468,
+          81.90361909318113
+        ],
+        "reversal_steps": [
+          1018,
+          1104
+        ],
+        "pelvis_drop_m": 0.05768261933764818,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.973020860396908,
+          6.9248008970859205,
+          19.274943368436638
+        ],
+        "last_loaded_extension_to_release_s": 0.454,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.20213351671181753,
+        "release_attempt": {
+          "air_s": 0.024,
+          "gap_m": 0.000632479924161604,
+          "vz": 0.03295915998576649,
+          "step": 1017
+        },
+        "peak_push_speed_m_s": 0.27420855763433316,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.27420855763433316,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04703518473760493,
+        "hip_flex": 0.38099715152666686,
+        "knee_flex": 0.852856254727097,
+        "descent_whole_foot": 0.9635535307517085,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.6341463414634146,
+        "push_rise": 0.039629686458187985,
+        "hip_extension": 0.17893059660339652,
+        "knee_extension": 0.28016347509484163,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3611509529280284,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8935251588213381,
+        "bottom_step": 771,
+        "last_support_step": 1233,
+        "push_duration_s": 0.924,
+        "max_ground_tilt_rad": 0.205327712083631,
+        "max_foot_drift_m": 0.009268307854432096,
+        "push_reversal_m": 0.02322562365082459,
+        "bottom_loads_n": [
+          140.72505039555585,
+          68.81263658756782,
+          141.8587892402532,
+          57.58056497236744
+        ],
+        "reversal_steps": [
+          1018,
+          1102
+        ],
+        "pelvis_drop_m": 0.05790628017908761,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.910077845326208,
+          7.049503640602346,
+          19.3866806437262
+        ],
+        "last_loaded_extension_to_release_s": 0.452,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.18998146935511778,
+        "release_attempt": {
+          "air_s": 0.012,
+          "gap_m": -0.0006053618642780463,
+          "vz": 0.1666509961912534,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.26346475836919914,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26346475836919914,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04689257242143985,
+        "hip_flex": 0.38129598364939515,
+        "knee_flex": 0.8546538950943173,
+        "descent_whole_foot": 0.9477272727272728,
+        "bottom_whole_foot": 0.9047619047619048,
+        "early_push_whole_foot": 0.691358024691358,
+        "push_rise": 0.04173530433570827,
+        "hip_extension": 0.18171351204394978,
+        "knee_extension": 0.2873978088729795,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3570475953973628,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8928412658995605,
+        "bottom_step": 772,
+        "last_support_step": 1234,
+        "push_duration_s": 0.924,
+        "max_ground_tilt_rad": 0.17916380265720466,
+        "max_foot_drift_m": 0.005633644428651767,
+        "push_reversal_m": 0.024628819205050556,
+        "bottom_loads_n": [
+          133.29231105877903,
+          79.60252631254275,
+          133.4711992722174,
+          82.28566476025017
+        ],
+        "reversal_steps": [
+          1018,
+          1104
+        ],
+        "pelvis_drop_m": 0.057805113930110785,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.9792513274912356,
+          7.214866270712197,
+          20.157774257405784
+        ],
+        "last_loaded_extension_to_release_s": 0.454,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.20485335100475555,
+        "release_attempt": {
+          "air_s": 0.042,
+          "gap_m": 0.0007765109132340563,
+          "vz": 0.1934917184805759,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2769032047395363,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2769032047395363,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846481593819544,
+        "hip_flex": 0.37790246645648323,
+        "knee_flex": 0.8534792527145214,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7439024390243902,
+        "push_rise": 0.0406620626138926,
+        "hip_extension": 0.3647786742449578,
+        "knee_extension": 0.2499951263679876,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.4487673231045199,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9914595959734158,
+        "bottom_step": 770,
+        "last_support_step": 1018,
+        "push_duration_s": 0.496,
+        "max_ground_tilt_rad": 0.10711988628205411,
+        "max_foot_drift_m": 0.0042441800483053035,
+        "push_reversal_m": 0.007590496254641477,
+        "bottom_loads_n": [
+          130.18533988495696,
+          82.07618917742305,
+          130.03621981361937,
+          81.95435220121735
+        ],
+        "reversal_steps": [
+          928,
+          970
+        ],
+        "pelvis_drop_m": 0.057685701525244215,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4689538437018266,
+          4.718465231937968,
+          8.82849542080364
+        ],
+        "last_loaded_extension_to_release_s": 0.022,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.18672886788131146,
+        "release_attempt": {
+          "air_s": 0.042,
+          "gap_m": 0.0010272037230101118,
+          "vz": 0.1602822003654378,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.2583818540581769,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2583818540581769,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046684700669998636,
+        "hip_flex": 0.3873198635703118,
+        "knee_flex": 0.8490903812100474,
+        "descent_whole_foot": 0.9931350114416476,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7317073170731707,
+        "push_rise": 0.03417745571917985,
+        "hip_extension": 0.35437736829334293,
+        "knee_extension": 0.23323541615341004,
+        "coordinated_extension_s": 0.094,
+        "late_extension_s": 0.044,
+        "leg_work_share": 0.45359066272931037,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9866769158393551,
+        "bottom_step": 769,
+        "last_support_step": 1015,
+        "push_duration_s": 0.492,
+        "max_ground_tilt_rad": 0.12045684955504794,
+        "max_foot_drift_m": 0.003947596165452801,
+        "push_reversal_m": 0.012585305796084523,
+        "bottom_loads_n": [
+          138.8229292558052,
+          50.665514405726285,
+          138.66471296181146,
+          50.55075828221019
+        ],
+        "reversal_steps": [
+          918,
+          975
+        ],
+        "pelvis_drop_m": 0.057455110778253826,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.3074559219973674,
+          4.176766768106374,
+          7.811095143573393
+        ],
+        "last_loaded_extension_to_release_s": 0.026000000000000002,
+        "peak_push_step": 998,
+        "unload_step": 1001,
+        "upward_unload": 0.24748353888346672,
+        "release_attempt": {
+          "air_s": 0.05,
+          "gap_m": 0.0009797128157661332,
+          "vz": 0.24735017837381906,
+          "step": 1003
+        },
+        "peak_push_speed_m_s": 0.3178955640269034,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.31341496029943244,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665000812003,
+        "hip_flex": 0.37727888020310346,
+        "knee_flex": 0.8537375224583796,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8333333333333334,
+        "push_rise": 0.03428973819514214,
+        "hip_extension": 0.35788541642577576,
+        "knee_extension": 0.18503463665473419,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.056,
+        "leg_work_share": 0.39990290918819765,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9616620304162776,
+        "bottom_step": 770,
+        "last_support_step": 1006,
+        "push_duration_s": 0.47200000000000003,
+        "max_ground_tilt_rad": 0.1058119757459954,
+        "max_foot_drift_m": 0.004284913609130486,
+        "push_reversal_m": 0.016106400880232963,
+        "bottom_loads_n": [
+          131.07157869346398,
+          82.05065042071706,
+          130.9223863771099,
+          81.93096532116544
+        ],
+        "reversal_steps": [
+          927,
+          975
+        ],
+        "pelvis_drop_m": 0.05768226928442666,
+        "min_upward_load_bw": 0.022952539134669034,
+        "positive_work_hip_knee_ankle_j": [
+          2.3913872132607716,
+          4.51427654990194,
+          10.36268714026332
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 912,
+        "upward_unload": 0.10851730496755227,
+        "release_attempt": {
+          "air_s": 0.058,
+          "gap_m": 0.002832442782941054,
+          "vz": 0.2521266133607294,
+          "step": 1007
+        },
+        "peak_push_speed_m_s": 0.3255628217315851,
+        "apex_vs_standing_m": -0.009043418783433066
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1007,
+        "takeoff_vz_m_s": 0.2521266133607294,
+        "air_ms": 58.0,
+        "clearance_m": 0.002832442782941054,
+        "com_rise_m": 0.0029892879146407036,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1036,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1007,
+          "takeoff_vz_m_s": 0.2521266133607294,
+          "air_ms": 58.0,
+          "clearance_m": 0.002832442782941054,
+          "com_rise_m": 0.0029892879146407036,
+          "takeoff_com_z_m": 0.6813967383102146,
+          "apex_com_z_m": 0.6843860262248553
+        },
+        "takeoff_com_z_m": 0.6813967383102146,
+        "apex_com_z_m": 0.6843860262248553,
+        "max_ground_upward_m_s": 0.3255628217315851,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684644960806417,
+        "hip_flex": 0.3779048858685844,
+        "knee_flex": 0.8534793791156521,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7325581395348837,
+        "push_rise": 0.03846444403150362,
+        "hip_extension": 0.34828469156351044,
+        "knee_extension": 0.2269167710137081,
+        "coordinated_extension_s": 0.114,
+        "late_extension_s": 0.074,
+        "leg_work_share": 0.40586926364019926,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.976617134277936,
+        "bottom_step": 770,
+        "last_support_step": 1006,
+        "push_duration_s": 0.47200000000000003,
+        "max_ground_tilt_rad": 0.1040175395554308,
+        "max_foot_drift_m": 0.003962221589496755,
+        "push_reversal_m": 0.011727611218340539,
+        "bottom_loads_n": [
+          130.18689545803494,
+          82.07427302898964,
+          130.03776929803757,
+          81.95243568387119
+        ],
+        "reversal_steps": [
+          931,
+          966
+        ],
+        "pelvis_drop_m": 0.05768569786925004,
+        "min_upward_load_bw": 0.022636430695712438,
+        "positive_work_hip_knee_ankle_j": [
+          2.383538384185556,
+          4.786183273147407,
+          10.495379644077431
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1000,
+        "unload_step": 1006,
+        "upward_unload": 0.2170080100922896,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.001446200816625988,
+          "vz": 0.20684121171194403,
+          "step": 1007
+        },
+        "peak_push_speed_m_s": 0.2879933161228491,
+        "apex_vs_standing_m": -0.00599017558291437
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1007,
+        "takeoff_vz_m_s": 0.20684121171194403,
+        "air_ms": 48.0,
+        "clearance_m": 0.001446200816625988,
+        "com_rise_m": 0.0019781725688035046,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1031,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1007,
+          "takeoff_vz_m_s": 0.20684121171194403,
+          "air_ms": 48.0,
+          "clearance_m": 0.001446200816625988,
+          "com_rise_m": 0.0019781725688035046,
+          "takeoff_com_z_m": 0.6854610968565705,
+          "apex_com_z_m": 0.687439269425374
+        },
+        "takeoff_com_z_m": 0.6854610968565705,
+        "apex_com_z_m": 0.687439269425374,
+        "max_ground_upward_m_s": 0.2879933161228491,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684751285398281,
+        "hip_flex": 0.37794196748734454,
+        "knee_flex": 0.8534911260239594,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7792207792207793,
+        "push_rise": 0.036865287543263014,
+        "hip_extension": 0.3504568644980086,
+        "knee_extension": 0.23338046782198618,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.064,
+        "leg_work_share": 0.43234432638270187,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9831842103377789,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.10584747201656416,
+        "max_foot_drift_m": 0.004178654490385706,
+        "push_reversal_m": 0.010020856697388614,
+        "bottom_loads_n": [
+          130.2035468793104,
+          82.04332042311057,
+          130.05467396796175,
+          81.92149864684708
+        ],
+        "reversal_steps": [
+          924,
+          974
+        ],
+        "pelvis_drop_m": 0.05768729836023778,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4290066012154194,
+          4.347373166214239,
+          8.897191860364417
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20248980395687236,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.001676871124806194,
+          "vz": 0.1955864534449054,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.27592393335516263,
+        "apex_vs_standing_m": -0.007836304645975956
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.1955864534449054,
+        "air_ms": 48.0,
+        "clearance_m": 0.001676871124806194,
+        "com_rise_m": 0.0017547582555086372,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1032,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.1955864534449054,
+          "air_ms": 48.0,
+          "clearance_m": 0.001676871124806194,
+          "com_rise_m": 0.0017547582555086372,
+          "takeoff_com_z_m": 0.6838383821068038,
+          "apex_com_z_m": 0.6855931403623124
+        },
+        "takeoff_com_z_m": 0.6838383821068038,
+        "apex_com_z_m": 0.6855931403623124,
+        "max_ground_upward_m_s": 0.27592393335516263,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046811406766077535,
+        "hip_flex": 0.3841482930830052,
+        "knee_flex": 0.8538683039141189,
+        "descent_whole_foot": 0.9544419134396356,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7532467532467533,
+        "push_rise": 0.038337003940712266,
+        "hip_extension": 0.3644510272939906,
+        "knee_extension": 0.2520457891181923,
+        "coordinated_extension_s": 0.11,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.442143213911802,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9903572023186337,
+        "bottom_step": 771,
+        "last_support_step": 1009,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10761897296146192,
+        "max_foot_drift_m": 0.004311298450372394,
+        "push_reversal_m": 0.008473880699334968,
+        "bottom_loads_n": [
+          135.3470307325712,
+          77.20348493991898,
+          135.14275479756986,
+          77.02025257562232
+        ],
+        "reversal_steps": [
+          925,
+          973
+        ],
+        "pelvis_drop_m": 0.05772265164560508,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.372217902346302,
+          4.642341460972054,
+          8.850344004208187
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.186975508420738,
+        "release_attempt": {
+          "air_s": 0.042,
+          "gap_m": 0.0011121816117436777,
+          "vz": 0.16445508855484786,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.25981490216442454,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.25981490216442454,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682676866310509,
+        "hip_flex": 0.37729295866968343,
+        "knee_flex": 0.8537405963220502,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.759493670886076,
+        "push_rise": 0.038566447703566764,
+        "hip_extension": 0.345908422507961,
+        "knee_extension": 0.28738521691902086,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.4332984185181312,
+        "passed": false,
+        "reasons": [
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9888830697530219,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.10427178952665059,
+        "max_foot_drift_m": 0.004478113875943123,
+        "push_reversal_m": 0.008877766580908997,
+        "bottom_loads_n": [
+          131.079869708967,
+          82.04005321478962,
+          130.9306778476123,
+          81.92035958840725
+        ],
+        "reversal_steps": [
+          924,
+          972
+        ],
+        "pelvis_drop_m": 0.05768259395282149,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4428456438557467,
+          4.367934088068123,
+          8.907670742039436
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1000,
+        "unload_step": 1006,
+        "upward_unload": 0.20659941509061647,
+        "release_attempt": {
+          "air_s": 0.05,
+          "gap_m": 0.0018399562943016883,
+          "vz": 0.1909795475489949,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.2789495108155347,
+        "apex_vs_standing_m": -0.006206657717382824
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.1909795475489949,
+        "air_ms": 50.0,
+        "clearance_m": 0.0018399562943016883,
+        "com_rise_m": 0.001671723851464968,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1033,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.1909795475489949,
+          "air_ms": 50.0,
+          "clearance_m": 0.0018399562943016883,
+          "com_rise_m": 0.001671723851464968,
+          "takeoff_com_z_m": 0.6855510634394406,
+          "apex_com_z_m": 0.6872227872909056
+        },
+        "takeoff_com_z_m": 0.6855510634394406,
+        "apex_com_z_m": 0.6872227872909056,
+        "max_ground_upward_m_s": 0.2789495108155347,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046916188124804914,
+        "hip_flex": 0.37322759468024075,
+        "knee_flex": 0.8551236433080611,
+        "descent_whole_foot": 0.9909297052154195,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8142857142857143,
+        "push_rise": 0.032850384489864104,
+        "hip_extension": 0.3610233388213964,
+        "knee_extension": 0.22718352133032882,
+        "coordinated_extension_s": 0.194,
+        "late_extension_s": 0.062,
+        "leg_work_share": 0.3825978044076468,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9728274745113841,
+        "bottom_step": 773,
+        "last_support_step": 1005,
+        "push_duration_s": 0.464,
+        "max_ground_tilt_rad": 0.1378508237763987,
+        "max_foot_drift_m": 0.0031719822630813356,
+        "push_reversal_m": 0.014932259726252894,
+        "bottom_loads_n": [
+          150.95737692901284,
+          43.91998898854437,
+          150.79329449051886,
+          43.855400387693166
+        ],
+        "reversal_steps": [
+          924,
+          974
+        ],
+        "pelvis_drop_m": 0.05788217059581624,
+        "min_upward_load_bw": 0.10714598361565925,
+        "positive_work_hip_knee_ankle_j": [
+          2.2395732277505904,
+          4.283362227840668,
+          10.526131163309827
+        ],
+        "last_loaded_extension_to_release_s": 0.0,
+        "peak_push_step": 1000,
+        "unload_step": 1005,
+        "upward_unload": 0.24454693617801743,
+        "release_attempt": {
+          "air_s": 0.066,
+          "gap_m": 0.0035839658717156707,
+          "vz": 0.2699819815697713,
+          "step": 1006
+        },
+        "peak_push_speed_m_s": 0.3306117699675557,
+        "apex_vs_standing_m": -0.010078209020126683
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1006,
+        "takeoff_vz_m_s": 0.2699819815697713,
+        "air_ms": 66.0,
+        "clearance_m": 0.0035839658717156707,
+        "com_rise_m": 0.0034476822609522673,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1039,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1006,
+          "takeoff_vz_m_s": 0.2699819815697713,
+          "air_ms": 66.0,
+          "clearance_m": 0.0035839658717156707,
+          "com_rise_m": 0.0034476822609522673,
+          "takeoff_com_z_m": 0.6799035537272095,
+          "apex_com_z_m": 0.6833512359881617
+        },
+        "takeoff_com_z_m": 0.6799035537272095,
+        "apex_com_z_m": 0.6833512359881617,
+        "max_ground_upward_m_s": 0.3306117699675557,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846449983166005,
+        "hip_flex": 0.3779048162441024,
+        "knee_flex": 0.8534793715133732,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7682926829268293,
+        "push_rise": 0.03409043444685611,
+        "hip_extension": 0.3734025329385547,
+        "knee_extension": 0.1705483327110503,
+        "coordinated_extension_s": 0.184,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.403509149087739,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9574343024183066,
+        "bottom_step": 770,
+        "last_support_step": 1016,
+        "push_duration_s": 0.492,
+        "max_ground_tilt_rad": 0.10176200392569934,
+        "max_foot_drift_m": 0.007311137107404505,
+        "push_reversal_m": 0.016175442091377445,
+        "bottom_loads_n": [
+          130.18684959322422,
+          82.07432431664574,
+          130.0377234484061,
+          81.9524869501121
+        ],
+        "reversal_steps": [
+          931,
+          977
+        ],
+        "pelvis_drop_m": 0.05768569738100715,
+        "min_upward_load_bw": 0.017954667032251657,
+        "positive_work_hip_knee_ankle_j": [
+          2.4125505950338506,
+          5.029360424177699,
+          11.001068615912859
+        ],
+        "last_loaded_extension_to_release_s": 0.008,
+        "peak_push_step": 1003,
+        "unload_step": 890,
+        "upward_unload": 0.04405308406831493,
+        "release_attempt": {
+          "air_s": 0.038,
+          "gap_m": 0.001192848693419746,
+          "vz": 0.14804451346264175,
+          "step": 1017
+        },
+        "peak_push_speed_m_s": 0.322756972638912,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.322756972638912,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046846449983166116,
+        "hip_flex": 0.37790481624410244,
+        "knee_flex": 0.8534793715133735,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8378378378378378,
+        "push_rise": 0.0307127501256218,
+        "hip_extension": 0.3577012056616497,
+        "knee_extension": 0.1411162126374107,
+        "coordinated_extension_s": 0.11,
+        "late_extension_s": 0.052000000000000005,
+        "leg_work_share": 0.4087819298511659,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9485023925209979,
+        "bottom_step": 770,
+        "last_support_step": 1005,
+        "push_duration_s": 0.47000000000000003,
+        "max_ground_tilt_rad": 0.1029006185765819,
+        "max_foot_drift_m": 0.006052776563145237,
+        "push_reversal_m": 0.018079106098841002,
+        "bottom_loads_n": [
+          130.18684959322562,
+          82.07432431664637,
+          130.03772344840718,
+          81.95248695011286
+        ],
+        "reversal_steps": [
+          927,
+          977
+        ],
+        "pelvis_drop_m": 0.05768569738100726,
+        "min_upward_load_bw": 0.05763325804814604,
+        "positive_work_hip_knee_ankle_j": [
+          2.3396907474659496,
+          4.694619705111735,
+          10.173667539841937
+        ],
+        "last_loaded_extension_to_release_s": 0.0,
+        "peak_push_step": 1001,
+        "unload_step": 921,
+        "upward_unload": 0.08670837365008005,
+        "release_attempt": {
+          "air_s": 0.064,
+          "gap_m": 0.003372947159645594,
+          "vz": 0.30628806177750184,
+          "step": 1006
+        },
+        "peak_push_speed_m_s": 0.35858855684014135,
+        "apex_vs_standing_m": -0.011043519061323726
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1006,
+        "takeoff_vz_m_s": 0.30628806177750184,
+        "air_ms": 64.0,
+        "clearance_m": 0.003372947159645594,
+        "com_rise_m": 0.004477695740421228,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1038,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1006,
+          "takeoff_vz_m_s": 0.30628806177750184,
+          "air_ms": 64.0,
+          "clearance_m": 0.003372947159645594,
+          "com_rise_m": 0.004477695740421228,
+          "takeoff_com_z_m": 0.6779082302065434,
+          "apex_com_z_m": 0.6823859259469647
+        },
+        "takeoff_com_z_m": 0.6779082302065434,
+        "apex_com_z_m": 0.6823859259469647,
+        "max_ground_upward_m_s": 0.35858855684014135,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046895816372566235,
+        "hip_flex": 0.388843766211923,
+        "knee_flex": 0.8541289786294776,
+        "descent_whole_foot": 0.95662100456621,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.6097560975609756,
+        "push_rise": 0.03356952056024187,
+        "hip_extension": 0.33952234546291415,
+        "knee_extension": 0.2161109462343732,
+        "coordinated_extension_s": 0.112,
+        "late_extension_s": 0.066,
+        "leg_work_share": 0.3840407905778806,
+        "passed": false,
+        "reasons": [
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9693771138411044,
+        "bottom_step": 770,
+        "last_support_step": 1007,
+        "push_duration_s": 0.47400000000000003,
+        "max_ground_tilt_rad": 0.11880474622426627,
+        "max_foot_drift_m": 0.004319610990680833,
+        "push_reversal_m": 0.014658906366792457,
+        "bottom_loads_n": [
+          143.1411565813636,
+          64.94156539160505,
+          138.14600491586174,
+          74.6971453796391
+        ],
+        "reversal_steps": [
+          930,
+          973
+        ],
+        "pelvis_drop_m": 0.05785231863109519,
+        "min_upward_load_bw": 0.015838676622598347,
+        "positive_work_hip_knee_ankle_j": [
+          2.2491582339262326,
+          4.281416767026442,
+          10.47432437738126
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.2270409370165238,
+        "release_attempt": {
+          "air_s": 0.052000000000000005,
+          "gap_m": 0.0017859498753833485,
+          "vz": 0.21423529398143948,
+          "step": 1008
+        },
+        "peak_push_speed_m_s": 0.2983033358726734,
+        "apex_vs_standing_m": -0.010771190041382606
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": true,
+        "takeoff_step": 1008,
+        "takeoff_vz_m_s": 0.21423529398143948,
+        "air_ms": 52.00000000000001,
+        "clearance_m": 0.0017859498753833485,
+        "com_rise_m": 0.0021266426684042328,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1034,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 1008,
+          "takeoff_vz_m_s": 0.21423529398143948,
+          "air_ms": 52.00000000000001,
+          "clearance_m": 0.0017859498753833485,
+          "com_rise_m": 0.0021266426684042328,
+          "takeoff_com_z_m": 0.6805316122985016,
+          "apex_com_z_m": 0.6826582549669058
+        },
+        "takeoff_com_z_m": 0.6805316122985016,
+        "apex_com_z_m": 0.6826582549669058,
+        "max_ground_upward_m_s": 0.2983033358726734,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04688980114395935,
+        "hip_flex": 0.3809535405767983,
+        "knee_flex": 0.8544962831829446,
+        "descent_whole_foot": 0.9590909090909091,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7733333333333333,
+        "push_rise": 0.03786060101554656,
+        "hip_extension": 0.35844385395635314,
+        "knee_extension": 0.2512705192682606,
+        "coordinated_extension_s": 0.112,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.40588456133646283,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "leg_work_share",
+          "bilateral_descent",
+          "second_dip"
+        ],
+        "ordered_score": 0.9843140935560771,
+        "bottom_step": 772,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47200000000000003,
+        "max_ground_tilt_rad": 0.10525660638689159,
+        "max_foot_drift_m": 0.00532666456092052,
+        "push_reversal_m": 0.011897705920057011,
+        "bottom_loads_n": [
+          136.78332405712604,
+          80.4607989556285,
+          132.99296574080662,
+          80.34440079216097
+        ],
+        "reversal_steps": [
+          931,
+          970
+        ],
+        "pelvis_drop_m": 0.057811812765964254,
+        "min_upward_load_bw": 0.03511929345870591,
+        "positive_work_hip_knee_ankle_j": [
+          2.4450225119717532,
+          4.823609816766916,
+          10.639494811660864
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20767046273202225,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.0014144858520379515,
+          "vz": 0.19557198998877334,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2829642679061227,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2829642679061227,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04684645165888013,
+        "hip_flex": 0.3779065626326795,
+        "knee_flex": 0.853479643496948,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8026315789473685,
+        "push_rise": 0.035947440373611084,
+        "hip_extension": 0.35397196313359613,
+        "knee_extension": 0.2374218414190531,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.066,
+        "leg_work_share": 0.404303471602656,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9798578590734603,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10678867539412631,
+        "max_foot_drift_m": 0.0044308373688713406,
+        "push_reversal_m": 0.013164571789836654,
+        "bottom_loads_n": [
+          130.18788146314952,
+          82.07297356972819,
+          130.03875518273915,
+          81.95113590165153
+        ],
+        "reversal_steps": [
+          929,
+          973
+        ],
+        "pelvis_drop_m": 0.05768572224253521,
+        "min_upward_load_bw": 0.014741527603818132,
+        "positive_work_hip_knee_ankle_j": [
+          2.4433659601511795,
+          4.66934189765741,
+          10.47978975200383
+        ],
+        "last_loaded_extension_to_release_s": 0.004,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.21810822794599619,
+        "release_attempt": {
+          "air_s": 0.046,
+          "gap_m": 0.0013282798258049166,
+          "vz": 0.20255611843880258,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.29053555515395335,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.29053555515395335,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04711279112351896,
+        "hip_flex": 0.3731999904248654,
+        "knee_flex": 0.8539995893149069,
+        "descent_whole_foot": 0.9658314350797267,
+        "bottom_whole_foot": 1.0,
+        "early_push_whole_foot": 0.625,
+        "push_rise": 0.04671545824654366,
+        "hip_extension": 0.16309971475767585,
+        "knee_extension": 0.3190457018174231,
+        "coordinated_extension_s": 0.214,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.38878932799954147,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8981315546665902,
+        "bottom_step": 771,
+        "last_support_step": 1241,
+        "push_duration_s": 0.9400000000000001,
+        "max_ground_tilt_rad": 0.1533543229858654,
+        "max_foot_drift_m": 0.00657766177064027,
+        "push_reversal_m": 0.02171240894199178,
+        "bottom_loads_n": [
+          131.6089878033674,
+          81.36728889035457,
+          131.45911424662887,
+          81.24231806751979
+        ],
+        "reversal_steps": [
+          1016,
+          1117
+        ],
+        "pelvis_drop_m": 0.05790758930303175,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          3.730894757379659,
+          7.450322192877717,
+          17.577846493661443
+        ],
+        "last_loaded_extension_to_release_s": 0.464,
+        "peak_push_step": 1001,
+        "unload_step": 1008,
+        "upward_unload": 0.14405240217897822,
+        "release_attempt": {
+          "air_s": 0.004,
+          "gap_m": -0.0014782779205373712,
+          "vz": 0.07269058161075917,
+          "step": 1013
+        },
+        "peak_push_speed_m_s": 0.22319621068619933,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.22319621068619933,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682665000812003,
+        "hip_flex": 0.37727888020310346,
+        "knee_flex": 0.8537375224583796,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7142857142857143,
+        "push_rise": 0.042961653808783806,
+        "hip_extension": 0.17173897470162733,
+        "knee_extension": 0.28617881683614455,
+        "coordinated_extension_s": 0.20600000000000002,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.34285286524613884,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8904754775410231,
+        "bottom_step": 770,
+        "last_support_step": 1237,
+        "push_duration_s": 0.934,
+        "max_ground_tilt_rad": 0.18192128738390595,
+        "max_foot_drift_m": 0.00747069208886639,
+        "push_reversal_m": 0.02481315782279203,
+        "bottom_loads_n": [
+          131.07157869346398,
+          82.05065042071706,
+          130.9223863771099,
+          81.93096532116544
+        ],
+        "reversal_steps": [
+          1018,
+          1105
+        ],
+        "pelvis_drop_m": 0.05768226928442666,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.024298544376006,
+          7.021569339145658,
+          21.171648734260376
+        ],
+        "last_loaded_extension_to_release_s": 0.46,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.20508001805693976,
+        "release_attempt": {
+          "air_s": 0.044,
+          "gap_m": 0.0008303698095279742,
+          "vz": 0.19551068052076528,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.27708489512206075,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.27708489512206075,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04682661842920688,
+        "hip_flex": 0.377280444043595,
+        "knee_flex": 0.8537375047575614,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7792207792207793,
+        "push_rise": 0.03825802180505711,
+        "hip_extension": 0.3544645961703645,
+        "knee_extension": 0.24996652495536964,
+        "coordinated_extension_s": 0.108,
+        "late_extension_s": 0.066,
+        "leg_work_share": 0.4449594472360053,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9908154161911241,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.10585990918259591,
+        "max_foot_drift_m": 0.0041606441887004336,
+        "push_reversal_m": 0.008695274672653186,
+        "bottom_loads_n": [
+          131.07267809705075,
+          82.04938520705386,
+          130.92348519214772,
+          81.9297016261774
+        ],
+        "reversal_steps": [
+          925,
+          974
+        ],
+        "pelvis_drop_m": 0.057682253761211166,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.4913226029188316,
+          4.602686869872932,
+          8.849037734899325
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.20045167268122255,
+        "release_attempt": {
+          "air_s": 0.046,
+          "gap_m": 0.001280945589479378,
+          "vz": 0.1920989933878478,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2749085632003922,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2749085632003922,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04685782374273395,
+        "hip_flex": 0.37693447225975857,
+        "knee_flex": 0.8534229475872944,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7402597402597403,
+        "push_rise": 0.03909788791582125,
+        "hip_extension": 0.3762949325982073,
+        "knee_extension": 0.25000280927769747,
+        "coordinated_extension_s": 0.114,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.41807543229581584,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.986345905382636,
+        "bottom_step": 770,
+        "last_support_step": 1008,
+        "push_duration_s": 0.47600000000000003,
+        "max_ground_tilt_rad": 0.09048699275756607,
+        "max_foot_drift_m": 0.004589295226037063,
+        "push_reversal_m": 0.009021066818640788,
+        "bottom_loads_n": [
+          129.5684798321649,
+          82.84932185410155,
+          129.41979502484807,
+          82.72708308544281
+        ],
+        "reversal_steps": [
+          925,
+          972
+        ],
+        "pelvis_drop_m": 0.05768578921153755,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.157292016076867,
+          4.462464525315479,
+          9.214124213189839
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20087599195934788,
+        "release_attempt": {
+          "air_s": 0.044,
+          "gap_m": 0.0012248383095375933,
+          "vz": 0.18134650969536262,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2717374453417917,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2717374453417917,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04694922074972474,
+        "hip_flex": 0.381921973094846,
+        "knee_flex": 0.8567535545758033,
+        "descent_whole_foot": 0.9438202247191011,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.8333333333333334,
+        "push_rise": 0.03758027558330845,
+        "hip_extension": 0.3751465140676286,
+        "knee_extension": 0.26010144453427486,
+        "coordinated_extension_s": 0.20800000000000002,
+        "late_extension_s": 0.07,
+        "leg_work_share": 0.4050907001681133,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9841817833613522,
+        "bottom_step": 777,
+        "last_support_step": 1008,
+        "push_duration_s": 0.462,
+        "max_ground_tilt_rad": 0.08975974623321731,
+        "max_foot_drift_m": 0.004445022582384281,
+        "push_reversal_m": 0.011505105267202276,
+        "bottom_loads_n": [
+          148.44091227410112,
+          66.57840883519142,
+          148.28027071406848,
+          66.46267612951306
+        ],
+        "reversal_steps": [
+          931,
+          970
+        ],
+        "pelvis_drop_m": 0.05800029699643172,
+        "min_upward_load_bw": 0.03485101542411088,
+        "positive_work_hip_knee_ankle_j": [
+          2.188195263829791,
+          5.047162527457345,
+          10.625723167333861
+        ],
+        "last_loaded_extension_to_release_s": 0.002,
+        "peak_push_step": 1001,
+        "unload_step": 1007,
+        "upward_unload": 0.20418123368267996,
+        "release_attempt": {
+          "air_s": 0.048,
+          "gap_m": 0.001385466179471555,
+          "vz": 0.19141713270135402,
+          "step": 1009
+        },
+        "peak_push_speed_m_s": 0.2794693018480555,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2794693018480555,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.04688731556687176,
+        "hip_flex": 0.3782738165187524,
+        "knee_flex": 0.8536682205634702,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.6436781609195402,
+        "push_rise": 0.043198414733525925,
+        "hip_extension": 0.17663354269088857,
+        "knee_extension": 0.29080890726012154,
+        "coordinated_extension_s": 0.09,
+        "late_extension_s": 0.0,
+        "leg_work_share": 0.3678620780941723,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "late_extension_s",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.8946436796823621,
+        "bottom_step": 770,
+        "last_support_step": 1236,
+        "push_duration_s": 0.932,
+        "max_ground_tilt_rad": 0.15514303348634811,
+        "max_foot_drift_m": 0.008519498055299748,
+        "push_reversal_m": 0.02190813944469805,
+        "bottom_loads_n": [
+          131.78605200722575,
+          80.895630939901,
+          131.68455933113376,
+          80.7104282026717
+        ],
+        "reversal_steps": [
+          1018,
+          1119
+        ],
+        "pelvis_drop_m": 0.057734966470457505,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          4.090614395699442,
+          6.724172939277909,
+          18.584240123919283
+        ],
+        "last_loaded_extension_to_release_s": 0.456,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.17704616080802799,
+        "release_attempt": {
+          "air_s": 0.008,
+          "gap_m": -0.001252405391063814,
+          "vz": 0.13715468139103293,
+          "step": 1011
+        },
+        "peak_push_speed_m_s": 0.2522293784518149,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.2522293784518149,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    },
+    {
+      "seed": 26033,
+      "linked_criteria": true,
+      "technique": {
+        "com_drop": 0.046826279104201673,
+        "hip_flex": 0.3774400286884166,
+        "knee_flex": 0.8537583719485765,
+        "descent_whole_foot": 0.9657534246575342,
+        "bottom_whole_foot": 0.9523809523809523,
+        "early_push_whole_foot": 0.7349397590361446,
+        "push_rise": 0.03994088480977698,
+        "hip_extension": 0.3613648531323024,
+        "knee_extension": 0.24698978143998862,
+        "coordinated_extension_s": 0.106,
+        "late_extension_s": 0.068,
+        "leg_work_share": 0.43008521072491546,
+        "passed": false,
+        "reasons": [
+          "first_upward_flight",
+          "knee_extension",
+          "leg_work_share",
+          "second_dip"
+        ],
+        "ordered_score": 0.9873441289341488,
+        "bottom_step": 770,
+        "last_support_step": 1018,
+        "push_duration_s": 0.496,
+        "max_ground_tilt_rad": 0.10513949015733963,
+        "max_foot_drift_m": 0.0048172585611303805,
+        "push_reversal_m": 0.00997449796698735,
+        "bottom_loads_n": [
+          131.17484821059526,
+          81.92540493553471,
+          131.0256313139779,
+          81.80572600807994
+        ],
+        "reversal_steps": [
+          930,
+          970
+        ],
+        "pelvis_drop_m": 0.05768396344749882,
+        "min_upward_load_bw": 0.0,
+        "positive_work_hip_knee_ankle_j": [
+          2.5051130134506696,
+          4.5638766162167235,
+          9.367264055393061
+        ],
+        "last_loaded_extension_to_release_s": 0.022,
+        "peak_push_step": 1002,
+        "unload_step": 1008,
+        "upward_unload": 0.19762112836819756,
+        "release_attempt": {
+          "air_s": 0.04,
+          "gap_m": 0.0006966380890286285,
+          "vz": 0.17214172261898525,
+          "step": 1010
+        },
+        "peak_push_speed_m_s": 0.26973091837752283,
+        "apex_vs_standing_m": null
+      },
+      "flight": {
+        "seed": 26033,
+        "confirmed": false,
+        "takeoff_step": null,
+        "takeoff_vz_m_s": null,
+        "air_ms": 0.0,
+        "clearance_m": 0.0,
+        "com_rise_m": 0.0,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 1250,
+        "ended": "action_window",
+        "highest_raw_flight": null,
+        "max_ground_upward_m_s": 0.26973091837752283,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918491835336175
+      },
+      "target_passed": false
+    }
+  ]
+}

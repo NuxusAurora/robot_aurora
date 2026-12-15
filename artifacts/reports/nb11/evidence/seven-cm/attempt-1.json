@@ -1,0 +1,170 @@
+{
+  "outcome": "failed",
+  "reasons": [
+    "step 1 left: landing 0.0807 m, requested 0.0700 m",
+    "step 2 right: landing 0.0799 m, requested 0.0700 m",
+    "step 3 left: landing 0.0801 m, requested 0.0700 m"
+  ],
+  "release": {
+    "surface": "standard",
+    "stride": 0.08,
+    "release": 1,
+    "model": "74d16d6be6c72ff8702303ab7de5474aa343d1c6630cc35e177691cd3a25cc22",
+    "evaluation": "de2e33a09a204c8e816c6a9154fb5e16"
+  },
+  "measurements": {
+    "seed": 73109,
+    "angles": [
+      0.0,
+      0.0
+    ],
+    "surface": "standard",
+    "first_foot": "left",
+    "requested_steps": 3,
+    "interrupted": false,
+    "failure": null,
+    "viewer_syncs": 0,
+    "ground_inputs_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "phases": [
+      {
+        "side": "left",
+        "start_tick": 500,
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.002664444102733927,
+        "flights": [
+          {
+            "takeoff_tick": 2773,
+            "peak_m": 0.018762887154559857,
+            "clear_ticks": 1293,
+            "land_tick": 4274,
+            "airborne_dx_m": 0.08103218551039383,
+            "lead_m": 0.08073164390060532
+          }
+        ],
+        "raw_contact_breaks": 1,
+        "end_tick": 6500,
+        "ended_airborne": false
+      },
+      {
+        "side": "right",
+        "start_tick": 6500,
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.0024686938721809634,
+        "flights": [
+          {
+            "takeoff_tick": 8776,
+            "peak_m": 2.0779838378432065e-05,
+            "clear_ticks": 0,
+            "land_tick": 8779,
+            "airborne_dx_m": -3.7496994714933396e-05,
+            "lead_m": -0.08292475462021393
+          },
+          {
+            "takeoff_tick": 8785,
+            "peak_m": 0.0008085917957104194,
+            "clear_ticks": 0,
+            "land_tick": 8840,
+            "airborne_dx_m": 0.0034605101890743395,
+            "lead_m": -0.07940456618525683
+          },
+          {
+            "takeoff_tick": 8846,
+            "peak_m": 3.5223523321637785e-05,
+            "clear_ticks": 0,
+            "land_tick": 8857,
+            "airborne_dx_m": 0.0012877199738512979,
+            "lead_m": -0.07742367954257359
+          },
+          {
+            "takeoff_tick": 8861,
+            "peak_m": 0.020251998960463365,
+            "clear_ticks": 1253,
+            "land_tick": 10272,
+            "airborne_dx_m": 0.15699354161128531,
+            "lead_m": 0.0798887265964985
+          }
+        ],
+        "raw_contact_breaks": 4,
+        "end_tick": 12500,
+        "ended_airborne": false
+      },
+      {
+        "side": "left",
+        "start_tick": 12500,
+        "support_loss_ticks": 0,
+        "support_drift_m": 0.002429399112243852,
+        "flights": [
+          {
+            "takeoff_tick": 14776,
+            "peak_m": 1.8331885537966643e-05,
+            "clear_ticks": 0,
+            "land_tick": 14779,
+            "airborne_dx_m": -3.796178236516179e-05,
+            "lead_m": -0.08200103370902181
+          },
+          {
+            "takeoff_tick": 14785,
+            "peak_m": 0.0008469435604813872,
+            "clear_ticks": 0,
+            "land_tick": 14844,
+            "airborne_dx_m": 0.0037796738968155497,
+            "lead_m": -0.07816222243771899
+          },
+          {
+            "takeoff_tick": 14850,
+            "peak_m": 0.020165678639456716,
+            "clear_ticks": 1254,
+            "land_tick": 16272,
+            "airborne_dx_m": 0.15784919979966716,
+            "lead_m": 0.08013159039492271
+          }
+        ],
+        "raw_contact_breaks": 3,
+        "end_tick": 18500,
+        "ended_airborne": false
+      }
+    ],
+    "completed_ticks": 19500,
+    "control": {
+      "action": "stop",
+      "sequence_id": 5,
+      "deadline_step": null,
+      "stop_reason": null,
+      "actuation_enabled": true,
+      "max_abs_actuator_torque_nm": 3.7701692833147007
+    },
+    "pelvis_dx_m": 0.1999267895653081,
+    "pelvis_dy_m": -0.0020498157868968376,
+    "work_j": 80.19077786543558,
+    "max_ground_m": 0.0,
+    "hold_ticks": 1000,
+    "double_support_ticks": 1000,
+    "final_ticks": 500,
+    "hold_drift_m": 0.002904155045313829,
+    "final_linear": 0.0042751908833590525,
+    "final_angular": 0.009627256578090626,
+    "final_joint": 0.005424482948406549,
+    "final_tilt": 0.008019989923629645,
+    "min_height": 0.7619147910819903,
+    "max_tilt": 0.024832861439746688,
+    "max_joint_speed": 1.120949327618417
+  },
+  "failed_phase": {
+    "index": 1,
+    "side": "left",
+    "support_loss_ticks": 0,
+    "support_drift_m": 0.002664444102733927,
+    "ground_rise_m": 0.0,
+    "flights": [
+      {
+        "peak_m": 0.018762887154559857,
+        "airborne_dx_m": 0.08103218551039383,
+        "lead_m": 0.08073164390060532
+      }
+    ]
+  }
+}

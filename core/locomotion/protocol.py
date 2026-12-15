@@ -8,7 +8,8 @@ SCHEMA = 'g1-locomotion-v1'
 AXES = tuple(f'{side}_{joint}_joint' for side in ('left','right')
              for joint in ('hip_pitch','hip_roll','hip_yaw','knee','ankle_pitch','ankle_roll'))
 SCALE = np.array((.5,.22,.3,.8,.5,.22)*2)
-MotionName = Literal['step_in_place','walk_forward','walk_backward','turn_left','turn_right']
+MotionName = Literal['step_in_place','walk_forward','walk_backward','turn_left','turn_right','settle_from_step',
+                     'step_left','step_right','jump_in_place']
 
 class MotionCommand(CommandRecord):
     action: MotionName

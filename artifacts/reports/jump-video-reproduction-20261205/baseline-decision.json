@@ -1,0 +1,208 @@
+{
+  "weight_sha256": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+  "target_m": 1.4,
+  "passed": false,
+  "trials": [
+    {
+      "seed": 71201,
+      "platforms": false,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.0057575295781498075,
+        "com_forward_in_air_m": -0.0018428829164584392,
+        "com_takeoff_vx_m_s": -0.02709862065884217,
+        "com_takeoff_vz_m_s": 0.18436212731387513,
+        "com_rise_in_air_m": 0.0015542637297567552,
+        "feet_forward_at_touch_m": [
+          -0.0453190315074453,
+          -0.04532862520622528
+        ],
+        "min_foot_forward_in_air_m": -0.04472163727439552,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.042393766710485004,
+        "max_verified_joint_speed_rad_s": 1.9889146819834616,
+        "max_requested_applied_gap_rad": 0.20001719517631344,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m"
+      ]
+    },
+    {
+      "seed": 71203,
+      "platforms": false,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.005759886700198201,
+        "com_forward_in_air_m": -0.001839180378757104,
+        "com_takeoff_vx_m_s": -0.027044162373112725,
+        "com_takeoff_vz_m_s": 0.18439007915183048,
+        "com_rise_in_air_m": 0.0015547680639846906,
+        "feet_forward_at_touch_m": [
+          -0.04533016694091727,
+          -0.04533973931977123
+        ],
+        "min_foot_forward_in_air_m": -0.04473177174328036,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04239548740613597,
+        "max_verified_joint_speed_rad_s": 1.9893785183770036,
+        "max_requested_applied_gap_rad": 0.2000156173458998,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m"
+      ]
+    },
+    {
+      "seed": 71207,
+      "platforms": false,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.005734137944971876,
+        "com_forward_in_air_m": -0.001883129717201974,
+        "com_takeoff_vx_m_s": -0.02769056943312904,
+        "com_takeoff_vz_m_s": 0.18403496477653603,
+        "com_rise_in_air_m": 0.0015483633453936552,
+        "feet_forward_at_touch_m": [
+          -0.045222101621704695,
+          -0.045231595178015394
+        ],
+        "min_foot_forward_in_air_m": -0.04462691280065788,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04237781940981589,
+        "max_verified_joint_speed_rad_s": 1.9840359799011555,
+        "max_requested_applied_gap_rad": 0.20001256765313058,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m"
+      ]
+    },
+    {
+      "seed": 71201,
+      "platforms": true,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.005757529578150344,
+        "com_forward_in_air_m": -0.001842882916458486,
+        "com_takeoff_vx_m_s": -0.02709862065884477,
+        "com_takeoff_vz_m_s": 0.1843621273137641,
+        "com_rise_in_air_m": 0.0015542637297569772,
+        "feet_forward_at_touch_m": [
+          -0.04531903150744523,
+          -0.04532862520622502
+        ],
+        "min_foot_forward_in_air_m": -0.04472163727439608,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.042393766710485004,
+        "max_verified_joint_speed_rad_s": 1.9889146819834571,
+        "max_requested_applied_gap_rad": 0.20001719517631378,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m",
+        "destination_platform_not_reached"
+      ]
+    },
+    {
+      "seed": 71203,
+      "platforms": true,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.005759886700198474,
+        "com_forward_in_air_m": -0.0018391803787572393,
+        "com_takeoff_vx_m_s": -0.027044162373120965,
+        "com_takeoff_vz_m_s": 0.18439007915177497,
+        "com_rise_in_air_m": 0.0015547680639845796,
+        "feet_forward_at_touch_m": [
+          -0.04533016694091763,
+          -0.04533973931977126
+        ],
+        "min_foot_forward_in_air_m": -0.04473177174328063,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04239548740613641,
+        "max_verified_joint_speed_rad_s": 1.98937851837701,
+        "max_requested_applied_gap_rad": 0.2000156173458999,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m",
+        "destination_platform_not_reached"
+      ]
+    },
+    {
+      "seed": 71207,
+      "platforms": true,
+      "metrics": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.0057341379449717955,
+        "com_forward_in_air_m": -0.0018831297172021838,
+        "com_takeoff_vx_m_s": -0.027690569433126005,
+        "com_takeoff_vz_m_s": 0.18403496477653603,
+        "com_rise_in_air_m": 0.0015483633453936552,
+        "feet_forward_at_touch_m": [
+          -0.04522210162170545,
+          -0.04523159517801596
+        ],
+        "min_foot_forward_in_air_m": -0.04462691280065823,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04237781940981622,
+        "max_verified_joint_speed_rad_s": 1.9840359799011598,
+        "max_requested_applied_gap_rad": 0.20001256765313052,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "failures": [
+        "both_feet_forward_distance_below_1_4_m",
+        "destination_platform_not_reached"
+      ]
+    }
+  ]
+}

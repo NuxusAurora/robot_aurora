@@ -1,0 +1,11 @@
+{
+  "families": ["margin","rate"],
+  "order": "Select a checkpoint per family by its recorded development and trajectory-validation rules. Screen it on the family's declared 16 low-friction scenarios. A family enters final comparison only if all screening cases pass.",
+  "paired_screening_seeds": [6210300,6210307],
+  "selection": "Require eight passes. If both pass, use the lowest worst measured actuated joint speed across these same initial states. Break an exact tie by the order of the families.",
+  "attempt_index": 1,
+  "official_low_friction": [6240000,6240015],
+  "new_confirmation_on_both_surfaces": [6280016,6280031],
+  "standard_regression": [[500000,500019],[4726700,4726715]],
+  "supplemental_stop": "Use the same two seeds and six stop phases as the first frozen candidate on both surfaces. No change to stepping qualification or stop criteria."
+}

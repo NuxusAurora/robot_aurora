@@ -1,0 +1,228 @@
+{
+  "target_minimum_sole_clearance_m": 0.25,
+  "ballistic_speed_for_25_cm_com_rise_m_s": 2.2147234590350102,
+  "candidates": {
+    "sole": {
+      "model": "9ba4f7d42369ea5002495a1fe51dfabe47a96cd02918d11775bdc2e83c88a73b",
+      "flight": {
+        "seed": 505103,
+        "confirmed": true,
+        "takeoff_step": 731,
+        "takeoff_vz_m_s": 0.21421005183958378,
+        "air_ms": 76.0,
+        "clearance_m": 0.010219521998912334,
+        "com_rise_m": 0.0021322425984080517,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 769,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 731,
+          "takeoff_vz_m_s": 0.21421005183958378,
+          "air_ms": 76.0,
+          "clearance_m": 0.010219521998912334,
+          "com_rise_m": 0.0021322425984080517,
+          "takeoff_com_z_m": 0.6783625896666589,
+          "apex_com_z_m": 0.6804948322650669
+        },
+        "takeoff_com_z_m": 0.6783625896666589,
+        "apex_com_z_m": 0.6804948322650669,
+        "max_ground_upward_m_s": 0.31839291073715126,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918508042068946
+      },
+      "loaded_launch": {
+        "first_step": 631,
+        "last_step": 730,
+        "loaded_frames": 99,
+        "peak_foot_force_n": 532.8466062075415,
+        "joints": {
+          "left_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9696969696969697,
+            "peak_abs_measured_torque_nm": 24.123519308233426,
+            "peak_measured_torque_fraction": 0.2741309012299253
+          },
+          "left_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 1.0,
+            "peak_abs_measured_torque_nm": 47.22983800374965,
+            "peak_measured_torque_fraction": 0.3397830072212205
+          },
+          "left_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.7575757575757576,
+            "peak_abs_measured_torque_nm": 15.330192842133073,
+            "peak_measured_torque_fraction": 0.30660385684266145
+          },
+          "right_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9696969696969697,
+            "peak_abs_measured_torque_nm": 24.133287613203365,
+            "peak_measured_torque_fraction": 0.27424190469549276
+          },
+          "right_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 1.0,
+            "peak_abs_measured_torque_nm": 47.19473010042702,
+            "peak_measured_torque_fraction": 0.33953043237717284
+          },
+          "right_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.7575757575757576,
+            "peak_abs_measured_torque_nm": 15.318584232034624,
+            "peak_measured_torque_fraction": 0.3063716846406925
+          }
+        }
+      }
+    },
+    "impulse": {
+      "model": "6aa06887d5a5b6bed4ba9f403207d1c678225e10d31a0046c755552c6dd74bbb",
+      "flight": {
+        "seed": 505103,
+        "confirmed": true,
+        "takeoff_step": 733,
+        "takeoff_vz_m_s": 0.38887950357727047,
+        "air_ms": 62.0,
+        "clearance_m": 0.002505052290989439,
+        "com_rise_m": 0.007319075358749205,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 764,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 733,
+          "takeoff_vz_m_s": 0.38887950357727047,
+          "air_ms": 62.0,
+          "clearance_m": 0.002505052290989439,
+          "com_rise_m": 0.007319075358749205,
+          "takeoff_com_z_m": 0.6583672351302121,
+          "apex_com_z_m": 0.6656863104889613
+        },
+        "takeoff_com_z_m": 0.6583672351302121,
+        "apex_com_z_m": 0.6656863104889613,
+        "max_ground_upward_m_s": 0.4207253551150336,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918508042068946
+      },
+      "loaded_launch": {
+        "first_step": 633,
+        "last_step": 732,
+        "loaded_frames": 99,
+        "peak_foot_force_n": 595.4155058055514,
+        "joints": {
+          "left_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9191919191919192,
+            "peak_abs_measured_torque_nm": 30.01725401157691,
+            "peak_measured_torque_fraction": 0.34110515922246487
+          },
+          "left_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.98989898989899,
+            "peak_abs_measured_torque_nm": 59.35905894795428,
+            "peak_measured_torque_fraction": 0.4270435895536279
+          },
+          "left_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9090909090909091,
+            "peak_abs_measured_torque_nm": 19.732561331420072,
+            "peak_measured_torque_fraction": 0.39465122662840146
+          },
+          "right_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9191919191919192,
+            "peak_abs_measured_torque_nm": 30.030186125368388,
+            "peak_measured_torque_fraction": 0.3412521150610044
+          },
+          "right_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.98989898989899,
+            "peak_abs_measured_torque_nm": 59.33269474221237,
+            "peak_measured_torque_fraction": 0.42685391900872205
+          },
+          "right_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9090909090909091,
+            "peak_abs_measured_torque_nm": 19.72234800300174,
+            "peak_measured_torque_fraction": 0.3944469600600348
+          }
+        }
+      }
+    },
+    "grounded": {
+      "model": "9d1168b08ac1614953b83e0df9a253efbe6a3e596b3e27265c5098458125bb98",
+      "flight": {
+        "seed": 505103,
+        "confirmed": true,
+        "takeoff_step": 737,
+        "takeoff_vz_m_s": 0.32585557842985047,
+        "air_ms": 60.0,
+        "clearance_m": 0.003387167105443495,
+        "com_rise_m": 0.005092821319714003,
+        "first_body_contact": null,
+        "trip_reason": null,
+        "verified_steps": 767,
+        "ended": "foot_touchdown",
+        "highest_raw_flight": {
+          "takeoff_step": 737,
+          "takeoff_vz_m_s": 0.32585557842985047,
+          "air_ms": 60.0,
+          "clearance_m": 0.003387167105443495,
+          "com_rise_m": 0.005092821319714003,
+          "takeoff_com_z_m": 0.661917445289782,
+          "apex_com_z_m": 0.667010266609496
+        },
+        "takeoff_com_z_m": 0.661917445289782,
+        "apex_com_z_m": 0.667010266609496,
+        "max_ground_upward_m_s": 0.43260333406717066,
+        "mass_kg": 33.341142000000005,
+        "initial_com_z_m": 0.6918508042068946
+      },
+      "loaded_launch": {
+        "first_step": 637,
+        "last_step": 736,
+        "loaded_frames": 99,
+        "peak_foot_force_n": 604.5057647433833,
+        "joints": {
+          "left_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9191919191919192,
+            "peak_abs_measured_torque_nm": 31.285074781605335,
+            "peak_measured_torque_fraction": 0.35551221342733336
+          },
+          "left_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9292929292929293,
+            "peak_abs_measured_torque_nm": 59.73581249940372,
+            "peak_measured_torque_fraction": 0.42975404675830015
+          },
+          "left_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9090909090909091,
+            "peak_abs_measured_torque_nm": 20.32767261174095,
+            "peak_measured_torque_fraction": 0.40655345223481903
+          },
+          "right_hip_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9191919191919192,
+            "peak_abs_measured_torque_nm": 31.33201568519342,
+            "peak_measured_torque_fraction": 0.35604563278628887
+          },
+          "right_knee_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9292929292929293,
+            "peak_abs_measured_torque_nm": 59.80765146704158,
+            "peak_measured_torque_fraction": 0.4302708738636085
+          },
+          "right_ankle_pitch_joint": {
+            "peak_target_slew_rad_s": 1.0000000000000009,
+            "slew_limit_fraction": 0.9090909090909091,
+            "peak_abs_measured_torque_nm": 20.301497479924933,
+            "peak_measured_torque_fraction": 0.40602994959849864
+          }
+        }
+      }
+    }
+  }
+}

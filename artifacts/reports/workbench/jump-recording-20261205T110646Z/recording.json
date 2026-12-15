@@ -1,0 +1,142 @@
+{
+  "created_utc": "2026-12-05T11:07:44.064694+00:00",
+  "instruction": "jump",
+  "brain": "gpt-6.2-sol",
+  "simulator": "MuJoCo",
+  "experiment": "jump_in_place",
+  "review": "approve",
+  "display": "完整原生 NeuroBot 工作台",
+  "width": 1600,
+  "height": 900,
+  "checked_layout_updates": 1704,
+  "status": "interrupted",
+  "trained_rounds": 4,
+  "evaluated_rounds": 4,
+  "evaluations_passed": 0,
+  "mission_state": "experiment/missions/a367232bf8c34d75a447d3ed47860ef5/state.json",
+  "transitions": [
+    {
+      "second": 0.0,
+      "status": "等待指令",
+      "rounds": 0,
+      "evaluated": 0
+    },
+    {
+      "second": 2.871,
+      "status": "大脑正在解释指令",
+      "rounds": 0,
+      "evaluated": 0
+    },
+    {
+      "second": 11.283,
+      "status": "awaiting_approval",
+      "rounds": 0,
+      "evaluated": 0
+    },
+    {
+      "second": 17.091,
+      "status": "正在登记审批决定",
+      "rounds": 0,
+      "evaluated": 0
+    },
+    {
+      "second": 18.299,
+      "status": "training",
+      "rounds": 1,
+      "evaluated": 0
+    },
+    {
+      "second": 22.92,
+      "status": "qualifying",
+      "rounds": 1,
+      "evaluated": 0
+    },
+    {
+      "second": 26.414,
+      "status": "evaluated",
+      "rounds": 1,
+      "evaluated": 1
+    },
+    {
+      "second": 26.828,
+      "status": "training",
+      "rounds": 2,
+      "evaluated": 1
+    },
+    {
+      "second": 31.025,
+      "status": "qualifying",
+      "rounds": 2,
+      "evaluated": 1
+    },
+    {
+      "second": 33.951,
+      "status": "evaluated",
+      "rounds": 2,
+      "evaluated": 2
+    },
+    {
+      "second": 34.357,
+      "status": "training",
+      "rounds": 3,
+      "evaluated": 2
+    },
+    {
+      "second": 38.997,
+      "status": "qualifying",
+      "rounds": 3,
+      "evaluated": 2
+    },
+    {
+      "second": 42.232,
+      "status": "evaluated",
+      "rounds": 3,
+      "evaluated": 3
+    },
+    {
+      "second": 42.636,
+      "status": "planning",
+      "rounds": 4,
+      "evaluated": 3
+    },
+    {
+      "second": 42.707,
+      "status": "training",
+      "rounds": 4,
+      "evaluated": 3
+    },
+    {
+      "second": 46.323,
+      "status": "qualifying",
+      "rounds": 4,
+      "evaluated": 3
+    },
+    {
+      "second": 49.538,
+      "status": "evaluated",
+      "rounds": 4,
+      "evaluated": 4
+    },
+    {
+      "second": 49.953,
+      "status": "training",
+      "rounds": 5,
+      "evaluated": 4
+    },
+    {
+      "second": 50.024,
+      "status": "interrupted",
+      "rounds": 5,
+      "evaluated": 4
+    }
+  ],
+  "video": {
+    "filename": "neurobot-jump-workbench.mp4",
+    "codec": "h264",
+    "fps": "30/1",
+    "duration_s": 57.433333,
+    "frames_decoded": 1723,
+    "complete_workbench_markers_in_all_frames": true,
+    "sha256": "d9feac809da46c13bd29fffa168c65f20b375d9966addc13eb9bc2465cec7c2d"
+  }
+}

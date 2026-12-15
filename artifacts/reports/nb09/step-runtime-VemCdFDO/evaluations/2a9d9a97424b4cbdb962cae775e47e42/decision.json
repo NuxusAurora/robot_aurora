@@ -1,0 +1,38 @@
+{
+  "policy": "g1-flat-step-and-stop-release-v1",
+  "evaluation_id": "2a9d9a97424b4cbdb962cae775e47e42",
+  "pair_id": "b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4",
+  "baseline_release": null,
+  "gait_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+  "stop_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869",
+  "trials_sha256": "b14ce418042e595b6fc035bb8aaf81570b797c3efb74046f04c0ae283e1a4f52",
+  "passed": true,
+  "groups": {
+    "standard": {
+      "trials": 20,
+      "passed": 20
+    },
+    "low-friction": {
+      "trials": 16,
+      "passed": 16
+    },
+    "stop": {
+      "trials": 72,
+      "passed": 72,
+      "support": {
+        "0.4": {
+          "double": 18,
+          "other": 6,
+          "right_airborne": 7,
+          "left_airborne": 5
+        },
+        "0.6": {
+          "double": 20,
+          "other": 4,
+          "right_airborne": 7,
+          "left_airborne": 5
+        }
+      }
+    }
+  }
+}

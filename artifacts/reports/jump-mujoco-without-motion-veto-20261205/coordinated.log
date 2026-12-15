@@ -1,0 +1,41 @@
+000 vertical 0.0100 m drift=0.1239 m quiet=343 body=None flights=1 step=True
+000 height 0.2940 m drift=0.6191 m quiet=0 body=887 flights=2 step=True
+001 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+001 height 0.2975 m drift=0.4753 m quiet=0 body=898 flights=2 step=True
+002 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+002 height 0.3533 m drift=0.4685 m quiet=0 body=903 flights=2 step=True
+003 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+003 height 0.3434 m drift=0.4647 m quiet=0 body=908 flights=2 step=True
+004 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+004 height 0.3434 m drift=0.4647 m quiet=0 body=908 flights=2 step=True
+005 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+005 height 0.2769 m drift=0.4630 m quiet=0 body=905 flights=2 step=True
+006 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+006 height 0.2769 m drift=0.4630 m quiet=0 body=905 flights=2 step=True
+007 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+007 height 0.2769 m drift=0.4630 m quiet=0 body=905 flights=2 step=True
+008 vertical 0.0161 m drift=0.0565 m quiet=1000 body=None flights=1 step=True
+008 height 0.2769 m drift=0.4630 m quiet=0 body=905 flights=2 step=True
+009 vertical 0.0208 m drift=0.0440 m quiet=975 body=None flights=2 step=True
+009 height 0.2769 m drift=0.4630 m quiet=0 body=905 flights=2 step=True
+010 vertical 0.0208 m drift=0.0440 m quiet=975 body=None flights=2 step=True
+010 height 0.2818 m drift=0.4629 m quiet=0 body=902 flights=2 step=True
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/artifacts/reports/jump-mujoco-without-motion-veto-20261205/coordinated.py", line 121, in <module>
+    search(**vars(parser.parse_args()))
+  File "/home/nuxusaurora/code/robot_aurora/artifacts/reports/jump-mujoco-without-motion-veto-20261205/coordinated.py", line 83, in search
+    rows = list(pool.map(run_one, [w for _, w in batch]))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/home/nuxusaurora/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/threading.py", line 327, in wait
+    waiter.acquire()
+KeyboardInterrupt

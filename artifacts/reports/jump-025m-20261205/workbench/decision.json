@@ -1,0 +1,68 @@
+{
+  "passed": false,
+  "model": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+  "min_clearance_m": 0.25,
+  "passed_trials": 0,
+  "trials": [
+    {
+      "seed": 4359,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 30,
+      "clearance_m": 0.00573397022431407,
+      "drift_m": 0.04911877351884611,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.3286899433346246,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 1.9840009789732926,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.033543274290777574,
+      "stop_max_angular_rad_s": 0.14181839562012397
+    },
+    {
+      "seed": 7681,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 30,
+      "clearance_m": 0.005742692212913699,
+      "drift_m": 0.0491654050189563,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.32885332067327033,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 1.9857971609916834,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.03298465029129242,
+      "stop_max_angular_rad_s": 0.14072486307241572
+    },
+    {
+      "seed": 9653,
+      "steps": 2250,
+      "initial_quiet_ticks": 250,
+      "flights": 1,
+      "flight_ticks": 30,
+      "clearance_m": 0.005760584332655254,
+      "drift_m": 0.04925065990244952,
+      "quiet_ticks": 1000,
+      "upward_m_s": 0.329247508697403,
+      "corrective_step": false,
+      "safety_trip": false,
+      "trip_reason": null,
+      "interrupted": false,
+      "peak_verified_joint_speed_rad_s": 1.9895094136709266,
+      "fastest_joint": "left_knee_joint",
+      "stop_max_linear_m_s": 0.032968006312060205,
+      "stop_max_angular_rad_s": 0.14266309847885805
+    }
+  ],
+  "reasons": [
+    "双脚最低足底离地须达到 0.25 米。"
+  ]
+}

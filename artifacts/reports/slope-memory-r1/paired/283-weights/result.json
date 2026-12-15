@@ -1,0 +1,102 @@
+{
+  "arm": "weights",
+  "seed": 283,
+  "reached": true,
+  "frozen": "frozen-0.json",
+  "sha256": "4cf8480cabbae23680c95bbb7245d564ff87a2476639dbca89e6a009823bd0eb",
+  "train_ticks": 142750,
+  "train_trials": 10,
+  "qualification_ticks": 321200,
+  "ticks_to_qualified": 463950,
+  "submissions": 1,
+  "final_decision": {
+    "policy": "g1-slope-memory-ten-step-v1",
+    "sha256": "4cf8480cabbae23680c95bbb7245d564ff87a2476639dbca89e6a009823bd0eb",
+    "trials_sha256": "04cfe36f294991c523ab01f1835def5e72d2a40ba08ddfcccc623ac0d2071805",
+    "cases": [
+      {
+        "case": {
+          "degrees": 2.0,
+          "seed": 7841000,
+          "first": "left",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 2.0,
+          "seed": 7841001,
+          "first": "right",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 0.0,
+          "seed": 7841002,
+          "first": "left",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 0.0,
+          "seed": 7841003,
+          "first": "right",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 1.0,
+          "seed": 7841004,
+          "first": "left",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 1.0,
+          "seed": 7841005,
+          "first": "right",
+          "steps": 10
+        },
+        "reasons": []
+      }
+    ],
+    "passed": true,
+    "ticks": 321200
+  },
+  "unseen": {
+    "policy": "g1-slope-memory-ten-step-v1",
+    "sha256": "4cf8480cabbae23680c95bbb7245d564ff87a2476639dbca89e6a009823bd0eb",
+    "trials_sha256": "62af12a155154537966364007fbd767bd22e7b5cab4ea97e60b54fc3627e6720",
+    "cases": [
+      {
+        "case": {
+          "degrees": 1.75,
+          "seed": 7841500,
+          "first": "left",
+          "steps": 10
+        },
+        "reasons": []
+      },
+      {
+        "case": {
+          "degrees": 1.75,
+          "seed": 7841501,
+          "first": "right",
+          "steps": 10
+        },
+        "reasons": []
+      }
+    ],
+    "passed": true,
+    "ticks": 95200
+  }
+}

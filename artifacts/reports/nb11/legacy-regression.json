@@ -1,0 +1,44 @@
+{
+  "stand": [
+    "passed",
+    [],
+    {
+      "episode": "/home/nuxusaurora/code/robot_aurora/data/episodes/20261205T064451Z-fe50282425",
+      "status": "completed",
+      "control": {
+        "action": "stand",
+        "sequence_id": 1,
+        "deadline_step": 1000,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 1.7787218453751719
+      },
+      "steps": 1000,
+      "states_sha256": "d4201e06e75c2a7740013745d33893a4d6f07343d262f9dab1b81875025a3520",
+      "min_height_m": 0.79,
+      "peak_tilt_rad": 0.0008305002022287087
+    }
+  ],
+  "step_in_place": [
+    "passed",
+    [],
+    {
+      "episode": "/home/nuxusaurora/code/robot_aurora/data/episodes/20261205T064453Z-9550895ee7",
+      "status": "completed",
+      "control": {
+        "action": "stop",
+        "sequence_id": 4,
+        "deadline_step": null,
+        "stop_reason": null,
+        "actuation_enabled": true,
+        "max_abs_actuator_torque_nm": 1.369899376828272
+      },
+      "steps": 6000,
+      "states_sha256": "db7f6b71703bb82eea6a251c99b80d11589ce443933d18684fe5c63e0abcc122",
+      "single_support_samples": 117,
+      "request_step": 4000,
+      "capture_step": 5000,
+      "double_support_hold_ticks": 1000
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+test_unit_gains_reproduce_original_labels_without_touching_observations (test_feedback_rates.RateLabelTests.test_unit_gains_reproduce_original_labels_without_touching_observations) ... ok
+test_zero_gains_remove_only_velocity_error_and_pitch_rate (test_feedback_rates.RateLabelTests.test_zero_gains_remove_only_velocity_error_and_pitch_rate) ... ok
+test_rejects_short_repeated_or_out_of_order_blocks (test_finalist.FinalistSelectionTests.test_rejects_short_repeated_or_out_of_order_blocks) ... ok
+test_speed_observer_reproduces_independent_neural_trial (test_finalist.FinalistSelectionTests.test_speed_observer_reproduces_independent_neural_trial) ... ok
+test_observer_includes_velocity_at_a_guardian_veto (test_margin_probe.MarginProbeTests.test_observer_includes_velocity_at_a_guardian_veto) ... ok
+test_ranking_prioritizes_passes_then_speed_then_swing_height (test_margin_probe.MarginProbeTests.test_ranking_prioritizes_passes_then_speed_then_swing_height) ... ok
+test_contact_solver_uses_the_requested_surface (test_paired_stops.PairedStopTests.test_contact_solver_uses_the_requested_surface) ... ok
+test_standard_surface_replays_a_completed_and_a_tripped_transition (test_paired_stops.PairedStopTests.test_standard_surface_replays_a_completed_and_a_tripped_transition) ... ok
+test_heldout_trajectory_matches_relabelled_feedback (test_quasistatic_distillation.FrictionDistillationTests.test_heldout_trajectory_matches_relabelled_feedback) ... ok
+test_mismatched_labels_are_rejected_before_training (test_quasistatic_distillation.FrictionDistillationTests.test_mismatched_labels_are_rejected_before_training) ... ok
+test_distillation_reference_has_no_clipped_frames (test_quasistatic_distillation.QuasistaticTeacherTests.test_distillation_reference_has_no_clipped_frames) ... ok
+test_support_transfer_then_alternating_swing (test_quasistatic_distillation.QuasistaticTeacherTests.test_support_transfer_then_alternating_swing) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 18.823s
+
+OK

@@ -1,0 +1,104 @@
+{
+  "status": "completed",
+  "attempts": [
+    {
+      "outcome": "unsupported",
+      "evidence": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/attempt-1.json",
+      "sha256": "2ce375da57ffddd3ee8999cd0edc96b7185ea5da23d2e36094e4c7e983671256",
+      "release": null
+    },
+    {
+      "outcome": "missing",
+      "evidence": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/attempt-2.json",
+      "sha256": "1af58ef6142e7b7a3ce2e8812d3da323c861e46c625fb795acf21130efb30113",
+      "release": null
+    },
+    {
+      "outcome": "passed",
+      "evidence": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/attempt-3.json",
+      "sha256": "df33cd7e40353efb9faeecaf80d9bdfcd6ae118f53e448e4d80a0f20efdeabb9",
+      "release": {
+        "surface": "standard",
+        "stride": 0.08,
+        "release": 1,
+        "model": "065bade6f391649708803b27d46fef3e4b7056e02dab5c16cdf3b1a987ef574e",
+        "evaluation": "22c05c4e365c495f97dfeb2ddc7801f1"
+      }
+    }
+  ],
+  "rounds": [
+    {
+      "number": 1,
+      "defect": 1,
+      "plan": {
+        "curriculum": "pivot_and_place",
+        "reason": "The measured failure is the absence of an accepted turn-and-step bundle on the standard surface. This curriculum trains the requested 180° left pivot followed by one forward step as a single sequence."
+      },
+      "curriculum_revision": 0,
+      "candidate": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/round-1/work-8d21ad3d432e46c89b0427f9939befc8",
+      "model": "065bade6f391649708803b27d46fef3e4b7056e02dab5c16cdf3b1a987ef574e",
+      "evaluation": {
+        "id": "22c05c4e365c495f97dfeb2ddc7801f1",
+        "passed": true,
+        "report": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/round-1/evaluations/22c05c4e365c495f97dfeb2ddc7801f1/decision.json",
+        "sha256": "027f59806d749b996704b1b0be8f99df78d37ff3361ca1a445e6bddc631e4fb6"
+      },
+      "release": 1
+    }
+  ],
+  "defects": [
+    {
+      "target": "unmodeled",
+      "instruction": "向左转半圈，然后前进一步。",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "先向左转180°，再沿转身后的朝向向前迈一步。"
+      ],
+      "failed_phase": null,
+      "evidence": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/attempt-1.json",
+      "requested": {
+        "instruction": "向左转半圈，然后前进一步。",
+        "kind": "unmodeled",
+        "steps": 1,
+        "unmet": "先向左转180°，再沿转身后的朝向向前迈一步。"
+      },
+      "action": "design a measurable primitive and an independent qualification suite"
+    },
+    {
+      "target": "turn_then_walk",
+      "instruction": "向左转半圈，然后前进一步。",
+      "surface": "standard",
+      "different_stride": false,
+      "reasons": [
+        "no accepted turn and footstep bundle on requested surface"
+      ],
+      "failed_phase": null,
+      "evidence": "/tmp/neurobot-turn-check-2jhosabm/memory/missions/a8029537d4974d87a8970deb0bb6d1c8/attempt-2.json",
+      "requested": {
+        "instruction": "向左转半圈，然后前进一步。",
+        "kind": "turn_then_walk",
+        "turn_degrees": 180.0,
+        "steps": 1,
+        "unmet": ""
+      },
+      "action": "propose an isolated training experiment"
+    }
+  ],
+  "capability_proposal": {
+    "needed_capability": "在标准地面上向左原地转 180°，再沿转身后的朝向向前迈一步，使用默认步幅。",
+    "candidate_change": "提议新增可独立评估的左转 180° 原语，并为转身与前进一步的组合设计资格测试。现有站立、原地踏步、左右侧步和停止原语的已知语义不足以保证左转 180°，也不足以保证沿新朝向向前迈一步。若原地踏步仅产生原地落脚，还需单步前进原语。",
+    "measured_outcome": "独立评估者在标准地面上使用外部位姿与落脚观测，记录带方向的航向变化、平面位移和落脚顺序。先观测到左转 180°，再观测到沿转后朝向的一次前进落脚，步长符合默认步幅。评估前约定角度、转身期间的平移、前进方向和步幅容差，并验证判据能够区分右转半圈、转身前迈步、沿原朝向迈步和多迈一步。"
+  },
+  "recovered_objective": {
+    "instruction": "向左转半圈，然后前进一步。",
+    "kind": "turn_then_walk",
+    "turn_degrees": 180.0,
+    "steps": 1,
+    "first_foot": null,
+    "stride_cm": null,
+    "duration_s": null,
+    "surface": null,
+    "unmet": ""
+  }
+}

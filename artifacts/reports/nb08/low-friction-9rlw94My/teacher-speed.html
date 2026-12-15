@@ -1,0 +1,23 @@
+<style>
+  #teacher-speed {font-family:var(--font-sans,system-ui),sans-serif; color:var(--foreground,CanvasText); font-variant-numeric:tabular-nums}
+  #teacher-speed h3 {font-size:1.05em;font-weight:500;margin:0 0 .25em}
+  #teacher-speed p {margin:0 0 .9em;color:var(--muted-foreground,GrayText)}
+  #teacher-speed .speed-grid {display:grid;grid-template-columns:auto minmax(4em,1fr) auto;align-items:center;column-gap:.85em;row-gap:.4em}
+  #teacher-speed .label {color:var(--muted-foreground,GrayText);font-size:.9em}
+  #teacher-speed .scale {height:1.4em;position:relative;display:grid;align-items:center;border-right:1px dashed var(--muted-foreground,GrayText);background:linear-gradient(to right,transparent 49.85%,var(--border,GrayText) 50%,transparent 50.15%)}
+  #teacher-speed .bar {display:block;height:.65em;background:var(--chart-1,currentColor);width:var(--extent)}
+  #teacher-speed .axis {grid-column:2;display:flex;justify-content:space-between;font-size:.85em;color:var(--muted-foreground,GrayText)}
+  #teacher-speed .value {text-align:right}
+</style>
+<section id="teacher-speed" aria-labelledby="teacher-speed-title">
+  <h3 id="teacher-speed-title">俯仰角速度反馈与关节峰值速度</h3>
+  <p>离线教师 · 相同的 3 个低摩擦初态 · 每次踏步 30 秒</p>
+  <div class="speed-grid" role="img" aria-label="保持线速度反馈增益为 0.25。俯仰角速度反馈增益为 0.10、0.05、0.00 时，三次试验中的实测最高关节速度依次为 1.97、0.48、0.41 rad/s。Guardian 上限为 2.00 rad/s。">
+    <span class="label">俯仰增益</span><span class="label">关节峰值速度（rad/s）</span><span></span>
+    <span>0.10</span><span class="scale"><span class="bar" style="--extent:98.6431%"></span></span><span class="value">1.97</span>
+    <span>0.05</span><span class="scale"><span class="bar" style="--extent:24.0047%"></span></span><span class="value">0.48</span>
+    <span>0.00</span><span class="scale"><span class="bar" style="--extent:20.4607%"></span></span><span class="value">0.41</span>
+    <div class="axis"><span>0</span><span>1</span><span>2</span></div>
+    <span class="label">上限</span>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+{
+  "stage": "NB-08, low-friction MuJoCo step-in-place",
+  "control_parent": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt",
+  "control_parent_sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f",
+  "terrain": {"kind": "flat", "friction": 0.4, "original_friction": 0.6},
+  "teacher_training_seeds_start": 6100000,
+  "development_seed_range": [6200000,6200999],
+  "screening_seed_range": [6210000,6219999],
+  "fixed_acceptance_seeds": [6240000,6240001,6240002,6240003,6240004,6240005,6240006,6240007,6240008,6240009,6240010,6240011,6240012,6240013,6240014,6240015],
+  "independent_confirmation_start": 6280000,
+  "selection": "Only training/development/screening physics may influence training. Freeze and hash each finalist before a full acceptance test. If there was a prior acceptance attempt, additionally confirm the winner on 16 previously unopened seeds, block 6280000+16*i for finalist attempt i (zero based).",
+  "regression": "Run original 20-seed standard-surface evaluator and prior 16 flat seeds on the winner; report separately. No deployment.",
+  "acceptance": "All 16 on the .40 friction surface, same original 30-second stepping, safety, energy, drift and alternation rules."
+}

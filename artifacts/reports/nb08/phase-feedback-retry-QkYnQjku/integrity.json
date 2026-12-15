@@ -1,0 +1,23 @@
+{
+  "at_utc": "2026-12-05T02:41:18.619357+00:00",
+  "continuous_parent_audit": {
+    "first_round": 15,
+    "last_round": 31,
+    "total": 136,
+    "passed": 104,
+    "failed_but_finished_30s": 26,
+    "stops": {
+      "guardian: joint velocity outside range: left_ankle_pitch_joint": 6
+    }
+  },
+  "active_standing_model": "9512440835f446d2ac262c575379e587",
+  "active_actor_sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+  "protected_sha256": {
+    "core/guardian/safety.py": "b4bbbc39082c5410da699766c9e0a1a0cdb2a5db9bbaa94e890b04fed611e284",
+    "core/spinal_cord/controller.py": "e26dcbf9aca96164d48095539c7ede0519eac5f5b3c0541557706dacccc40462",
+    "core/spinal_cord/standing.py": "10a3d5575a0817f824c56e2dc1246c89248c2ca8fc2f4cf98afa754f44e0de62",
+    "simulation/mujoco_env.py": "4b9ff8b90fc5ad4d0d34d314eaed1e188f337861ea20475d2c34fea7453df090"
+  },
+  "evaluator_sha256": "50639c78948158e7ccccf4c489ce1733709d4494067d5809bc4707dca8524607",
+  "evaluator_matches_git_head": true
+}

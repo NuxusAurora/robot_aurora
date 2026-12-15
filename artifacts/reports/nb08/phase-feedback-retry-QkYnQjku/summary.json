@@ -1,0 +1,93 @@
+{
+  "as_of_utc": "2026-12-05T02:45:42.947522+00:00",
+  "scope": "flat-ground, simulation, step-in-place-v1-30s-20seeds",
+  "actor": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt",
+  "parent": "evolution/candidates/continuous-DCfjwN8V-round-000014-e2cfc0/actor.pt",
+  "fixed": {
+    "passed": 20,
+    "trials": 20,
+    "qualified": true,
+    "guardian_stops": 0,
+    "completed_30s": 20,
+    "report": "artifacts/reports/nb08/evaluation-20261205T024029Z-93f0f645",
+    "sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f"
+  },
+  "parent_fixed": {
+    "passed": 18,
+    "trials": 20,
+    "qualified": false,
+    "guardian_stops": 0,
+    "completed_30s": 20,
+    "report": "artifacts/reports/nb08/evaluation-20261205T015936Z-12423001",
+    "sha256": "e1f513f03016f21896f47434ea870e10ace1725c49b6feae94a197e0f834b126"
+  },
+  "paired_unseen": {
+    "parent": {
+      "passed": 12,
+      "trials": 16,
+      "completed_30s": 15,
+      "guardian_stops": 1
+    },
+    "candidate": {
+      "passed": 13,
+      "trials": 16,
+      "completed_30s": 16,
+      "guardian_stops": 0
+    },
+    "new_pass": 3,
+    "new_fail": 2,
+    "seed_first": 4726700,
+    "seed_last": 4726715
+  },
+  "stop_diagnostic": {
+    "passed": 8,
+    "trials": 12,
+    "seeds": [
+      4769000,
+      4769001
+    ],
+    "failed_transition_times_s": [
+      3.6,
+      19.0
+    ]
+  },
+  "late_flexion_development": {
+    "knee-025mrad": {
+      "passed": 1,
+      "trials": 6,
+      "completed_30s": 5,
+      "guardian_stops": 1
+    },
+    "knee-065mrad": {
+      "passed": 0,
+      "trials": 6,
+      "completed_30s": 6,
+      "guardian_stops": 0
+    },
+    "knee-115mrad": {
+      "passed": 0,
+      "trials": 6,
+      "completed_30s": 6,
+      "guardian_stops": 0
+    },
+    "parent": {
+      "passed": 6,
+      "trials": 6,
+      "completed_30s": 6,
+      "guardian_stops": 0
+    }
+  },
+  "late_flexion_advanced": [],
+  "formal_runtime_activated": false,
+  "regression": {
+    "run": 111,
+    "passed": 110,
+    "skipped": 1
+  },
+  "separate_research_tests_passed": 4,
+  "background_experiment": {
+    "active": true,
+    "completed_round": 37,
+    "parent": "/home/nuxusaurora/code/robot_aurora/evolution/candidates/continuous-DCfjwN8V-round-000014-e2cfc0/actor.pt"
+  }
+}

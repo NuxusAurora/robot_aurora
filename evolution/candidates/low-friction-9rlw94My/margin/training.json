@@ -1,0 +1,36 @@
+{
+  "method": "supervised continuation using real low-friction trajectories and offline perturbed feedback labels",
+  "friction": 0.4,
+  "seed": 61231,
+  "updates": [
+    4000,
+    12000,
+    24000
+  ],
+  "learning_rate": 0.0005,
+  "parent": "evolution/candidates/low-friction-9rlw94My/qs-a/update-24000/actor.pt",
+  "parent_sha256": "18ee58597de95853534e0bbbe552471f5ebca5a8f1c327c0df4c6475ee4b15b0",
+  "reference": "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/reference.npz",
+  "reference_sha256": "7734eaeb35c266ffe73a5c61ca15b35dee39bb67aede2cbdcdbcd64a2b8c3283",
+  "source_sha256": "47940475cc426decd55d8f5950f0129a2664d6c058bc93d2ad5833fb842ee918",
+  "helper_sha256": "fbb07480058344320216357d140c2b187678cc4fc8957e414e900192b685ed6a",
+  "training_rows": 44208,
+  "teacher_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102100.npz": "832955864bc1f1670f29112087329a46a5d63049dd111491bf3345323fdf15cc",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102101.npz": "56222934b2eb9681693f9ca0b786f872b01c4702ca4ec87b412b96dbe5951482",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102102.npz": "f9f7ccddf225db744ae050d33425cb2c219a82d65e61d33346e94ccce808ce7e",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102103.npz": "77fd0ea00628353ce1bcb9abadfac182b3761800ec0c985601aac38664d19987",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102104.npz": "d39f453755e76edb01aa7d796e4a23f3d47f6996f922528989ecc1cc9648016e",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102105.npz": "aeffd3b895756811807dd19aaad300ed2b90b08344077f235a122ed70799e836",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102106.npz": "f28493b2752a4c5f8ac5998267bce9df6674713ee772b31952e52c334c9c9264",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102107.npz": "e28ec1252a7f3ce5d183a3b8e2913455281d10842227f9eae7e79f46704b1666",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102108.npz": "12a9d6f17e20d0cd8a751e0db4fdc3067252bff0ac27b88cc136d1cfed49abd9",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102109.npz": "5005e9148d3fe7a7e1cad80a8818027762671618fbb734246b9ec2c900e60765"
+  },
+  "heldout_rows": 12000,
+  "heldout_examples": {
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102110.npz": "2702afbf98b45eb59da30d7f07a997dd83607fed32945b0abaeadfbfc3d7dacc",
+    "artifacts/reports/nb08/low-friction-9rlw94My/margin-demo/seed-6102111.npz": "2c6d9a60a99fbecc576785bf4b5802440b586ecb1f99985c710440242038924d"
+  },
+  "old_states_relabelled": {}
+}

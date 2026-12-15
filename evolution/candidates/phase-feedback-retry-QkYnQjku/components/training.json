@@ -1,0 +1,29 @@
+{
+  "schema": "g1-locomotion-feedback-v3",
+  "seed": 37002,
+  "initialization": "offline supervised fit from scratch",
+  "data_manifest_sha256": "4eef575fb5cbb151f6500634561fbe947942ddd9f01e890221b8bfcc5eb8fc9d",
+  "trainer_sha256": "aca88f780be0b4e625ae77795f3b04da4fa39c7ba1c52daaa9d09ef55a286420",
+  "helper_sha256": "fbb07480058344320216357d140c2b187678cc4fc8957e414e900192b685ed6a",
+  "reference_sha256": "ed300f062ea9da19e531d0597a2ec7f8933fc58ae1736be2224b3b89f08f9fd1",
+  "temporal_fit": {
+    "rmse": 0.015369617375703692,
+    "maximum": 0.09946234891013006,
+    "knee_rmse": 0.019120918733367635,
+    "knee_max": 0.09946234891013006
+  },
+  "output_axes": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11
+  ],
+  "updates": [
+    6000,
+    18000
+  ]
+}

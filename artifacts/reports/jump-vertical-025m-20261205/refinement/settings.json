@@ -1,0 +1,23 @@
+{
+  "method": "reachable-target-refinement",
+  "rng_seed": 1842141,
+  "train_seed": 504241,
+  "holdout_seeds": [
+    505103,
+    505201,
+    505213,
+    505283,
+    505301,
+    505319,
+    505327,
+    505333
+  ],
+  "target_m": 0.25,
+  "generations": 20,
+  "population": 32,
+  "parents": {
+    "artifacts/reports/jump-vertical-025m-20261205/experiment/sole.npy": "9ba4f7d42369ea5002495a1fe51dfabe47a96cd02918d11775bdc2e83c88a73b",
+    "artifacts/reports/jump-vertical-025m-20261205/experiment/impulse.npy": "6aa06887d5a5b6bed4ba9f403207d1c678225e10d31a0046c755552c6dd74bbb",
+    "artifacts/reports/jump-vertical-025m-20261205/experiment/grounded.npy": "9d1168b08ac1614953b83e0df9a253efbe6a3e596b3e27265c5098458125bb98"
+  }
+}

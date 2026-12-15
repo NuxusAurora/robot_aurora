@@ -1,0 +1,26 @@
+{
+  "policy": "g1-standard-flat-single-forward-step-v1",
+  "qualified": true,
+  "actor_sha256": "5199222524e1c35d8d790389061a6817f52680f36085d9a3eaac7af7a78ad46b",
+  "trials_sha256": "3356315fbd4dbfb4f5a5c12308eb950d080ebc74a31ccc983e90ef11ccd86509",
+  "groups": {
+    "fixed": {
+      "passed": 20,
+      "trials": 20
+    },
+    "confirmation": {
+      "passed": 16,
+      "trials": 16
+    }
+  },
+  "zero_output_passed": 0,
+  "zero_output_trials": 36,
+  "guardian_stops": 0,
+  "sources_sha256": {
+    "scripts/evaluate_single_step.py": "552f02020104df6d44428834f50c82fd08441373254218bef6d73c58872ddf75",
+    "core/evaluator/single_step.py": "4de9cfb47968171786c1795562fc2e2dd137c6f2a53cee18b0b274edb934ee61",
+    "core/evaluator/step_stop_metrics.py": "6db7f0dc517f2e38be59063220a49cf5d44124853c30a8d72641ec1aed7783d1",
+    "simulation/single_step.py": "8209727b7216d01743638f78c431717d6c43e5e7bc89f43836286f3fd64bdd4c",
+    "core/locomotion/single_step.py": "7711b826d51a10c84e1b6a5a8e5a5b59c390d39a121c37ff8cbd50f349cb15d7"
+  }
+}

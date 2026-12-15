@@ -8,7 +8,7 @@ Text = Annotated[str, Field(min_length=1, max_length=4000)]
 
 class Goal(CommandRecord):
     goal: Text
-    skill: Literal['stand', 'stop', 'emergency_stop']
+    skill: Literal['stand', 'stop', 'emergency_stop', 'step_in_place']
     target_velocity: Vector3 = (0., 0., 0.)
     max_duration: Annotated[float, Field(ge=.002, le=30, allow_inf_nan=False)]
     intervention_level: Literal['supervised', 'autonomous'] = 'supervised'
@@ -16,7 +16,7 @@ class Goal(CommandRecord):
     @model_validator(mode='after')
     def supported_velocity(self):
         if any(self.target_velocity):
-            raise ValueError('the verified standing library supports zero velocity only')
+            raise ValueError('verified in-place skills require zero target velocity')
         return self
 
 class DefectReport(CommandRecord):

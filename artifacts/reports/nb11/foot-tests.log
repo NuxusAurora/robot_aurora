@@ -1,0 +1,22 @@
+test_activation_requires_qualification_and_stale_evidence_cannot_win (test_footstep_release.FootstepReleaseTests.test_activation_requires_qualification_and_stale_evidence_cannot_win) ... ok
+test_measured_footfall_invariants_and_final_hold (test_footstep_release.FootstepReleaseTests.test_measured_footfall_invariants_and_final_hold) ... ok
+test_reject_missing_wrong_surface_model_or_duplicated_seed (test_footstep_release.FootstepReleaseTests.test_reject_missing_wrong_surface_model_or_duplicated_seed) ... ok
+test_tampering_with_trials_and_snapshot_prevents_execution (test_footstep_release.FootstepReleaseTests.test_tampering_with_trials_and_snapshot_prevents_execution) ... ok
+test_contact_driven_sequence_counts_individual_feet_and_odd_tail (test_footsteps.FootstepTests.test_contact_driven_sequence_counts_individual_feet_and_odd_tail) ... ok
+test_emergency_and_viewer_closure_do_not_start_next_primitive (test_footsteps.FootstepTests.test_emergency_and_viewer_closure_do_not_start_next_primitive) ... ok
+test_neural_responses_to_terrain_and_live_state_and_weight_compatibility (test_footsteps.FootstepTests.test_neural_responses_to_terrain_and_live_state_and_weight_compatibility) ... FAIL
+test_training_is_per_primitive_and_fits_perturbed_feedback (test_footsteps.FootstepTests.test_training_is_per_primitive_and_fits_perturbed_feedback) ... ok
+test_two_steps_use_one_physics_reset_and_two_spinal_commands (test_footsteps.FootstepTests.test_two_steps_use_one_physics_reset_and_two_spinal_commands) ... ok
+
+======================================================================
+FAIL: test_neural_responses_to_terrain_and_live_state_and_weight_compatibility (test_footsteps.FootstepTests.test_neural_responses_to_terrain_and_live_state_and_weight_compatibility)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/nuxusaurora/code/robot_aurora/tests/test_footsteps.py", line 50, in test_neural_responses_to_terrain_and_live_state_and_weight_compatibility
+    self.assertGreater(np.max(abs(actor.predict(obs).offsets()-actor.predict(flat).offsets())), 1e-5)
+AssertionError: np.float64(0.0) not greater than 1e-05
+
+----------------------------------------------------------------------
+Ran 9 tests in 15.942s
+
+FAILED (failures=1)

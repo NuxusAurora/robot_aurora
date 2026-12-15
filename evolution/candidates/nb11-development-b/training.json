@@ -1,0 +1,52 @@
+{
+  "method": "supervised radial-basis networks fitted to IK/inverse-dynamics demonstrations",
+  "stride_m": 0.08,
+  "sway_m": 0.12,
+  "contexts": [
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.5,
+      -1.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      0.5,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "rows_per_foot": 10800,
+  "training_mse": {
+    "left": 9.093978405871894e-07,
+    "right": 9.093979542740271e-07
+  },
+  "sha256": {
+    "left": "c21b14161b99ff1a64e687824cdd33ee69f779d05211f2746480b843fd1e5861",
+    "right": "2be2a7b6e331be79d182f0086a40712dcc3cce2383d2ef57359e8cd3e281be0c"
+  }
+}

@@ -1,0 +1,14 @@
+test_emergency_stop_preempts_neural_braking (test_step_stop_execution.StepStopExecutionTests.test_emergency_stop_preempts_neural_braking) ... ok
+test_handoff_requires_contiguous_settled_feedback (test_step_stop_execution.StepStopExecutionTests.test_handoff_requires_contiguous_settled_feedback) ... ok
+test_inference_errors_latch_protection_before_advancing (test_step_stop_execution.StepStopExecutionTests.test_inference_errors_latch_protection_before_advancing) ... ok
+test_mid_decision_request_uses_applied_targets_and_native_stop (test_step_stop_execution.StepStopExecutionTests.test_mid_decision_request_uses_applied_targets_and_native_stop) ... ok
+test_only_active_gait_can_begin_braking_and_an_expired_deadline_wins (test_step_stop_execution.StepStopExecutionTests.test_only_active_gait_can_begin_braking_and_an_expired_deadline_wins) ... ok
+test_inputs_are_the_request_target_clock_and_live_pelvis_feedback (test_step_stop_policy.StopPolicyTests.test_inputs_are_the_request_target_clock_and_live_pelvis_feedback) ... ok
+test_weight_binding_roundtrip_limits_and_finite_normalization (test_step_stop_policy.StopPolicyTests.test_weight_binding_roundtrip_limits_and_finite_normalization) ... ok
+test_teacher_endpoints_and_feedback_in_joint_units (test_step_stop_training.StepStopTrainingTests.test_teacher_endpoints_and_feedback_in_joint_units) ... ok
+test_teacher_rollout_and_heldout_labels_never_enter_the_fit (test_step_stop_training.StepStopTrainingTests.test_teacher_rollout_and_heldout_labels_never_enter_the_fit) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 7.036s
+
+OK

@@ -1,0 +1,2252 @@
+{
+  "initial": {
+    "profile": {
+      "step_frames": 70,
+      "inward_m": 0.045,
+      "sway_m": 0.121,
+      "tau_s": 0.27,
+      "crouch_m": 0.021,
+      "lift_m": 0.02,
+      "double_support": 0.28,
+      "brake_s": 0.24,
+      "pressure_roll": 0.7,
+      "lateral_scale": 1.08,
+      "terminal_bias_m": 0.004,
+      "yaw_gain": 2.0,
+      "yaw_damping_s": 0.1,
+      "pitch_damping_s": 0.04,
+      "roll_gain": 0.0
+    },
+    "failure": "insufficient quiet double support before fixed stop",
+    "confirmed_steps": 4,
+    "last_100_ticks": [
+      {
+        "tick": 4751,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.282023429903481,
+        "speed_m_s": 0.00999712913032976,
+        "max_joint_rad_s": 0.24174928240883425
+      },
+      {
+        "tick": 4752,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2665956988842891,
+        "speed_m_s": 0.009175994015644196,
+        "max_joint_rad_s": 0.2371929733035013
+      },
+      {
+        "tick": 4753,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.22841546519833306,
+        "speed_m_s": 0.008378632622874785,
+        "max_joint_rad_s": 0.2126167271083812
+      },
+      {
+        "tick": 4754,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18473505439684865,
+        "speed_m_s": 0.007505093344136336,
+        "max_joint_rad_s": 0.18144144196795883
+      },
+      {
+        "tick": 4755,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.12268810478553659,
+        "speed_m_s": 0.006513803997894507,
+        "max_joint_rad_s": 0.13302890308582788
+      },
+      {
+        "tick": 4756,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.05004589038110429,
+        "speed_m_s": 0.005685272919516452,
+        "max_joint_rad_s": 0.0730080977400422
+      },
+      {
+        "tick": 4757,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.028736303554112358,
+        "speed_m_s": 0.0051146747584500055,
+        "max_joint_rad_s": 0.08063432536376695
+      },
+      {
+        "tick": 4758,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.11017348104172883,
+        "speed_m_s": 0.004897298818840059,
+        "max_joint_rad_s": 0.13576944599607169
+      },
+      {
+        "tick": 4759,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.1913312888933211,
+        "speed_m_s": 0.005033553019161815,
+        "max_joint_rad_s": 0.18348380126936342
+      },
+      {
+        "tick": 4760,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2699986772407498,
+        "speed_m_s": 0.0055077416730465656,
+        "max_joint_rad_s": 0.22325124072735153
+      },
+      {
+        "tick": 4761,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.28828613010010906,
+        "speed_m_s": 0.006064925491445358,
+        "max_joint_rad_s": 0.24023661129466672
+      },
+      {
+        "tick": 4762,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.272056199743403,
+        "speed_m_s": 0.006587837553423306,
+        "max_joint_rad_s": 0.23614976915883532
+      },
+      {
+        "tick": 4763,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.23302526309848762,
+        "speed_m_s": 0.006847815820861393,
+        "max_joint_rad_s": 0.21169895653610676
+      },
+      {
+        "tick": 4764,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.18936289237951218,
+        "speed_m_s": 0.007380375860080258,
+        "max_joint_rad_s": 0.18125358256439986
+      },
+      {
+        "tick": 4765,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.12643064470071497,
+        "speed_m_s": 0.008031277033617399,
+        "max_joint_rad_s": 0.13296960314994485
+      },
+      {
+        "tick": 4766,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.05291472949854082,
+        "speed_m_s": 0.00862767293763569,
+        "max_joint_rad_s": 0.07277474487341298
+      },
+      {
+        "tick": 4767,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.026058948149675843,
+        "speed_m_s": 0.009091664681154979,
+        "max_joint_rad_s": 0.08219982525711769
+      },
+      {
+        "tick": 4768,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.10724745155241715,
+        "speed_m_s": 0.009350858443384333,
+        "max_joint_rad_s": 0.13679793340491098
+      },
+      {
+        "tick": 4769,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18770784501961518,
+        "speed_m_s": 0.009450962215791607,
+        "max_joint_rad_s": 0.18370764956143734
+      },
+      {
+        "tick": 4770,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2652748835165198,
+        "speed_m_s": 0.009417893974557088,
+        "max_joint_rad_s": 0.22247876485773788
+      },
+      {
+        "tick": 4771,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2834939526461812,
+        "speed_m_s": 0.008992776286667748,
+        "max_joint_rad_s": 0.24289477195817563
+      },
+      {
+        "tick": 4772,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2680155516225236,
+        "speed_m_s": 0.00820624956884048,
+        "max_joint_rad_s": 0.23835605234389548
+      },
+      {
+        "tick": 4773,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2296120606358474,
+        "speed_m_s": 0.007415092552015925,
+        "max_joint_rad_s": 0.2136420167316237
+      },
+      {
+        "tick": 4774,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18589004532375739,
+        "speed_m_s": 0.006565751379877342,
+        "max_joint_rad_s": 0.1824554302991354
+      },
+      {
+        "tick": 4775,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.12368913274382662,
+        "speed_m_s": 0.005591881951100461,
+        "max_joint_rad_s": 0.13394311486508537
+      },
+      {
+        "tick": 4776,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.05091908191882998,
+        "speed_m_s": 0.00479013044237176,
+        "max_joint_rad_s": 0.07387083594427311
+      },
+      {
+        "tick": 4777,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.027964701196165703,
+        "speed_m_s": 0.004246892776301208,
+        "max_joint_rad_s": 0.08063236074206434
+      },
+      {
+        "tick": 4778,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.10949159515904247,
+        "speed_m_s": 0.004069512015453193,
+        "max_joint_rad_s": 0.13586308812672354
+      },
+      {
+        "tick": 4779,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.19074339571100268,
+        "speed_m_s": 0.0042682563298945255,
+        "max_joint_rad_s": 0.1836627944616694
+      },
+      {
+        "tick": 4780,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.26950266504761994,
+        "speed_m_s": 0.004812289465846685,
+        "max_joint_rad_s": 0.2235015939515241
+      },
+      {
+        "tick": 4781,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2882268441877492,
+        "speed_m_s": 0.005381347197102798,
+        "max_joint_rad_s": 0.23978998630179169
+      },
+      {
+        "tick": 4782,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2723014022925967,
+        "speed_m_s": 0.0058671798261416795,
+        "max_joint_rad_s": 0.23591505017700334
+      },
+      {
+        "tick": 4783,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.23321336934603573,
+        "speed_m_s": 0.006105472808724641,
+        "max_joint_rad_s": 0.21148314779730626
+      },
+      {
+        "tick": 4784,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.18988610952934823,
+        "speed_m_s": 0.006633116569168679,
+        "max_joint_rad_s": 0.18130297145465532
+      },
+      {
+        "tick": 4785,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.1271619871948998,
+        "speed_m_s": 0.007275850390064291,
+        "max_joint_rad_s": 0.13317429373388764
+      },
+      {
+        "tick": 4786,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.05385098332083266,
+        "speed_m_s": 0.007846984221102728,
+        "max_joint_rad_s": 0.07314388461419663
+      },
+      {
+        "tick": 4787,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.02500745007502771,
+        "speed_m_s": 0.008293366937201202,
+        "max_joint_rad_s": 0.08114019449274132
+      },
+      {
+        "tick": 4788,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.10612928665576443,
+        "speed_m_s": 0.008543047583012532,
+        "max_joint_rad_s": 0.13584555550183708
+      },
+      {
+        "tick": 4789,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18656343013759363,
+        "speed_m_s": 0.00864337510789733,
+        "max_joint_rad_s": 0.18287436185658845
+      },
+      {
+        "tick": 4790,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.26381049432933423,
+        "speed_m_s": 0.008620439354896418,
+        "max_joint_rad_s": 0.22151486170242982
+      },
+      {
+        "tick": 4791,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2817859511758565,
+        "speed_m_s": 0.008206675972579305,
+        "max_joint_rad_s": 0.2416274822201966
+      },
+      {
+        "tick": 4792,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2661997011584413,
+        "speed_m_s": 0.007427932074786866,
+        "max_joint_rad_s": 0.236984849767475
+      },
+      {
+        "tick": 4793,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2279114692339858,
+        "speed_m_s": 0.0066341215821506695,
+        "max_joint_rad_s": 0.21235156394371066
+      },
+      {
+        "tick": 4794,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18429333353907165,
+        "speed_m_s": 0.0058052102135797935,
+        "max_joint_rad_s": 0.18123093438143492
+      },
+      {
+        "tick": 4795,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.12205965048173284,
+        "speed_m_s": 0.004839490175892753,
+        "max_joint_rad_s": 0.13266400492417052
+      },
+      {
+        "tick": 4796,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.04928829176234779,
+        "speed_m_s": 0.004026097559864787,
+        "max_joint_rad_s": 0.07252888693469879
+      },
+      {
+        "tick": 4797,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.02955234536606354,
+        "speed_m_s": 0.0034921848752722476,
+        "max_joint_rad_s": 0.08110096060084303
+      },
+      {
+        "tick": 4798,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.11101099934217477,
+        "speed_m_s": 0.0033523473865170747,
+        "max_joint_rad_s": 0.13618602582132627
+      },
+      {
+        "tick": 4799,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.1921713147898652,
+        "speed_m_s": 0.0036129709266060793,
+        "max_joint_rad_s": 0.1838427516507694
+      },
+      {
+        "tick": 4800,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.27082439605212166,
+        "speed_m_s": 0.00421978132448742,
+        "max_joint_rad_s": 0.22354665619267022
+      },
+      {
+        "tick": 4801,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2893222568436937,
+        "speed_m_s": 0.004773085254735491,
+        "max_joint_rad_s": 0.24088893897499744
+      },
+      {
+        "tick": 4802,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.27324039928476296,
+        "speed_m_s": 0.005202411346301463,
+        "max_joint_rad_s": 0.23688257903530205
+      },
+      {
+        "tick": 4803,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2338903326468588,
+        "speed_m_s": 0.005388726142282582,
+        "max_joint_rad_s": 0.21225147198060845
+      },
+      {
+        "tick": 4804,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.19039361510451122,
+        "speed_m_s": 0.005880925663979566,
+        "max_joint_rad_s": 0.1819071648706318
+      },
+      {
+        "tick": 4805,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.12753788020037504,
+        "speed_m_s": 0.00649433532887251,
+        "max_joint_rad_s": 0.13363949588752816
+      },
+      {
+        "tick": 4806,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.05410916833721745,
+        "speed_m_s": 0.007057965113435654,
+        "max_joint_rad_s": 0.07347606894897582
+      },
+      {
+        "tick": 4807,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.024847157706014623,
+        "speed_m_s": 0.007513641545355394,
+        "max_joint_rad_s": 0.0819423680144387
+      },
+      {
+        "tick": 4808,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.10605111715359185,
+        "speed_m_s": 0.007778843765228398,
+        "max_joint_rad_s": 0.1366258740484601
+      },
+      {
+        "tick": 4809,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18654952183942636,
+        "speed_m_s": 0.007901109000496677,
+        "max_joint_rad_s": 0.183628197356758
+      },
+      {
+        "tick": 4810,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.26417283281709025,
+        "speed_m_s": 0.007906248882390358,
+        "max_joint_rad_s": 0.22249173686894697
+      },
+      {
+        "tick": 4811,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2823986711358239,
+        "speed_m_s": 0.00752330112840822,
+        "max_joint_rad_s": 0.24223066247366057
+      },
+      {
+        "tick": 4812,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.26684860971955476,
+        "speed_m_s": 0.006765931080005261,
+        "max_joint_rad_s": 0.23763970924625238
+      },
+      {
+        "tick": 4813,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.22847489350688868,
+        "speed_m_s": 0.005973239545794781,
+        "max_joint_rad_s": 0.21295204787343178
+      },
+      {
+        "tick": 4814,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18496840836646444,
+        "speed_m_s": 0.00516373560817804,
+        "max_joint_rad_s": 0.18192888565012277
+      },
+      {
+        "tick": 4815,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.12271783759386616,
+        "speed_m_s": 0.004214632406952079,
+        "max_joint_rad_s": 0.13336365225315122
+      },
+      {
+        "tick": 4816,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.04989583484374851,
+        "speed_m_s": 0.003412781616771967,
+        "max_joint_rad_s": 0.07320206775961471
+      },
+      {
+        "tick": 4817,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.028987348645621684,
+        "speed_m_s": 0.0029027708816654865,
+        "max_joint_rad_s": 0.0803924115620159
+      },
+      {
+        "tick": 4818,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.11048604143031202,
+        "speed_m_s": 0.0028108474019923665,
+        "max_joint_rad_s": 0.13559538607977326
+      },
+      {
+        "tick": 4819,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.1916957829492293,
+        "speed_m_s": 0.0031380969191637078,
+        "max_joint_rad_s": 0.18336004416245413
+      },
+      {
+        "tick": 4820,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2704022135465951,
+        "speed_m_s": 0.0038012927126486935,
+        "max_joint_rad_s": 0.2231599659089375
+      },
+      {
+        "tick": 4821,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2890721937353162,
+        "speed_m_s": 0.0043380311232088286,
+        "max_joint_rad_s": 0.24043688742000502
+      },
+      {
+        "tick": 4822,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.27312875131303116,
+        "speed_m_s": 0.0047033735748846965,
+        "max_joint_rad_s": 0.23653016442826144
+      },
+      {
+        "tick": 4823,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.233764026032093,
+        "speed_m_s": 0.004840719263530194,
+        "max_joint_rad_s": 0.2119236116324775
+      },
+      {
+        "tick": 4824,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.19040808291427652,
+        "speed_m_s": 0.005305052129059969,
+        "max_joint_rad_s": 0.18168197350469004
+      },
+      {
+        "tick": 4825,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.12764994430252222,
+        "speed_m_s": 0.0058937531720277435,
+        "max_joint_rad_s": 0.1334780280810082
+      },
+      {
+        "tick": 4826,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.05432211347580036,
+        "speed_m_s": 0.006437261297831801,
+        "max_joint_rad_s": 0.0733864389275044
+      },
+      {
+        "tick": 4827,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.024571418759537368,
+        "speed_m_s": 0.006885577572595644,
+        "max_joint_rad_s": 0.08172239333896872
+      },
+      {
+        "tick": 4828,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.10573503133166445,
+        "speed_m_s": 0.007151424378526468,
+        "max_joint_rad_s": 0.13640472312659435
+      },
+      {
+        "tick": 4829,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.18621022168423323,
+        "speed_m_s": 0.00728284110613354,
+        "max_joint_rad_s": 0.18341550773154836
+      },
+      {
+        "tick": 4830,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.26382664274519224,
+        "speed_m_s": 0.007305519011945185,
+        "max_joint_rad_s": 0.22229426050981133
+      },
+      {
+        "tick": 4831,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2820205303204566,
+        "speed_m_s": 0.006943924808605308,
+        "max_joint_rad_s": 0.2420935811193064
+      },
+      {
+        "tick": 4832,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2664431022736863,
+        "speed_m_s": 0.00620353061451045,
+        "max_joint_rad_s": 0.23747173847239514
+      },
+      {
+        "tick": 4833,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.2280695853659675,
+        "speed_m_s": 0.005413257656894059,
+        "max_joint_rad_s": 0.21277747375643813
+      },
+      {
+        "tick": 4834,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.1846469778302323,
+        "speed_m_s": 0.004629896193734283,
+        "max_joint_rad_s": 0.18180847021318966
+      },
+      {
+        "tick": 4835,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.12237975981404024,
+        "speed_m_s": 0.0037040438168321164,
+        "max_joint_rad_s": 0.1332134941030022
+      },
+      {
+        "tick": 4836,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.049543892841437044,
+        "speed_m_s": 0.0029183389457459563,
+        "max_joint_rad_s": 0.07301178881080506
+      },
+      {
+        "tick": 4837,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.02933454750783159,
+        "speed_m_s": 0.0024464901957525517,
+        "max_joint_rad_s": 0.08059085756967652
+      },
+      {
+        "tick": 4838,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.11082070078168245,
+        "speed_m_s": 0.0024157256706458805,
+        "max_joint_rad_s": 0.13576867411921117
+      },
+      {
+        "tick": 4839,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.19201218111632715,
+        "speed_m_s": 0.0028076075160466236,
+        "max_joint_rad_s": 0.18350966301097124
+      },
+      {
+        "tick": 4840,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.2706940211963027,
+        "speed_m_s": 0.00351074570015763,
+        "max_joint_rad_s": 0.22328610547323427
+      },
+      {
+        "tick": 4841,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.28897869897227035,
+        "speed_m_s": 0.004017611715316088,
+        "max_joint_rad_s": 0.24045791757522017
+      },
+      {
+        "tick": 4842,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.27281742825659944,
+        "speed_m_s": 0.004315373367651925,
+        "max_joint_rad_s": 0.23642392584306732
+      },
+      {
+        "tick": 4843,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.23342533511786048,
+        "speed_m_s": 0.004396997813369231,
+        "max_joint_rad_s": 0.21179453577681812
+      },
+      {
+        "tick": 4844,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.18981595564389295,
+        "speed_m_s": 0.0048318726740408215,
+        "max_joint_rad_s": 0.18135413484923082
+      },
+      {
+        "tick": 4845,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.1268936812796085,
+        "speed_m_s": 0.005402875278088102,
+        "max_joint_rad_s": 0.13301034034990242
+      },
+      {
+        "tick": 4846,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": -0.05343871618323084,
+        "speed_m_s": 0.005951714352358895,
+        "max_joint_rad_s": 0.07279883375463952
+      },
+      {
+        "tick": 4847,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.02550131468830854,
+        "speed_m_s": 0.006422166792077386,
+        "max_joint_rad_s": 0.08221338681131597
+      },
+      {
+        "tick": 4848,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.10666047625203301,
+        "speed_m_s": 0.006713986926665102,
+        "max_joint_rad_s": 0.13678700267266855
+      },
+      {
+        "tick": 4849,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.1871042191598671,
+        "speed_m_s": 0.0068728021947507285,
+        "max_joint_rad_s": 0.1836851520139728
+      },
+      {
+        "tick": 4850,
+        "ready": false,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.26467558803378627,
+        "speed_m_s": 0.0069245168750767154,
+        "max_joint_rad_s": 0.22245950395361883
+      }
+    ],
+    "ready_in_final_50": 20,
+    "max_abs_yaw_rate_final_100": 0.2893222568436937
+  },
+  "selected": {
+    "profile": {
+      "step_frames": 70,
+      "inward_m": 0.06,
+      "sway_m": 0.119,
+      "tau_s": 0.27,
+      "crouch_m": 0.021,
+      "lift_m": 0.02,
+      "double_support": 0.24,
+      "brake_s": 0.28,
+      "pressure_roll": 0.7,
+      "lateral_scale": 1.08,
+      "terminal_bias_m": 0.002,
+      "yaw_gain": 1.4,
+      "yaw_damping_s": 0.018,
+      "pitch_damping_s": 0.008,
+      "roll_gain": 0.0
+    },
+    "failure": null,
+    "confirmed_steps": 4,
+    "last_100_ticks": [
+      {
+        "tick": 4751,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00028797724594018073,
+        "speed_m_s": 0.0068787168725010965,
+        "max_joint_rad_s": 0.01018462584036456
+      },
+      {
+        "tick": 4752,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029368174794085526,
+        "speed_m_s": 0.006848847691756802,
+        "max_joint_rad_s": 0.010255420527461978
+      },
+      {
+        "tick": 4753,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029819687357008246,
+        "speed_m_s": 0.006812365024934703,
+        "max_joint_rad_s": 0.010273019535029352
+      },
+      {
+        "tick": 4754,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003018731239425556,
+        "speed_m_s": 0.006769938793135643,
+        "max_joint_rad_s": 0.010243409892964966
+      },
+      {
+        "tick": 4755,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003049971823454261,
+        "speed_m_s": 0.006722171896059735,
+        "max_joint_rad_s": 0.010172178269692094
+      },
+      {
+        "tick": 4756,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030780164962560934,
+        "speed_m_s": 0.006669607511496649,
+        "max_joint_rad_s": 0.010064521179534677
+      },
+      {
+        "tick": 4757,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003104734937486909,
+        "speed_m_s": 0.00661273548588613,
+        "max_joint_rad_s": 0.009925256498404091
+      },
+      {
+        "tick": 4758,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030844024122351116,
+        "speed_m_s": 0.0065526122283119746,
+        "max_joint_rad_s": 0.009759155904908175
+      },
+      {
+        "tick": 4759,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030177455479296703,
+        "speed_m_s": 0.006489612649713935,
+        "max_joint_rad_s": 0.00957030585504863
+      },
+      {
+        "tick": 4760,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002912542676145869,
+        "speed_m_s": 0.00642397708799696,
+        "max_joint_rad_s": 0.009362403510319752
+      },
+      {
+        "tick": 4761,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002999573540015631,
+        "speed_m_s": 0.006402524532753953,
+        "max_joint_rad_s": 0.009484142456457026
+      },
+      {
+        "tick": 4762,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003072368310543215,
+        "speed_m_s": 0.006374316960128483,
+        "max_joint_rad_s": 0.009550399441967441
+      },
+      {
+        "tick": 4763,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031347464208656843,
+        "speed_m_s": 0.006340038913217058,
+        "max_joint_rad_s": 0.009567128529107318
+      },
+      {
+        "tick": 4764,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031898311646838046,
+        "speed_m_s": 0.006300305437399603,
+        "max_joint_rad_s": 0.009539903037990996
+      },
+      {
+        "tick": 4765,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003240156492559249,
+        "speed_m_s": 0.006255669833128276,
+        "max_joint_rad_s": 0.00947392362464925
+      },
+      {
+        "tick": 4766,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003253372830693375,
+        "speed_m_s": 0.006207079354360437,
+        "max_joint_rad_s": 0.009374260826172372
+      },
+      {
+        "tick": 4767,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032191553840718004,
+        "speed_m_s": 0.006155117737885907,
+        "max_joint_rad_s": 0.009245469049135152
+      },
+      {
+        "tick": 4768,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031450785593841666,
+        "speed_m_s": 0.006100078554924032,
+        "max_joint_rad_s": 0.0090916333178432
+      },
+      {
+        "tick": 4769,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003037872400431337,
+        "speed_m_s": 0.006042226675595276,
+        "max_joint_rad_s": 0.008916515282342963
+      },
+      {
+        "tick": 4770,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029035228241482223,
+        "speed_m_s": 0.005981801502733214,
+        "max_joint_rad_s": 0.00872356633349069
+      },
+      {
+        "tick": 4771,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030320709043219775,
+        "speed_m_s": 0.00596099924229089,
+        "max_joint_rad_s": 0.008837291801855404
+      },
+      {
+        "tick": 4772,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003144782920411936,
+        "speed_m_s": 0.00593403910557221,
+        "max_joint_rad_s": 0.008899321550100437
+      },
+      {
+        "tick": 4773,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032454281526227656,
+        "speed_m_s": 0.0059015453577397755,
+        "max_joint_rad_s": 0.008915202550768796
+      },
+      {
+        "tick": 4774,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003303085380514565,
+        "speed_m_s": 0.005864523895705324,
+        "max_joint_rad_s": 0.008890357662127797
+      },
+      {
+        "tick": 4775,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00033113089239171864,
+        "speed_m_s": 0.005823575266330977,
+        "max_joint_rad_s": 0.008829681267935636
+      },
+      {
+        "tick": 4776,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003277571784794728,
+        "speed_m_s": 0.005779054979951226,
+        "max_joint_rad_s": 0.008737627814328245
+      },
+      {
+        "tick": 4777,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032085245488582345,
+        "speed_m_s": 0.005731281985515804,
+        "max_joint_rad_s": 0.008618327055362373
+      },
+      {
+        "tick": 4778,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031100935885531,
+        "speed_m_s": 0.005680542982148404,
+        "max_joint_rad_s": 0.008475594970940904
+      },
+      {
+        "tick": 4779,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.000298756463956334,
+        "speed_m_s": 0.005627096164388247,
+        "max_joint_rad_s": 0.008312945436474997
+      },
+      {
+        "tick": 4780,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002845654148676474,
+        "speed_m_s": 0.005571174483437967,
+        "max_joint_rad_s": 0.00813360249793599
+      },
+      {
+        "tick": 4781,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030369425426560057,
+        "speed_m_s": 0.005550710904441239,
+        "max_joint_rad_s": 0.008239841115882676
+      },
+      {
+        "tick": 4782,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003165112695946521,
+        "speed_m_s": 0.005525235885511155,
+        "max_joint_rad_s": 0.00829816943155274
+      },
+      {
+        "tick": 4783,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032389075760219513,
+        "speed_m_s": 0.005495226658563992,
+        "max_joint_rad_s": 0.00831371256014417
+      },
+      {
+        "tick": 4784,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032660866313061735,
+        "speed_m_s": 0.005461108367288168,
+        "max_joint_rad_s": 0.008291267252005925
+      },
+      {
+        "tick": 4785,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032535496897388564,
+        "speed_m_s": 0.005423260554691166,
+        "max_joint_rad_s": 0.00823530910431358
+      },
+      {
+        "tick": 4786,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032074424718264466,
+        "speed_m_s": 0.005382022751962159,
+        "max_joint_rad_s": 0.008150000928512556
+      },
+      {
+        "tick": 4787,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031332464965661103,
+        "speed_m_s": 0.005337699305058149,
+        "max_joint_rad_s": 0.00803920211622859
+      },
+      {
+        "tick": 4788,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003035855786957251,
+        "speed_m_s": 0.0052905635532740905,
+        "max_joint_rad_s": 0.007906478851833047
+      },
+      {
+        "tick": 4789,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002919642447294773,
+        "speed_m_s": 0.005240861455712655,
+        "max_joint_rad_s": 0.007755115026686367
+      },
+      {
+        "tick": 4790,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002788512885656203,
+        "speed_m_s": 0.005188814746337837,
+        "max_joint_rad_s": 0.0075881237179197675
+      },
+      {
+        "tick": 4791,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029615432332549563,
+        "speed_m_s": 0.005169749621655054,
+        "max_joint_rad_s": 0.007688077030406426
+      },
+      {
+        "tick": 4792,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030792285762666204,
+        "speed_m_s": 0.005145988903485936,
+        "max_joint_rad_s": 0.007743210920215052
+      },
+      {
+        "tick": 4793,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003149266116847595,
+        "speed_m_s": 0.005117980278491196,
+        "max_joint_rad_s": 0.00775831719016729
+      },
+      {
+        "tick": 4794,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00031784853444716645,
+        "speed_m_s": 0.005086122460153865,
+        "max_joint_rad_s": 0.0077378807497245645
+      },
+      {
+        "tick": 4795,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003172957695952021,
+        "speed_m_s": 0.0050507713063142065,
+        "max_joint_rad_s": 0.007686086346257673
+      },
+      {
+        "tick": 4796,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003138089905972056,
+        "speed_m_s": 0.0050122450864894565,
+        "max_joint_rad_s": 0.007606826377417464
+      },
+      {
+        "tick": 4797,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030787035039122316,
+        "speed_m_s": 0.00497082902849723,
+        "max_joint_rad_s": 0.007503709637554989
+      },
+      {
+        "tick": 4798,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002999102589442234,
+        "speed_m_s": 0.004926779252787039,
+        "max_joint_rad_s": 0.007380070856283964
+      },
+      {
+        "tick": 4799,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029031317267392306,
+        "speed_m_s": 0.004880326185401064,
+        "max_joint_rad_s": 0.007238980893643882
+      },
+      {
+        "tick": 4800,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0002794225534195546,
+        "speed_m_s": 0.004831677525992901,
+        "max_joint_rad_s": 0.00708325746365237
+      },
+      {
+        "tick": 4801,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029616248886611885,
+        "speed_m_s": 0.0048138052948398374,
+        "max_joint_rad_s": 0.007177097516126966
+      },
+      {
+        "tick": 4802,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030791109188192824,
+        "speed_m_s": 0.004791547329284085,
+        "max_joint_rad_s": 0.007229007143820862
+      },
+      {
+        "tick": 4803,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003153600188994053,
+        "speed_m_s": 0.004765321869864619,
+        "max_joint_rad_s": 0.007243467887777264
+      },
+      {
+        "tick": 4804,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003191228767031292,
+        "speed_m_s": 0.004735501367964973,
+        "max_joint_rad_s": 0.0072246743683722905
+      },
+      {
+        "tick": 4805,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003197451292845461,
+        "speed_m_s": 0.00470241821498041,
+        "max_joint_rad_s": 0.00717654056357262
+      },
+      {
+        "tick": 4806,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003177125244777209,
+        "speed_m_s": 0.004666369673544649,
+        "max_joint_rad_s": 0.007102707100451459
+      },
+      {
+        "tick": 4807,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003134582635561058,
+        "speed_m_s": 0.004627622132669671,
+        "max_joint_rad_s": 0.007006549422220772
+      },
+      {
+        "tick": 4808,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030736910781809564,
+        "speed_m_s": 0.004586414788733459,
+        "max_joint_rad_s": 0.006891186697860154
+      },
+      {
+        "tick": 4809,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029979058949704637,
+        "speed_m_s": 0.004542962837764863,
+        "max_joint_rad_s": 0.006759491347391557
+      },
+      {
+        "tick": 4810,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00029103147049146184,
+        "speed_m_s": 0.004497460250814884,
+        "max_joint_rad_s": 0.006614099062699774
+      },
+      {
+        "tick": 4811,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030644279987475815,
+        "speed_m_s": 0.004480711209617755,
+        "max_joint_rad_s": 0.006701487559088601
+      },
+      {
+        "tick": 4812,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003174283919444281,
+        "speed_m_s": 0.004459867120974917,
+        "max_joint_rad_s": 0.006749723935527808
+      },
+      {
+        "tick": 4813,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032460051772787834,
+        "speed_m_s": 0.004435318634480958,
+        "max_joint_rad_s": 0.006762994994519938
+      },
+      {
+        "tick": 4814,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.000328502611286426,
+        "speed_m_s": 0.0044074136096123135,
+        "max_joint_rad_s": 0.006745219369228921
+      },
+      {
+        "tick": 4815,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032961799695233035,
+        "speed_m_s": 0.00437646247520152,
+        "max_joint_rad_s": 0.006700053395469682
+      },
+      {
+        "tick": 4816,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003283773101596369,
+        "speed_m_s": 0.004342742841470229,
+        "max_joint_rad_s": 0.006630897931871155
+      },
+      {
+        "tick": 4817,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032516480860976066,
+        "speed_m_s": 0.0043065034789319155,
+        "max_joint_rad_s": 0.0065409059990513725
+      },
+      {
+        "tick": 4818,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032032374510753385,
+        "speed_m_s": 0.00426796775976467,
+        "max_joint_rad_s": 0.006432991113257532
+      },
+      {
+        "tick": 4819,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003141609500252837,
+        "speed_m_s": 0.004227336641755421,
+        "max_joint_rad_s": 0.006309836195523351
+      },
+      {
+        "tick": 4820,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00030695075039193496,
+        "speed_m_s": 0.0041847912621073196,
+        "max_joint_rad_s": 0.006173902943899109
+      },
+      {
+        "tick": 4821,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00032041139885652506,
+        "speed_m_s": 0.004169112225862466,
+        "max_joint_rad_s": 0.006255047746528341
+      },
+      {
+        "tick": 4822,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003300397117571681,
+        "speed_m_s": 0.004149610035616128,
+        "max_joint_rad_s": 0.006299680016503522
+      },
+      {
+        "tick": 4823,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003363678716067749,
+        "speed_m_s": 0.0041266496575070345,
+        "max_joint_rad_s": 0.006311707297724289
+      },
+      {
+        "tick": 4824,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003398685264782386,
+        "speed_m_s": 0.0041005560526459735,
+        "max_joint_rad_s": 0.006294786673609955
+      },
+      {
+        "tick": 4825,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00034096230977801703,
+        "speed_m_s": 0.004071619193010812,
+        "max_joint_rad_s": 0.006252330261464879
+      },
+      {
+        "tick": 4826,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003400242335025073,
+        "speed_m_s": 0.0040400983769707435,
+        "max_joint_rad_s": 0.006187511592912552
+      },
+      {
+        "tick": 4827,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00033738912410260233,
+        "speed_m_s": 0.004006225951698665,
+        "max_joint_rad_s": 0.00610327275937428
+      },
+      {
+        "tick": 4828,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003333562486176697,
+        "speed_m_s": 0.003970210532134032,
+        "max_joint_rad_s": 0.006002332205924331
+      },
+      {
+        "tick": 4829,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003281932589234457,
+        "speed_m_s": 0.003932239791618224,
+        "max_joint_rad_s": 0.005887193062195463
+      },
+      {
+        "tick": 4830,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003221395639739371,
+        "speed_m_s": 0.0038924828872793533,
+        "max_joint_rad_s": 0.005760151905115762
+      },
+      {
+        "tick": 4831,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003334623518111165,
+        "speed_m_s": 0.0038778183096515205,
+        "max_joint_rad_s": 0.005835400271250462
+      },
+      {
+        "tick": 4832,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00034154361921348765,
+        "speed_m_s": 0.0038595858361635186,
+        "max_joint_rad_s": 0.005876632344544336
+      },
+      {
+        "tick": 4833,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003468373755570564,
+        "speed_m_s": 0.0038381263381816588,
+        "max_joint_rad_s": 0.005887491473950788
+      },
+      {
+        "tick": 4834,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00034974712816880925,
+        "speed_m_s": 0.00381374329600758,
+        "max_joint_rad_s": 0.005871387304106918
+      },
+      {
+        "tick": 4835,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00035063222786792096,
+        "speed_m_s": 0.0037867074914858722,
+        "max_joint_rad_s": 0.005831500911989164
+      },
+      {
+        "tick": 4836,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003498132635204795,
+        "speed_m_s": 0.003757261044742042,
+        "max_joint_rad_s": 0.005770790771016096
+      },
+      {
+        "tick": 4837,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00034757664764798634,
+        "speed_m_s": 0.00372562089559122,
+        "max_joint_rad_s": 0.005691999429209766
+      },
+      {
+        "tick": 4838,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0003441785176298363,
+        "speed_m_s": 0.003691981813654181,
+        "max_joint_rad_s": 0.005597660792206834
+      },
+      {
+        "tick": 4839,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00033984806065796803,
+        "speed_m_s": 0.003656519007565418,
+        "max_joint_rad_s": 0.005490107906960126
+      },
+      {
+        "tick": 4840,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00033479035559678597,
+        "speed_m_s": 0.003619390392365051,
+        "max_joint_rad_s": 0.005371481147734955
+      },
+      {
+        "tick": 4841,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00040674926855998857,
+        "speed_m_s": 0.0036217743716680673,
+        "max_joint_rad_s": 0.005532004999614994
+      },
+      {
+        "tick": 4842,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.00046714837326921314,
+        "speed_m_s": 0.0036196523479174046,
+        "max_joint_rad_s": 0.005650012939479539
+      },
+      {
+        "tick": 4843,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0005173888203797663,
+        "speed_m_s": 0.0036134601146557387,
+        "max_joint_rad_s": 0.005729680374593827
+      },
+      {
+        "tick": 4844,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0005586995715851468,
+        "speed_m_s": 0.0036035849677026003,
+        "max_joint_rad_s": 0.0057749375533263005
+      },
+      {
+        "tick": 4845,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0005921621358950109,
+        "speed_m_s": 0.0035903718214578676,
+        "max_joint_rad_s": 0.005789473093765311
+      },
+      {
+        "tick": 4846,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0006187313787629587,
+        "speed_m_s": 0.003574128471287863,
+        "max_joint_rad_s": 0.005776738501836157
+      },
+      {
+        "tick": 4847,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0006392530275618292,
+        "speed_m_s": 0.0035551301303920436,
+        "max_joint_rad_s": 0.005739953576755273
+      },
+      {
+        "tick": 4848,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0006544784031508346,
+        "speed_m_s": 0.0035336233496139208,
+        "max_joint_rad_s": 0.00568211259997982
+      },
+      {
+        "tick": 4849,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.0006650768264553631,
+        "speed_m_s": 0.0035098294117308806,
+        "max_joint_rad_s": 0.005605991204191723
+      },
+      {
+        "tick": 4850,
+        "ready": true,
+        "contacts": {
+          "left": true,
+          "right": true
+        },
+        "world_yaw_rate_rad_s": 0.000671646079572544,
+        "speed_m_s": 0.0034839472774836917,
+        "max_joint_rad_s": 0.0055141538209802715
+      }
+    ],
+    "ready_in_final_50": 50,
+    "max_abs_yaw_rate_final_100": 0.000671646079572544
+  }
+}

@@ -1,0 +1,45 @@
+test_concurrent_calls_cannot_exceed_budget (test_cognition_budget.BudgetTests.test_concurrent_calls_cannot_exceed_budget) ... ok
+test_failed_calls_count_and_usage_is_aggregated (test_cognition_budget.BudgetTests.test_failed_calls_count_and_usage_is_aggregated) ... ok
+test_unlimited_calls_continue_on_the_existing_ledger (test_cognition_budget.BudgetTests.test_unlimited_calls_continue_on_the_existing_ledger) ... ok
+test_budget_exhaustion_never_starts_a_process (test_codex_brain.CodexBrainTests.test_budget_exhaustion_never_starts_a_process) ... ok
+test_configured_factory_validates_provider_and_model (test_codex_brain.CodexBrainTests.test_configured_factory_validates_provider_and_model) ... ok
+test_missing_cli_fails_closed (test_codex_brain.CodexBrainTests.test_missing_cli_fails_closed) ... ok
+test_restricted_command_and_valid_reply (test_codex_brain.CodexBrainTests.test_restricted_command_and_valid_reply) ... ok
+test_schema_required_fields_and_array_items (test_codex_brain.CodexBrainTests.test_schema_required_fields_and_array_items) ... ok
+test_timeout_kills_process_group_and_falls_back (test_codex_brain.CodexBrainTests.test_timeout_kills_process_group_and_falls_back) ... ok
+test_bad_remote_data_fails_closed (test_brain.BrainTests.test_bad_remote_data_fails_closed) ... ok
+test_existing_instance_revalidated (test_brain.BrainTests.test_existing_instance_revalidated) ... ok
+test_no_redirect_or_plaintext_transport (test_brain.BrainTests.test_no_redirect_or_plaintext_transport) ... ok
+test_offline_safe_goal (test_brain.BrainTests.test_offline_safe_goal) ... ok
+test_reject_motor_targets_and_unverified_motion (test_brain.BrainTests.test_reject_motor_targets_and_unverified_motion) ... ok
+test_valid_response_and_timeout (test_brain.BrainTests.test_valid_response_and_timeout) ... ok
+test_codex_planner_cannot_change_budget_or_evidence (test_evolver.EvolverTests.test_codex_planner_cannot_change_budget_or_evidence) ... ok
+test_mutation_preserves_report_and_budget (test_evolver.EvolverTests.test_mutation_preserves_report_and_budget) ... ok
+test_plan_budget_and_untrusted_fields (test_evolver.EvolverTests.test_plan_budget_and_untrusted_fields) ... ok
+test_service_records_proposal_and_only_calls_training (test_evolver.EvolverTests.test_service_records_proposal_and_only_calls_training) ... ok
+test_both_transports_return_unabridged_objective_without_capability_filter (test_missions.BrainObjectiveTests.test_both_transports_return_unabridged_objective_without_capability_filter) ... ok
+test_unrepresented_constraints_are_durable_gaps (test_missions.BrainObjectiveTests.test_unrepresented_constraints_are_durable_gaps) ... ok
+test_all_exhausted_curricula_trigger_a_new_design_proposal (test_missions.EvolverMissionTests.test_all_exhausted_curricula_trigger_a_new_design_proposal) ... ok
+test_budget_resume_and_recovery_of_accepted_but_not_replayed_mission (test_missions.EvolverMissionTests.test_budget_resume_and_recovery_of_accepted_but_not_replayed_mission) ... ok
+test_continuous_mode_can_train_beyond_three_rounds_then_replay (test_missions.EvolverMissionTests.test_continuous_mode_can_train_beyond_three_rounds_then_replay) ... ok
+test_episode_verification_checks_physics_and_native_emergency (test_missions.EvolverMissionTests.test_episode_verification_checks_physics_and_native_emergency) ... Episode directory: /tmp/tmp6lyejl88/episodes/20261205T070722Z-9c1e861450
+completed: 500 steps, 51 samples
+Episode directory: /tmp/tmp6lyejl88/episodes/20261205T070722Z-e96c7046a2
+emergency_stopped: 0 steps, 1 samples
+ok
+test_failure_train_reject_then_accept_and_replay_the_same_objective (test_missions.EvolverMissionTests.test_failure_train_reject_then_accept_and_replay_the_same_objective) ... ok
+test_interrupted_task_never_enters_evolution_or_restarts (test_missions.EvolverMissionTests.test_interrupted_task_never_enters_evolution_or_restarts) ... ok
+test_legacy_evolution_uses_standing_and_paired_march_trainers (test_missions.EvolverMissionTests.test_legacy_evolution_uses_standing_and_paired_march_trainers) ... ok
+test_local_and_codex_proposals_are_bounded_and_use_actual_phase (test_missions.EvolverMissionTests.test_local_and_codex_proposals_are_bounded_and_use_actual_phase) ... ok
+test_operator_request_during_qualification_prevents_activation_and_replay (test_missions.EvolverMissionTests.test_operator_request_during_qualification_prevents_activation_and_replay) ... ok
+test_planner_failure_is_resumable_without_silent_provider_substitution (test_missions.EvolverMissionTests.test_planner_failure_is_resumable_without_silent_provider_substitution) ... ok
+test_real_fallback_is_a_stop_and_does_not_satisfy_walking (test_missions.EvolverMissionTests.test_real_fallback_is_a_stop_and_does_not_satisfy_walking) ... Episode directory: /tmp/tmp42gr098_/episodes/20261205T070723Z-f319fff630
+completed: 500 steps, 51 samples
+ok
+test_reject_changed_original_and_changed_measured_attempt (test_missions.EvolverMissionTests.test_reject_changed_original_and_changed_measured_attempt) ... ok
+test_unknown_is_sent_to_evolver_no_spurious_motion_or_completion (test_missions.EvolverMissionTests.test_unknown_is_sent_to_evolver_no_spurious_motion_or_completion) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 9.789s
+
+OK

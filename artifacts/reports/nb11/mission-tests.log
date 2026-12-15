@@ -1,0 +1,22 @@
+test_both_transports_return_unabridged_objective_without_capability_filter (test_missions.BrainObjectiveTests.test_both_transports_return_unabridged_objective_without_capability_filter) ... ok
+test_unrepresented_constraints_are_durable_gaps (test_missions.BrainObjectiveTests.test_unrepresented_constraints_are_durable_gaps) ... ok
+test_budget_resume_and_recovery_of_accepted_but_not_replayed_mission (test_missions.EvolverMissionTests.test_budget_resume_and_recovery_of_accepted_but_not_replayed_mission) ... ok
+test_episode_verification_checks_physics_and_native_emergency (test_missions.EvolverMissionTests.test_episode_verification_checks_physics_and_native_emergency) ... Episode directory: /tmp/tmpw9_3kgme/episodes/20261205T064848Z-dcfc6143ae
+completed: 500 steps, 51 samples
+Episode directory: /tmp/tmpw9_3kgme/episodes/20261205T064848Z-319e7d4357
+emergency_stopped: 0 steps, 1 samples
+ok
+test_failure_train_reject_then_accept_and_replay_the_same_objective (test_missions.EvolverMissionTests.test_failure_train_reject_then_accept_and_replay_the_same_objective) ... ok
+test_interrupted_task_never_enters_evolution_or_restarts (test_missions.EvolverMissionTests.test_interrupted_task_never_enters_evolution_or_restarts) ... ok
+test_local_and_codex_proposals_are_bounded_and_use_actual_phase (test_missions.EvolverMissionTests.test_local_and_codex_proposals_are_bounded_and_use_actual_phase) ... ok
+test_planner_failure_is_resumable_without_silent_provider_substitution (test_missions.EvolverMissionTests.test_planner_failure_is_resumable_without_silent_provider_substitution) ... ok
+test_real_fallback_is_a_stop_and_does_not_satisfy_walking (test_missions.EvolverMissionTests.test_real_fallback_is_a_stop_and_does_not_satisfy_walking) ... Episode directory: /tmp/tmp9xyunlk8/episodes/20261205T064848Z-f404252ba5
+completed: 500 steps, 51 samples
+ok
+test_reject_changed_original_and_changed_measured_attempt (test_missions.EvolverMissionTests.test_reject_changed_original_and_changed_measured_attempt) ... ok
+test_unknown_is_sent_to_evolver_no_spurious_motion_or_completion (test_missions.EvolverMissionTests.test_unknown_is_sent_to_evolver_no_spurious_motion_or_completion) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.796s
+
+OK

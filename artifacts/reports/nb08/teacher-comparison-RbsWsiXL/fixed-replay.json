@@ -1,0 +1,348 @@
+{
+  "source_seed": 1000,
+  "parameters": {
+    "sway_factor": 0.85,
+    "angular_gain": 0.5
+  },
+  "teacher_source_sha256": "ad32df7039f0e68ed24730ec03d4ee87adcbf8ce481b7d8b0dc8b62430fe0b41",
+  "replay_source_sha256": "cc4d0889e468c901f191db7a1994ee6e9ddedfcd675c7e348896f5617240aa29",
+  "action_table_sha256": "3cd9dfb4dfad9116257aa45057d5ba98b93c7f2e7b2617081229bb45866f396b",
+  "source_replay_matched": {
+    "seed": 1000,
+    "steps": 15000,
+    "failure": null,
+    "lift_events": [
+      2,
+      2
+    ],
+    "alternation": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "displacement_m": 0.11872261753812823,
+    "mechanical_work_j": 344.28437519712645,
+    "peak_tilt_rad": 0.09132813992197038,
+    "passed": true
+  },
+  "scope": "fixed high-level joint corrections; the original low-level position servos and Guardian remain active",
+  "summary": {
+    "passed": 10,
+    "total": 16,
+    "completed_30s": 10,
+    "guardian_stops": 0
+  },
+  "trials": [
+    {
+      "seed": 4726700,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11603822599336971,
+      "mechanical_work_j": 342.440722039218,
+      "peak_tilt_rad": 0.09016504569975099,
+      "passed": true
+    },
+    {
+      "seed": 4726701,
+      "steps": 13590,
+      "failure": "fall",
+      "lift_events": [
+        3,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "displacement_m": 0.29723015724638796,
+      "mechanical_work_j": 319.40426626552335,
+      "peak_tilt_rad": 0.30127529619522747,
+      "passed": false
+    },
+    {
+      "seed": 4726702,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11786672562082817,
+      "mechanical_work_j": 343.172381418388,
+      "peak_tilt_rad": 0.09130231137437153,
+      "passed": true
+    },
+    {
+      "seed": 4726703,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11873744064690298,
+      "mechanical_work_j": 341.67714001803824,
+      "peak_tilt_rad": 0.09044129351343283,
+      "passed": true
+    },
+    {
+      "seed": 4726704,
+      "steps": 14426,
+      "failure": "fall",
+      "lift_events": [
+        3,
+        3
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "displacement_m": 0.34515555945986465,
+      "mechanical_work_j": 347.0076543917155,
+      "peak_tilt_rad": 0.30157357336980206,
+      "passed": false
+    },
+    {
+      "seed": 4726705,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11769430195271566,
+      "mechanical_work_j": 348.50105604537976,
+      "peak_tilt_rad": 0.09566140577082358,
+      "passed": true
+    },
+    {
+      "seed": 4726706,
+      "steps": 13668,
+      "failure": "fall",
+      "lift_events": [
+        3,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "displacement_m": 0.28551134557628555,
+      "mechanical_work_j": 321.45005120121226,
+      "peak_tilt_rad": 0.3012145327503901,
+      "passed": false
+    },
+    {
+      "seed": 4726707,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11714281434318022,
+      "mechanical_work_j": 342.5078697640295,
+      "peak_tilt_rad": 0.09004218318932902,
+      "passed": true
+    },
+    {
+      "seed": 4726708,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11881867267404504,
+      "mechanical_work_j": 342.044342417062,
+      "peak_tilt_rad": 0.09008339881008243,
+      "passed": true
+    },
+    {
+      "seed": 4726709,
+      "steps": 13554,
+      "failure": "fall",
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.30281834937850965,
+      "mechanical_work_j": 318.6511399861445,
+      "peak_tilt_rad": 0.30026691886186135,
+      "passed": false
+    },
+    {
+      "seed": 4726710,
+      "steps": 13650,
+      "failure": "fall",
+      "lift_events": [
+        3,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "displacement_m": 0.28958474941481116,
+      "mechanical_work_j": 320.745104981326,
+      "peak_tilt_rad": 0.3002116781244634,
+      "passed": false
+    },
+    {
+      "seed": 4726711,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11711326873538593,
+      "mechanical_work_j": 342.4161783837675,
+      "peak_tilt_rad": 0.0900830894756617,
+      "passed": true
+    },
+    {
+      "seed": 4726712,
+      "steps": 13583,
+      "failure": "fall",
+      "lift_events": [
+        3,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "displacement_m": 0.3033986404353356,
+      "mechanical_work_j": 318.71016228393603,
+      "peak_tilt_rad": 0.30150658441946526,
+      "passed": false
+    },
+    {
+      "seed": 4726713,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11672233333377595,
+      "mechanical_work_j": 344.0376184926402,
+      "peak_tilt_rad": 0.09070156601759226,
+      "passed": true
+    },
+    {
+      "seed": 4726714,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11617464100002158,
+      "mechanical_work_j": 342.0447636193941,
+      "peak_tilt_rad": 0.09014983213711199,
+      "passed": true
+    },
+    {
+      "seed": 4726715,
+      "steps": 15000,
+      "failure": null,
+      "lift_events": [
+        2,
+        2
+      ],
+      "alternation": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "displacement_m": 0.11543171490472927,
+      "mechanical_work_j": 344.4833535526958,
+      "peak_tilt_rad": 0.09342828045736352,
+      "passed": true
+    }
+  ]
+}

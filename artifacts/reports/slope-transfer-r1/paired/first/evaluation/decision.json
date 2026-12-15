@@ -1,0 +1,46 @@
+{
+  "policy": "nb11-residual-slope-transfer-v1",
+  "stage": "first",
+  "candidate_sha256": "2e03d36d317df37f0a6ba4377054ba74579b0920ca0744d34ff0593f35b2d727",
+  "trials_sha256": "55c983090f758e3abecc9ca73f89631f4c381e0fb2652bdbecba3d100f0ff70a",
+  "decisions": [
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 731500,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 731501,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 731502,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 731503,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    }
+  ],
+  "physics_ticks": 246000,
+  "passed": true
+}

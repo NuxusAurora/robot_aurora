@@ -71,7 +71,7 @@ class CerebellumTests(unittest.TestCase):
                 if forged:
                     correction = ZERO.model_copy(update={"joint_offset": (10.,)*4})
                 else:
-                    s.data.qvel[s.robot.dof_indices[0]] = 2.1
+                    s.data.qvel[s.robot.dof_indices[0]] = s.robot.limits[0].velocity_rad_s + .1
                 with self.assertRaises(SafetyTrip):
                     s.step(correction=correction)
                 self.assertEqual(s.steps, 0)

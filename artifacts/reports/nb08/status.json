@@ -1,13 +1,14 @@
 {
   "stage": "NB-08",
   "project_complete": false,
-  "stepping_qualified": false,
+  "stepping_qualified": true,
   "best_full_evaluation": {
-    "passed": 18,
+    "passed": 20,
     "trials": 20,
     "required_passed": 20,
-    "actor": "evolution/candidates/motion-recombination-20261205T005745Z-86b375af/candidate-2/actor.pt",
-    "report": "artifacts/reports/nb08/evaluation-20261205T005910Z-4794202e",
+    "actor": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt",
+    "actor_sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f",
+    "report": "artifacts/reports/nb08/evaluation-20261205T024029Z-93f0f645",
     "all_trials_completed_30s": true,
     "guardian_stops": 0
   },
@@ -16,20 +17,183 @@
     4
   ],
   "tests": {
-    "run": 108,
-    "passed": 107,
-    "skipped": 1,
-    "log": "artifacts/reports/nb08/regression-phase.log"
+    "run": 127,
+    "passed": 127,
+    "skipped": 0,
+    "log": "artifacts/reports/nb08/step-stop-P7UDyoOc/regression.log"
   },
   "protected_baseline": "artifacts/reports/nb08/protected-baseline.json",
   "active_standing_model": "9512440835f446d2ac262c575379e587",
   "pending": [
-    "robust repeated stepping and stopping transitions",
-    "independent locomotion registry and runtime integration",
     "forward and backward walking",
     "turning",
     "distance control",
     "terrain-specific training and unseen-terrain evaluation"
   ],
-  "background_training_running": false
+  "background_training_running": true,
+  "stepping_qualification_scope": "flat-ground, simulation, step-in-place-v1-30s-20seeds",
+  "locomotion_runtime_activated": true,
+  "previous_archived_best_full_evaluation": {
+    "passed": 18,
+    "trials": 20,
+    "required_passed": 20,
+    "actor": "evolution/candidates/motion-recombination-20261205T005745Z-86b375af/candidate-2/actor.pt",
+    "report": "artifacts/reports/nb08/evaluation-20261205T005910Z-4794202e",
+    "all_trials_completed_30s": true,
+    "guardian_stops": 0
+  },
+  "paired_unseen_validation": {
+    "parent": {
+      "passed": 12,
+      "trials": 16,
+      "completed_30s": 15,
+      "guardian_stops": 1
+    },
+    "candidate": {
+      "passed": 13,
+      "trials": 16,
+      "completed_30s": 16,
+      "guardian_stops": 0
+    },
+    "new_pass": 3,
+    "new_fail": 2,
+    "seed_first": 4726700,
+    "seed_last": 4726715,
+    "report": "artifacts/reports/nb08/phase-feedback-retry-QkYnQjku/candidate-unseen.json",
+    "parent_report": "artifacts/reports/nb08/phase-feedback-retry-QkYnQjku/parent-unseen.json"
+  },
+  "stop_transition_diagnostic": {
+    "passed": 8,
+    "trials": 12,
+    "seeds": [
+      4769000,
+      4769001
+    ],
+    "failed_transition_times_s": [
+      3.6,
+      19.0
+    ],
+    "report": "artifacts/reports/nb08/phase-feedback-retry-QkYnQjku/stop-diagnostics.json",
+    "actor": "evolution/candidates/phase-feedback-retry-QkYnQjku/update-18000/actor.pt"
+  },
+  "additional_research_tests": {
+    "passed": 12,
+    "skipped": 0,
+    "logs": [
+      "artifacts/reports/nb08/low-friction-9rlw94My/experiment-regression.log"
+    ]
+  },
+  "latest_research_report": "artifacts/reports/nb08/low-friction-9rlw94My/REPORT.md",
+  "background_status_as_of_utc": "2026-12-05T04:44:18.326630+00:00",
+  "background_progress": "artifacts/reports/nb08/continuous-DCfjwN8V/progress.json",
+  "low_friction_stepping": {
+    "policy": "step-in-place-low-friction-040-v1-30s-16seeds",
+    "friction": 0.4,
+    "terrain": "flat",
+    "simulation": "MuJoCo",
+    "qualified": true,
+    "actor": "evolution/candidates/low-friction-9rlw94My/rate/update-24000/actor.pt",
+    "actor_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+    "fixed": {
+      "first_seed": 6240000,
+      "passed": 16,
+      "trials": 16,
+      "completed_30s": 16,
+      "guardian_stops": 0,
+      "report": "artifacts/reports/nb08/evaluation-20261205T044003Z-0cb30407/summary.json",
+      "qualified": true
+    },
+    "independent_confirmation": {
+      "first_seed": 6280016,
+      "passed": 16,
+      "trials": 16,
+      "completed_30s": 16,
+      "guardian_stops": 0,
+      "report": "artifacts/reports/nb08/low-friction-9rlw94My/final-confirm-low.json"
+    },
+    "standard_surface_regression": {
+      "friction": 0.6,
+      "fixed": {
+        "first_seed": 500000,
+        "passed": 20,
+        "trials": 20,
+        "completed_30s": 20,
+        "guardian_stops": 0,
+        "report": "artifacts/reports/nb08/evaluation-20261205T044003Z-48ec69b0/summary.json",
+        "qualified": true
+      },
+      "historical_seeds": {
+        "first_seed": 4726700,
+        "passed": 16,
+        "trials": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "report": "artifacts/reports/nb08/low-friction-9rlw94My/final-standard-historical.json"
+      },
+      "new_seeds": {
+        "first_seed": 6280016,
+        "passed": 16,
+        "trials": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "report": "artifacts/reports/nb08/low-friction-9rlw94My/final-confirm-standard.json"
+      }
+    },
+    "stop_transition_diagnostic": {
+      "surfaces": {
+        "0.4": {
+          "trials": 12,
+          "passed": 0,
+          "guardian_stops": 12
+        },
+        "0.6": {
+          "trials": 12,
+          "passed": 0,
+          "guardian_stops": 12
+        }
+      },
+      "report": "artifacts/reports/nb08/low-friction-9rlw94My/final-stops.json"
+    },
+    "first_submission": {
+      "first_seed": 6240000,
+      "passed": 15,
+      "trials": 16,
+      "completed_30s": 15,
+      "guardian_stops": 1,
+      "report": "artifacts/reports/nb08/evaluation-20261205T042812Z-ae1a3360/summary.json",
+      "qualified": false
+    },
+    "summary": "artifacts/reports/nb08/low-friction-9rlw94My/summary.json",
+    "report": "artifacts/reports/nb08/low-friction-9rlw94My/REPORT.md"
+  },
+  "step_stop_qualification": {
+    "policy": "step-to-fixed-stop-flat-v1",
+    "qualified": true,
+    "scope": "MuJoCo G1, flat step_in_place to ordinary fixed stop, friction 0.40 and 0.60",
+    "gait_sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b",
+    "stop_actor": "evolution/candidates/step-stop-P7UDyoOc/actor.pt",
+    "actor_sha256": "f747f01a545a29d4ce918d8b9b871f0f3a61f9be370b41b35a17c7513eba5869",
+    "historical": {
+      "passed": 24,
+      "trials": 24
+    },
+    "unseen": {
+      "passed": 48,
+      "trials": 48
+    },
+    "hold_30s": {
+      "passed": 12,
+      "trials": 12
+    },
+    "guardian_stops": 0,
+    "activated": false,
+    "summary": "artifacts/reports/nb08/step-stop-P7UDyoOc/summary.json",
+    "report": "artifacts/reports/nb08/step-stop-P7UDyoOc/REPORT.md"
+  },
+  "runtime_followup": {
+    "stage": "NB-09",
+    "active_motion_pair": "b662024733c569ffb6c3d08635b5fe09cd16c1e8b6fd1f165e5190d756fcc4b4",
+    "report": "docs/NB09_REPORT.md",
+    "summary": "artifacts/reports/nb09/step-runtime-VemCdFDO/summary.json"
+  }
 }

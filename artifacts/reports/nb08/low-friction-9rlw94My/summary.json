@@ -1,0 +1,326 @@
+{
+  "stage": "NB-08",
+  "scope": "30 s step in place, flat MuJoCo, friction 0.40 and standard 0.60",
+  "verified_at_utc": "2026-12-05T04:43:45.006494+00:00",
+  "revision": "e3fce8cfe179b21cf589dae20e5e3eb393ac627e",
+  "protocol": "g1-locomotion-feedback-v3",
+  "evaluator": {
+    "path": "scripts/evaluate_motion.py",
+    "sha256": "04338a19f063f0b1d71b6338b17601514f32a918d20ea61c6ad86ca5460f885e"
+  },
+  "attempts": {
+    "qs-a": {
+      "frozen": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-frozen.json",
+        "sha256": "5b6c249e92360e0271e021210dac3718c0f9b516b507842a4e83aa9e517c51b4"
+      },
+      "actor": {
+        "path": "evolution/candidates/low-friction-9rlw94My/qs-a/update-24000/actor.pt",
+        "sha256": "18ee58597de95853534e0bbbe552471f5ebca5a8f1c327c0df4c6475ee4b15b0"
+      },
+      "fixed_low": {
+        "path": "artifacts/reports/nb08/evaluation-20261205T042812Z-ae1a3360/trials.json",
+        "sha256": "0a7aaa7b2fe0b302d5bd79ce3ce94ce00fa05da5388c1f67a31e90d10f19b9a6",
+        "first_seed": 6240000,
+        "trials": 16,
+        "passed": 15,
+        "completed_30s": 15,
+        "guardian_stops": 1,
+        "falls": 0,
+        "max_drift_m": 0.12614996453785526,
+        "mechanical_work_j_range": [
+          34.11027540660317,
+          85.5552366951901
+        ],
+        "peak_tilt_rad": 0.009913152790924766,
+        "failures": {
+          "guardian: joint velocity outside range: left_ankle_pitch_joint": 1,
+          "incomplete duration": 1,
+          "insufficient sustained lifts on both feet": 1,
+          "nonalternating foot lifts": 1
+        },
+        "summary": {
+          "path": "artifacts/reports/nb08/evaluation-20261205T042812Z-ae1a3360/summary.json",
+          "sha256": "ad97eb931f74ad826271fc533c97fc739273da0aaa8f63446b338abdd1d09ac3"
+        },
+        "policy": "step-in-place-low-friction-040-v1-30s-16seeds",
+        "qualified": false
+      },
+      "fixed_standard": {
+        "path": "artifacts/reports/nb08/evaluation-20261205T042812Z-7d2d4bb5/trials.json",
+        "sha256": "203bc3cdee898748e8c5eb2554a66b9690a5b9de20919665efe7fa6c444ced4e",
+        "first_seed": 500000,
+        "trials": 20,
+        "passed": 20,
+        "completed_30s": 20,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.12047120413258186,
+        "mechanical_work_j_range": [
+          87.1905573564469,
+          90.33528754282112
+        ],
+        "peak_tilt_rad": 0.011659841145522886,
+        "failures": {},
+        "summary": {
+          "path": "artifacts/reports/nb08/evaluation-20261205T042812Z-7d2d4bb5/summary.json",
+          "sha256": "700cbfe814394453db08544fae71f56619aeac1487a8f6e3aa06fb4f772ac7aa"
+        },
+        "policy": "step-in-place-v1-30s-20seeds",
+        "qualified": true
+      },
+      "confirmation_low": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-confirm-low.json",
+        "sha256": "bb973426a237cdd56ce940226d5d4b49c29c585df5bdac4d92c1d9e403eb4fb9",
+        "first_seed": 6280000,
+        "trials": 16,
+        "passed": 14,
+        "completed_30s": 14,
+        "guardian_stops": 2,
+        "falls": 0,
+        "max_drift_m": 0.12454463213436368,
+        "mechanical_work_j_range": [
+          32.717880828076595,
+          84.77729484928867
+        ],
+        "peak_tilt_rad": 0.009871782664243664,
+        "failures": {
+          "guardian: joint velocity outside range: left_ankle_pitch_joint": 2,
+          "incomplete duration": 2,
+          "insufficient sustained lifts on both feet": 2,
+          "nonalternating foot lifts": 2
+        }
+      },
+      "confirmation_standard": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-confirm-standard.json",
+        "sha256": "2d2f84dca88c2284a52f1e46539d34623effc07798aa037df4521c78601f1910",
+        "first_seed": 6280000,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.1200668341326702,
+        "mechanical_work_j_range": [
+          87.61706410849888,
+          89.82563478826604
+        ],
+        "peak_tilt_rad": 0.011609848277637353,
+        "failures": {}
+      },
+      "prior_standard_seeds": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-standard-historical.json",
+        "sha256": "84e219120fdd5b6e3e4f8ff6f626a76a28d1624db46657d4b6dc1c945488c8e7",
+        "first_seed": 4726700,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.12002691967382051,
+        "mechanical_work_j_range": [
+          87.52900313864755,
+          91.9604496430069
+        ],
+        "peak_tilt_rad": 0.011943819131387708,
+        "failures": {}
+      },
+      "stops": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-stops.json",
+        "sha256": "309b533e6e02f1ce39e6e7e9e301a859e326c4da7316dd5fbd7caaa2752c6ca6",
+        "surfaces": {
+          "0.4": {
+            "trials": 12,
+            "passed": 0,
+            "guardian_stops": 12
+          },
+          "0.6": {
+            "trials": 12,
+            "passed": 0,
+            "guardian_stops": 12
+          }
+        }
+      }
+    },
+    "final": {
+      "frozen": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/final-frozen.json",
+        "sha256": "0cba0dedfeb73928ea664ce4788c3d15a5c96f3f4e81874484409a1afcbba123"
+      },
+      "actor": {
+        "path": "evolution/candidates/low-friction-9rlw94My/rate/update-24000/actor.pt",
+        "sha256": "a7901346e5f9679e416d644472bae797a7617a483c1b73cc78c2120ffc4fd28b"
+      },
+      "fixed_low": {
+        "path": "artifacts/reports/nb08/evaluation-20261205T044003Z-0cb30407/trials.json",
+        "sha256": "95923da29c2df94467e73b5aded54e70f7e061915b5699a9b850dea539ab0b0f",
+        "first_seed": 6240000,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.12095686526601793,
+        "mechanical_work_j_range": [
+          53.43790770240596,
+          53.570126494514504
+        ],
+        "peak_tilt_rad": 0.004249385760943578,
+        "failures": {},
+        "summary": {
+          "path": "artifacts/reports/nb08/evaluation-20261205T044003Z-0cb30407/summary.json",
+          "sha256": "3960ad251691f00ffdbed89cec6241989695d4ff41793fc678ca75cb2e87edf2"
+        },
+        "policy": "step-in-place-low-friction-040-v1-30s-16seeds",
+        "qualified": true
+      },
+      "fixed_standard": {
+        "path": "artifacts/reports/nb08/evaluation-20261205T044003Z-48ec69b0/trials.json",
+        "sha256": "b679185cf7ca6368ecdd7fa2c65abe4582d1a7548b9561a56ebe24da897dffe0",
+        "first_seed": 500000,
+        "trials": 20,
+        "passed": 20,
+        "completed_30s": 20,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.11973966436190774,
+        "mechanical_work_j_range": [
+          54.26086043121335,
+          54.398506460177494
+        ],
+        "peak_tilt_rad": 0.007673807049083374,
+        "failures": {},
+        "summary": {
+          "path": "artifacts/reports/nb08/evaluation-20261205T044003Z-48ec69b0/summary.json",
+          "sha256": "eac1b141cad1137323c3215bebbd8093c79d2e6d172bc5452c907c0a13c36ecc"
+        },
+        "policy": "step-in-place-v1-30s-20seeds",
+        "qualified": true
+      },
+      "confirmation_low": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/final-confirm-low.json",
+        "sha256": "2a188a758f10d96be1e2c26cfb2efe3ca74a954100f4485e2d277cb500c82aa2",
+        "first_seed": 6280016,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.1207376635176372,
+        "mechanical_work_j_range": [
+          53.434113637113356,
+          53.552566707692144
+        ],
+        "peak_tilt_rad": 0.004214719774893654,
+        "failures": {}
+      },
+      "confirmation_standard": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/final-confirm-standard.json",
+        "sha256": "c200a39e021354a0d1d76ad460bddd0dc033e2ee41b88c7c8acb6e882a0a878b",
+        "first_seed": 6280016,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.11956944770338175,
+        "mechanical_work_j_range": [
+          54.254899923500105,
+          54.381686712973746
+        ],
+        "peak_tilt_rad": 0.007759492028723446,
+        "failures": {}
+      },
+      "prior_standard_seeds": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/final-standard-historical.json",
+        "sha256": "44ddfaf875808b3cfe0afa482c85b3bd8a9b19a6cdbd3d34a08b84bcb9706e24",
+        "first_seed": 4726700,
+        "trials": 16,
+        "passed": 16,
+        "completed_30s": 16,
+        "guardian_stops": 0,
+        "falls": 0,
+        "max_drift_m": 0.11947202983388952,
+        "mechanical_work_j_range": [
+          54.254194050244266,
+          54.36416080751402
+        ],
+        "peak_tilt_rad": 0.00772987294283912,
+        "failures": {}
+      },
+      "stops": {
+        "path": "artifacts/reports/nb08/low-friction-9rlw94My/final-stops.json",
+        "sha256": "aa631a0b0e6267785055610c02e1f4f5f742e3cd8b1fccce45ec6d2c6dbe87fc",
+        "surfaces": {
+          "0.4": {
+            "trials": 12,
+            "passed": 0,
+            "guardian_stops": 12
+          },
+          "0.6": {
+            "trials": 12,
+            "passed": 0,
+            "guardian_stops": 12
+          }
+        }
+      }
+    }
+  },
+  "integrity": {
+    "protected_sources_sha256": {
+      "core/guardian/safety.py": "b4bbbc39082c5410da699766c9e0a1a0cdb2a5db9bbaa94e890b04fed611e284",
+      "core/spinal_cord/controller.py": "e26dcbf9aca96164d48095539c7ede0519eac5f5b3c0541557706dacccc40462",
+      "core/spinal_cord/standing.py": "10a3d5575a0817f824c56e2dc1246c89248c2ca8fc2f4cf98afa754f44e0de62",
+      "simulation/mujoco_env.py": "4b9ff8b90fc5ad4d0d34d314eaed1e188f337861ea20475d2c34fea7453df090"
+    },
+    "active_standing_id": "9512440835f446d2ac262c575379e587",
+    "active_standing_actor_sha256": "5e4ce779c261f262e21a26ae1fedc367b39e79e1d9a967b4f5c8f25942295a4b",
+    "plans": {
+      "finalist-plan.json": "e1ddf4afda8e681efc8b01cac743a0fc7c4c702466fc8b686f248b2671d52442",
+      "margin-plan.json": "7744dbeabda8387a7cbece0f69364d1f4ca2f9855c6ad696505d122c5b7ceca7",
+      "plan.json": "2b7aaaab0089ccc5c6d36b2d504126234a445e78abfc5fa4945a4db4c990fc2c",
+      "qs-a-plan.json": "347c9bcd5e3ca66b65152b15df446bcebc8096d587939bfe4a7097f07b0b5d24",
+      "rate-plan.json": "342c81d3b8bf64e8c7c1d7bc9a7ae9a20a101977908c87a9bc14cd7fcdeecc10"
+    },
+    "source_checksums": {
+      "collect.py": "699f93b56b0445eae935ce643f3fed960b756eec9705e426adf7eaaaf47f57fd",
+      "curriculum.py": "093977d4b974602d393d6f4cdd411a94421cb4dac72d6545cb80d81918d42fce",
+      "feedback_rates.py": "2ab9e45bc187bb1357941da4c3f5f1afae76cbec48334c5ff58a11f53688a4f1",
+      "finalist.py": "8cb14d5c69a5561cd718aa7842ff9656eea71840e053c9b84b9f9cff01158fec",
+      "fit.py": "47940475cc426decd55d8f5950f0129a2664d6c058bc93d2ad5833fb842ee918",
+      "margin_probe.py": "30fde41d20127e7e2f9b5549cc5b67678de3f92ff395eb45b714899116224550",
+      "paired_stops.py": "76d8bb2ff9b42c0a5ea79068776caf7ea449e33e8cbd1349ace1815d77f15f7c",
+      "quasistatic.py": "6ee87db4402b7ea863efeb9ccbe4006cb90d6f93cc70193af1ecc8995cf27a5a",
+      "sample.py": "4caf11f73cea97ad3dc3b2a41b174b4dfdd6ddfba6df909ea31472f42aaf14f1",
+      "test_feedback_rates.py": "f2c0bd5f714e9244225783e48d705fc5505ab2fc221b2434d80acd29aea8720c",
+      "test_finalist.py": "6ffdabbb58936792e24e5f3ca7bd4b318f07f0adcf778d4ee4be9018bdc3ecae",
+      "test_margin_probe.py": "4dfc8f70ea46b2c1e4ae398594b17d800ba97e725b9fb0896e66c77dfdc1ab08",
+      "test_paired_stops.py": "2b7be3570cf2523a869262de05658308f6f11c8f719224dff347a7fd4d791dba",
+      "test_quasistatic_distillation.py": "9973d1b87a5e5edebae69298fb9664de1172ba55e5d8297bee799beb853c381e"
+    },
+    "parent_sha256": "ffb9c2490c16ef81702bcc370b0372115b57bf0a33260dc0b3aba7efb854b11f"
+  },
+  "tests": {
+    "project": {
+      "path": "artifacts/reports/nb08/low-friction-9rlw94My/qs-a-regression.log",
+      "sha256": "4ad475a302558f2faada8e14b491039793722dc61f4b98f9c0ce61fcc82bebde",
+      "passed": 114,
+      "skipped": 0
+    },
+    "experiment": {
+      "path": "artifacts/reports/nb08/low-friction-9rlw94My/experiment-regression.log",
+      "sha256": "de5be5aae327e6d7fce425b1a09ddb9d1b29c5d36c835fe6a3e504d3732d78fd",
+      "passed": 12,
+      "skipped": 0
+    }
+  },
+  "environment": {
+    "python": "3.11.16",
+    "packages": {
+      "mujoco-core": "4.1.0",
+      "torch": "2.15.0+cpu",
+      "numpy": "2.4.6",
+      "pydantic": "2.14.4"
+    }
+  }
+}

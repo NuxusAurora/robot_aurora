@@ -1,0 +1,1422 @@
+{
+  "source": "https://github.com/unitreerobotics/unitree_ros/blob/7c40519e02d7dd16c06b25fe3fa3b67fdeb7cd74/robots/g1_description/g1_29dof_rev_1_0.urdf",
+  "urdf_sha256": "c0ae739c640c3e2c00d1bdd8810b5d6e59601487bd1a3995859f9543269ee5c8",
+  "local_guardian_target_slew_rad_s": 1.0,
+  "seed": 73109,
+  "urdf_joints": {
+    "left_hip_pitch_joint": {
+      "position_rad": [
+        -2.5307,
+        2.8798
+      ],
+      "velocity_rad_s": 32.0,
+      "effort_nm": 88.0
+    },
+    "left_hip_roll_joint": {
+      "position_rad": [
+        -0.5236,
+        2.9671
+      ],
+      "velocity_rad_s": 20.0,
+      "effort_nm": 139.0
+    },
+    "left_hip_yaw_joint": {
+      "position_rad": [
+        -2.7576,
+        2.7576
+      ],
+      "velocity_rad_s": 32.0,
+      "effort_nm": 88.0
+    },
+    "left_knee_joint": {
+      "position_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "velocity_rad_s": 20.0,
+      "effort_nm": 139.0
+    },
+    "left_ankle_pitch_joint": {
+      "position_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "left_ankle_roll_joint": {
+      "position_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "right_hip_pitch_joint": {
+      "position_rad": [
+        -2.5307,
+        2.8798
+      ],
+      "velocity_rad_s": 32.0,
+      "effort_nm": 88.0
+    },
+    "right_hip_roll_joint": {
+      "position_rad": [
+        -2.9671,
+        0.5236
+      ],
+      "velocity_rad_s": 20.0,
+      "effort_nm": 139.0
+    },
+    "right_hip_yaw_joint": {
+      "position_rad": [
+        -2.7576,
+        2.7576
+      ],
+      "velocity_rad_s": 32.0,
+      "effort_nm": 88.0
+    },
+    "right_knee_joint": {
+      "position_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "velocity_rad_s": 20.0,
+      "effort_nm": 139.0
+    },
+    "right_ankle_pitch_joint": {
+      "position_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "right_ankle_roll_joint": {
+      "position_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "waist_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "velocity_rad_s": 32.0,
+      "effort_nm": 88.0
+    },
+    "waist_roll_joint": {
+      "position_rad": [
+        -0.52,
+        0.52
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "waist_pitch_joint": {
+      "position_rad": [
+        -0.52,
+        0.52
+      ],
+      "velocity_rad_s": 30.0,
+      "effort_nm": 35.0
+    },
+    "left_shoulder_pitch_joint": {
+      "position_rad": [
+        -3.0892,
+        2.6704
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "left_shoulder_roll_joint": {
+      "position_rad": [
+        -1.5882,
+        2.2515
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "left_shoulder_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "left_elbow_joint": {
+      "position_rad": [
+        -1.0472,
+        2.0944
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "left_wrist_roll_joint": {
+      "position_rad": [
+        -1.972222054,
+        1.972222054
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "left_wrist_pitch_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "velocity_rad_s": 22.0,
+      "effort_nm": 5.0
+    },
+    "left_wrist_yaw_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "velocity_rad_s": 22.0,
+      "effort_nm": 5.0
+    },
+    "right_shoulder_pitch_joint": {
+      "position_rad": [
+        -3.0892,
+        2.6704
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "right_shoulder_roll_joint": {
+      "position_rad": [
+        -2.2515,
+        1.5882
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "right_shoulder_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "right_elbow_joint": {
+      "position_rad": [
+        -1.0472,
+        2.0944
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "right_wrist_roll_joint": {
+      "position_rad": [
+        -1.972222054,
+        1.972222054
+      ],
+      "velocity_rad_s": 37.0,
+      "effort_nm": 25.0
+    },
+    "right_wrist_pitch_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "velocity_rad_s": 22.0,
+      "effort_nm": 5.0
+    },
+    "right_wrist_yaw_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "velocity_rad_s": 22.0,
+      "effort_nm": 5.0
+    }
+  },
+  "local_model_joints": {
+    "left_hip_pitch_joint": {
+      "position_rad": [
+        -2.5307,
+        2.8798
+      ],
+      "effort_nm": 88.0,
+      "velocity_rad_s": 32.0
+    },
+    "left_hip_roll_joint": {
+      "position_rad": [
+        -0.5236,
+        2.9671
+      ],
+      "effort_nm": 139.0,
+      "velocity_rad_s": 20.0
+    },
+    "left_hip_yaw_joint": {
+      "position_rad": [
+        -2.7576,
+        2.7576
+      ],
+      "effort_nm": 88.0,
+      "velocity_rad_s": 32.0
+    },
+    "left_knee_joint": {
+      "position_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "effort_nm": 139.0,
+      "velocity_rad_s": 20.0
+    },
+    "left_ankle_pitch_joint": {
+      "position_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "left_ankle_roll_joint": {
+      "position_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "right_hip_pitch_joint": {
+      "position_rad": [
+        -2.5307,
+        2.8798
+      ],
+      "effort_nm": 88.0,
+      "velocity_rad_s": 32.0
+    },
+    "right_hip_roll_joint": {
+      "position_rad": [
+        -2.9671,
+        0.5236
+      ],
+      "effort_nm": 139.0,
+      "velocity_rad_s": 20.0
+    },
+    "right_hip_yaw_joint": {
+      "position_rad": [
+        -2.7576,
+        2.7576
+      ],
+      "effort_nm": 88.0,
+      "velocity_rad_s": 32.0
+    },
+    "right_knee_joint": {
+      "position_rad": [
+        -0.087267,
+        2.8798
+      ],
+      "effort_nm": 139.0,
+      "velocity_rad_s": 20.0
+    },
+    "right_ankle_pitch_joint": {
+      "position_rad": [
+        -0.87267,
+        0.5236
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "right_ankle_roll_joint": {
+      "position_rad": [
+        -0.2618,
+        0.2618
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "waist_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "effort_nm": 88.0,
+      "velocity_rad_s": 32.0
+    },
+    "waist_roll_joint": {
+      "position_rad": [
+        -0.52,
+        0.52
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "waist_pitch_joint": {
+      "position_rad": [
+        -0.52,
+        0.52
+      ],
+      "effort_nm": 35.0,
+      "velocity_rad_s": 30.0
+    },
+    "left_shoulder_pitch_joint": {
+      "position_rad": [
+        -3.0892,
+        2.6704
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "left_shoulder_roll_joint": {
+      "position_rad": [
+        -1.5882,
+        2.2515
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "left_shoulder_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "left_elbow_joint": {
+      "position_rad": [
+        -1.0472,
+        2.0944
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "left_wrist_roll_joint": {
+      "position_rad": [
+        -1.97222,
+        1.97222
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "left_wrist_pitch_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "effort_nm": 5.0,
+      "velocity_rad_s": 22.0
+    },
+    "left_wrist_yaw_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "effort_nm": 5.0,
+      "velocity_rad_s": 22.0
+    },
+    "right_shoulder_pitch_joint": {
+      "position_rad": [
+        -3.0892,
+        2.6704
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "right_shoulder_roll_joint": {
+      "position_rad": [
+        -2.2515,
+        1.5882
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "right_shoulder_yaw_joint": {
+      "position_rad": [
+        -2.618,
+        2.618
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "right_elbow_joint": {
+      "position_rad": [
+        -1.0472,
+        2.0944
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "right_wrist_roll_joint": {
+      "position_rad": [
+        -1.97222,
+        1.97222
+      ],
+      "effort_nm": 25.0,
+      "velocity_rad_s": 37.0
+    },
+    "right_wrist_pitch_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "effort_nm": 5.0,
+      "velocity_rad_s": 22.0
+    },
+    "right_wrist_yaw_joint": {
+      "position_rad": [
+        -1.614429558,
+        1.614429558
+      ],
+      "effort_nm": 5.0,
+      "velocity_rad_s": 22.0
+    }
+  },
+  "trials": {
+    "baseline": {
+      "platforms": true,
+      "outcome": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.038,
+        "air_s": 0.07,
+        "clearance_m": 0.00572196468698985,
+        "com_forward_in_air_m": -0.0019002253581810024,
+        "com_takeoff_vx_m_s": -0.027942025345213325,
+        "com_takeoff_vz_m_s": 0.18388251802931022,
+        "com_rise_in_air_m": 0.0015456131206423862,
+        "feet_forward_at_touch_m": [
+          -0.04516383845865013,
+          -0.04517338112108524
+        ],
+        "min_foot_forward_in_air_m": -0.04457360363875964,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04236886122618311,
+        "max_verified_joint_speed_rad_s": 1.9814873073207577,
+        "max_requested_applied_gap_rad": 0.20002150091798743,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.386
+      },
+      "weight_sha256": "b8c84eebe8e46041c612f3b807b2947d54f8c73f9ba0c4d515b8b1d21d38ab64",
+      "checked_frames": 2251,
+      "exceeding_frames": 0,
+      "rejected_state": null,
+      "joints": {
+        "left_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.5224537512366352,
+          "measured_peak_nm": 23.72245520623615
+        },
+        "left_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004930301836337832,
+          "measured_peak_nm": 0.1802071943964173
+        },
+        "left_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.010272920571210445,
+          "measured_peak_nm": 0.12685127481194464
+        },
+        "left_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.9814873073207577,
+          "measured_peak_nm": 44.68403639442863
+        },
+        "left_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.886255190897947,
+          "measured_peak_nm": 20.816833475150105
+        },
+        "left_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0029359881159173955,
+          "measured_peak_nm": 0.105830470428728
+        },
+        "right_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.5226825020535761,
+          "measured_peak_nm": 23.73832981644344
+        },
+        "right_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0050681761873184634,
+          "measured_peak_nm": 0.17511877261427988
+        },
+        "right_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.009652876916749277,
+          "measured_peak_nm": 0.1210214717614343
+        },
+        "right_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.9808488739890193,
+          "measured_peak_nm": 44.66131614712549
+        },
+        "right_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.8857946500786134,
+          "measured_peak_nm": 20.792668815404937
+        },
+        "right_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.003486688006462397,
+          "measured_peak_nm": 0.10964533179928881
+        },
+        "waist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0003069077895946047,
+          "measured_peak_nm": 0.011662349428285146
+        },
+        "waist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.00022394233395220574,
+          "measured_peak_nm": 0.03164950710270015
+        },
+        "waist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.3823783609335423,
+          "measured_peak_nm": 33.3155539035916
+        },
+        "left_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.45669352285541,
+          "measured_peak_nm": 5.638213491787894
+        },
+        "left_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.18675514965689088,
+          "measured_peak_nm": 3.852395958469785
+        },
+        "left_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.010475378911151276,
+          "measured_peak_nm": 0.22276005212390027
+        },
+        "left_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.1476366989202588,
+          "measured_peak_nm": 2.056463352850187
+        },
+        "left_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0006663198614426804,
+          "measured_peak_nm": 0.00969772426566777
+        },
+        "left_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.02678849788735764,
+          "measured_peak_nm": 0.48306903665283174
+        },
+        "left_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0041531877918965475,
+          "measured_peak_nm": 0.07614608600450515
+        },
+        "right_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.4564125727488809,
+          "measured_peak_nm": 5.628697184711854
+        },
+        "right_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.18699935485743122,
+          "measured_peak_nm": 3.856130511714184
+        },
+        "right_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.010489224135841978,
+          "measured_peak_nm": 0.2226227882375525
+        },
+        "right_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.14743865641771367,
+          "measured_peak_nm": 2.052354998314513
+        },
+        "right_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0006601111785468056,
+          "measured_peak_nm": 0.009660275432064285
+        },
+        "right_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.02670783202372222,
+          "measured_peak_nm": 0.4824224942421129
+        },
+        "right_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004152053286508605,
+          "measured_peak_nm": 0.0762064485169705
+        }
+      }
+    },
+    "video_timing": {
+      "platforms": true,
+      "outcome": {
+        "verified_steps": 1158,
+        "trip_reason": "requested torque outside range: waist_pitch_joint",
+        "flights": 0,
+        "takeoff_s": null,
+        "first_touch_s": null,
+        "air_s": 0.0,
+        "clearance_m": 0.0,
+        "com_forward_in_air_m": 0.0,
+        "com_takeoff_vx_m_s": null,
+        "com_takeoff_vz_m_s": null,
+        "com_rise_in_air_m": 0.0,
+        "feet_forward_at_touch_m": null,
+        "min_foot_forward_in_air_m": null,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 0.0,
+        "initial_quiet": true,
+        "crouch_m": 0.7055965458397635,
+        "max_verified_joint_speed_rad_s": 4.110259480903343,
+        "max_requested_applied_gap_rad": 0.6339201868056723,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.7588105726872246
+      },
+      "weight_sha256": "67062537ce6f6a0d54448a620bd83ffb6dbddfe0d98fd8496e0cf14e7b30df87",
+      "checked_frames": 1159,
+      "exceeding_frames": 0,
+      "rejected_state": null,
+      "joints": {
+        "left_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.397555077467245,
+          "measured_peak_nm": 13.876690366005747
+        },
+        "left_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.14629592652935458,
+          "measured_peak_nm": 2.974544670240583
+        },
+        "left_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.06646268707588947,
+          "measured_peak_nm": 0.6419379048571052
+        },
+        "left_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.350033109698765,
+          "measured_peak_nm": 12.519963389068124
+        },
+        "left_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 3.441359940836108,
+          "measured_peak_nm": 31.274714313074725
+        },
+        "left_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.5236383516725023,
+          "measured_peak_nm": 3.5061266035443204
+        },
+        "right_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.3922546286510828,
+          "measured_peak_nm": 14.720773375536837
+        },
+        "right_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.14142556249861754,
+          "measured_peak_nm": 2.465999667835135
+        },
+        "right_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.07562648431562058,
+          "measured_peak_nm": 0.4894952232164379
+        },
+        "right_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.3492140511664121,
+          "measured_peak_nm": 13.42153518801507
+        },
+        "right_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 3.089848948617792,
+          "measured_peak_nm": 32.86712832560616
+        },
+        "right_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.4599849264683635,
+          "measured_peak_nm": 3.0098872474405516
+        },
+        "waist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.051225529108703226,
+          "measured_peak_nm": 0.5953170309139686
+        },
+        "waist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.14635948401007892,
+          "measured_peak_nm": 2.4903222671926644
+        },
+        "waist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 4.110259480903343,
+          "measured_peak_nm": 35.0
+        },
+        "left_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.5011289491670172,
+          "measured_peak_nm": 6.400415984670758
+        },
+        "left_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.13719386181446272,
+          "measured_peak_nm": 2.0987107947004517
+        },
+        "left_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.007508710560529919,
+          "measured_peak_nm": 0.21935019702720093
+        },
+        "left_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.270645227722169,
+          "measured_peak_nm": 10.25058419192544
+        },
+        "left_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.001150431479972086,
+          "measured_peak_nm": 0.00678341061453076
+        },
+        "left_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.5191663629684221,
+          "measured_peak_nm": 3.093029034428864
+        },
+        "left_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004716792682682529,
+          "measured_peak_nm": 0.05665163949879216
+        },
+        "right_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.5081845915283522,
+          "measured_peak_nm": 6.473309459752102
+        },
+        "right_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.13683560469185393,
+          "measured_peak_nm": 1.9174616297238884
+        },
+        "right_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.007864577378819468,
+          "measured_peak_nm": 0.21367325146345845
+        },
+        "right_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.2750398691751463,
+          "measured_peak_nm": 10.276502752638407
+        },
+        "right_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0011697878249649738,
+          "measured_peak_nm": 0.006900394935880867
+        },
+        "right_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.5208373006743047,
+          "measured_peak_nm": 3.1000839319255564
+        },
+        "right_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004647594375428443,
+          "measured_peak_nm": 0.05446592490496531
+        }
+      }
+    },
+    "retimed": {
+      "platforms": true,
+      "outcome": {
+        "verified_steps": 1097,
+        "trip_reason": "requested torque outside range: left_wrist_pitch_joint",
+        "flights": 0,
+        "takeoff_s": null,
+        "first_touch_s": null,
+        "air_s": 0.0,
+        "clearance_m": 0.0,
+        "com_forward_in_air_m": 0.0,
+        "com_takeoff_vx_m_s": null,
+        "com_takeoff_vz_m_s": null,
+        "com_rise_in_air_m": 0.0,
+        "feet_forward_at_touch_m": null,
+        "min_foot_forward_in_air_m": null,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 0.0,
+        "initial_quiet": true,
+        "crouch_m": 0.6227724390674226,
+        "max_verified_joint_speed_rad_s": 3.317860231603581,
+        "max_requested_applied_gap_rad": 0.5720927094113374,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.781582054309327
+      },
+      "weight_sha256": "d48a19aa7b9a4b632993c10e1e9ed10010dc6da282491c09c6789aeb669b4132",
+      "checked_frames": 1098,
+      "exceeding_frames": 0,
+      "rejected_state": null,
+      "joints": {
+        "left_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.826113411005134,
+          "measured_peak_nm": 12.386415078715892
+        },
+        "left_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.08919721801913452,
+          "measured_peak_nm": 1.3802850910570827
+        },
+        "left_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.11329190585378794,
+          "measured_peak_nm": 0.7099593442778198
+        },
+        "left_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 2.1574563504160826,
+          "measured_peak_nm": 21.209458814341232
+        },
+        "left_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.8970251941685576,
+          "measured_peak_nm": 16.424972608700234
+        },
+        "left_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.38361212964492464,
+          "measured_peak_nm": 1.8887807355108603
+        },
+        "right_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.9188724653706875,
+          "measured_peak_nm": 12.394075510041844
+        },
+        "right_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.05830585976569422,
+          "measured_peak_nm": 1.0794187819270686
+        },
+        "right_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.03219874965123798,
+          "measured_peak_nm": 0.24291289587294385
+        },
+        "right_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 2.2006400470627274,
+          "measured_peak_nm": 21.19932146311109
+        },
+        "right_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.8958243226136624,
+          "measured_peak_nm": 16.417085215692783
+        },
+        "right_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.3934961517513585,
+          "measured_peak_nm": 1.9942327313182562
+        },
+        "waist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.17239023902461975,
+          "measured_peak_nm": 1.8982367084617038
+        },
+        "waist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.04457147397100404,
+          "measured_peak_nm": 0.7246845065976893
+        },
+        "waist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 3.317860231603581,
+          "measured_peak_nm": 28.677813527825315
+        },
+        "left_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.2397724093926522,
+          "measured_peak_nm": 3.1882854409981007
+        },
+        "left_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.06655261492814818,
+          "measured_peak_nm": 1.7525544018467372
+        },
+        "left_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.04141355782050457,
+          "measured_peak_nm": 0.33715546761512805
+        },
+        "left_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.159914112368612,
+          "measured_peak_nm": 9.751159301486041
+        },
+        "left_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004048240129847863,
+          "measured_peak_nm": 0.024358254300388255
+        },
+        "left_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.679754722276572,
+          "measured_peak_nm": 5.0
+        },
+        "left_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.01573024444064016,
+          "measured_peak_nm": 0.08834837437201241
+        },
+        "right_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.2396843947598698,
+          "measured_peak_nm": 3.18038534101521
+        },
+        "right_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.06659526069214541,
+          "measured_peak_nm": 1.7528167186954562
+        },
+        "right_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.058153637253796076,
+          "measured_peak_nm": 0.4776375343152286
+        },
+        "right_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.1588095465240316,
+          "measured_peak_nm": 9.739408808538201
+        },
+        "right_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.003490831176570467,
+          "measured_peak_nm": 0.021498792069559902
+        },
+        "right_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.6773515463448005,
+          "measured_peak_nm": 5.0
+        },
+        "right_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.01516344376716637,
+          "measured_peak_nm": 0.08495123992627199
+        }
+      }
+    },
+    "short_jump_candidate": {
+      "platforms": true,
+      "outcome": {
+        "verified_steps": 2250,
+        "trip_reason": null,
+        "flights": 1,
+        "takeoff_s": 0.968,
+        "first_touch_s": 1.03,
+        "air_s": 0.062,
+        "clearance_m": 0.004218848106244483,
+        "com_forward_in_air_m": -9.012798347530701e-05,
+        "com_takeoff_vx_m_s": -0.001502329693385887,
+        "com_takeoff_vz_m_s": 0.13898012373170232,
+        "com_rise_in_air_m": 0.0008477411113430033,
+        "feet_forward_at_touch_m": [
+          -0.03487811225332657,
+          -0.0348926145035392
+        ],
+        "min_foot_forward_in_air_m": -0.03448054232435171,
+        "both_feet_beyond_destination_edge": false,
+        "corrective_step": false,
+        "quiet_stop_s": 2.0,
+        "initial_quiet": true,
+        "crouch_m": 0.04055457990183531,
+        "max_verified_joint_speed_rad_s": 1.8206548304181926,
+        "max_requested_applied_gap_rad": 0.1960687329525168,
+        "fraction_active_steps_tracking_gap_over_002rad": 0.382
+      },
+      "weight_sha256": "8ea6b480c8ce0bee909d7c456f99a44bc471dc528f921258b375e5cd1fe7c398",
+      "checked_frames": 2251,
+      "exceeding_frames": 0,
+      "rejected_state": null,
+      "joints": {
+        "left_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.5811757573937455,
+          "measured_peak_nm": 22.273606538220292
+        },
+        "left_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.003616418108240869,
+          "measured_peak_nm": 0.17224421916481267
+        },
+        "left_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.009263871905611388,
+          "measured_peak_nm": 0.13254042462062599
+        },
+        "left_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.782114897312588,
+          "measured_peak_nm": 43.0751929109278
+        },
+        "left_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.8206548304181926,
+          "measured_peak_nm": 20.873364379150445
+        },
+        "left_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0030090883033210827,
+          "measured_peak_nm": 0.1054657911260694
+        },
+        "right_hip_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.581307741374849,
+          "measured_peak_nm": 22.287524653505827
+        },
+        "right_hip_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0037878570191461265,
+          "measured_peak_nm": 0.16750273987781694
+        },
+        "right_hip_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.008970896397252322,
+          "measured_peak_nm": 0.12754176815681884
+        },
+        "right_knee_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.7809239177808047,
+          "measured_peak_nm": 43.051741205681424
+        },
+        "right_ankle_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.819774946703066,
+          "measured_peak_nm": 20.85423783923997
+        },
+        "right_ankle_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0036214234647592236,
+          "measured_peak_nm": 0.10894424893246825
+        },
+        "waist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0002831640139960689,
+          "measured_peak_nm": 0.00997584432888336
+        },
+        "waist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0002355600935154988,
+          "measured_peak_nm": 0.030835688779682832
+        },
+        "waist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 1.2839630075236483,
+          "measured_peak_nm": 32.252708058690345
+        },
+        "left_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.46146117511278256,
+          "measured_peak_nm": 5.140652285312754
+        },
+        "left_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.1961073755456952,
+          "measured_peak_nm": 4.014185901144373
+        },
+        "left_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.011281020860669162,
+          "measured_peak_nm": 0.22976434405480076
+        },
+        "left_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.1433478779232014,
+          "measured_peak_nm": 1.8141060071362745
+        },
+        "left_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0006197338191002596,
+          "measured_peak_nm": 0.009695361617517386
+        },
+        "left_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0314789843931856,
+          "measured_peak_nm": 0.4899760642963906
+        },
+        "left_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004659840055737278,
+          "measured_peak_nm": 0.07759020142496718
+        },
+        "right_shoulder_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.46114441904761566,
+          "measured_peak_nm": 5.131329696896188
+        },
+        "right_shoulder_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.1963531785218288,
+          "measured_peak_nm": 4.018566474960565
+        },
+        "right_shoulder_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.011299475100923226,
+          "measured_peak_nm": 0.23023669165657729
+        },
+        "right_elbow_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.14307596125627245,
+          "measured_peak_nm": 1.8142863633767092
+        },
+        "right_wrist_roll_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.0006150360562962762,
+          "measured_peak_nm": 0.009662951915515418
+        },
+        "right_wrist_pitch_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.03146249948814637,
+          "measured_peak_nm": 0.4893231077306957
+        },
+        "right_wrist_yaw_joint": {
+          "exceeding_position_samples": 0,
+          "exceeding_velocity_samples": 0,
+          "exceeding_effort_samples": 0,
+          "measured_peak_rad_s": 0.004656358825233259,
+          "measured_peak_nm": 0.07765370022136932
+        }
+      }
+    }
+  }
+}

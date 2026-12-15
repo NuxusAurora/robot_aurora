@@ -1,0 +1,33 @@
+{
+  "pivot": {
+    "method": "supervised RBF policy fitted to pivot demonstrations and perturbed body feedback, mirrored for right turns",
+    "samples": 6000,
+    "increments_deg": [
+      0.0,
+      6.0,
+      12.0,
+      18.0,
+      24.0
+    ],
+    "sway_m": 0.12,
+    "yaw_gain": 0.65,
+    "yaw_damping_s": 0.012,
+    "mse": [
+      1.311833470580433e-07,
+      1.3491007400855356e-07,
+      1.411690216774565e-07,
+      1.5565503323114617e-07,
+      1.7258632408519385e-07
+    ]
+  },
+  "forward": {
+    "training": "forward/training.json",
+    "sha256": "f83ad9b49462cf5ba4b22e28223948701046b466c9283e38d5cb101c89be865d"
+  },
+  "stride_m": 0.08,
+  "sha256": {
+    "pivot": "a557880cea53b3924f3971af9a702ba30aec568ca27b485282f1a18e068567a4",
+    "left": "9362dba5eb37e0b48b6833a6c63f9cf99ebf28440265fd1e285dd54256c12a50",
+    "right": "31375ca536f84224f0d867994ec77a742167e88decf6aa2c5e7cccee9284d1f0"
+  }
+}

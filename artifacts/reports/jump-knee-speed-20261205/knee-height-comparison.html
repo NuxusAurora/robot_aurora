@@ -1,0 +1,29 @@
+<style>
+#knee-height-comparison {color:var(--foreground);font-family:var(--font-sans,sans-serif);}
+#knee-height-comparison p {margin:0 0 .7rem;font-size:.8rem;color:var(--muted-foreground,var(--foreground));}
+#knee-height-comparison h2 {font-size:1rem;font-weight:500;margin:.05rem 0 .35rem;}
+#knee-height-comparison section {margin-bottom:.7rem;}
+#knee-height-comparison .row {display:grid;grid-template-columns:5.6em minmax(0,1fr) 3.2em;align-items:center;gap:.4rem;margin:.28rem 0;font-size:.85rem;}
+#knee-height-comparison .track {display:block;height:.62rem;background:color-mix(in srgb,var(--foreground) 10%,transparent);}
+#knee-height-comparison .fill {display:block;height:100%;width:var(--share);background:var(--chart-1,var(--viz-series-1,var(--foreground)));}
+#knee-height-comparison .height .fill {background:var(--chart-2,var(--viz-series-2,var(--foreground)));}
+#knee-height-comparison .value {text-align:end;font-variant-numeric:tabular-nums;}
+#knee-height-comparison .axis {grid-column:2;display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted-foreground,var(--foreground));}
+</style>
+<div id="knee-height-comparison" aria-label="三组跳跃候选在相同八个仿真初态的比较">
+<p>8 个相同预留初态的平均值</p>
+<section class="speed">
+<h2>承重伸膝速度（rad/s）</h2>
+<div class="row"><span>上轮最高</span><span class="track" aria-hidden="true"><span class="fill" style="--share:61.68%"></span></span><span class="value">1.85</span></div>
+<div class="row"><span>本轮最高</span><span class="track" aria-hidden="true"><span class="fill" style="--share:66.26%"></span></span><span class="value">1.99</span></div>
+<div class="row"><span>伸膝最快</span><span class="track" aria-hidden="true"><span class="fill" style="--share:85.94%"></span></span><span class="value">2.58</span></div>
+<div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>1.5</span><span>3</span></div></div>
+</section>
+<section class="height">
+<h2>双脚最低足底峰值（mm）</h2>
+<div class="row"><span>上轮最高</span><span class="track" aria-hidden="true"><span class="fill" style="--share:90.54%"></span></span><span class="value">9.05</span></div>
+<div class="row"><span>本轮最高</span><span class="track" aria-hidden="true"><span class="fill" style="--share:93.52%"></span></span><span class="value">9.35</span></div>
+<div class="row"><span>伸膝最快</span><span class="track" aria-hidden="true"><span class="fill" style="--share:29.90%"></span></span><span class="value">2.99</span></div>
+<div class="row"><div class="axis" aria-hidden="true"><span>0</span><span>5</span><span>10</span></div></div>
+</section>
+</div>

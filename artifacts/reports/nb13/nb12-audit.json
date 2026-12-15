@@ -1,0 +1,78 @@
+{
+  "model_sha256": "017aec9fba19ee83dfc404956dd95bb83eaec8f3eba573c8cc544c5ab94b2254",
+  "protected_and_baseline_files": 24,
+  "primary": {
+    "trials": 16,
+    "passed": 16,
+    "valid_landings": 160,
+    "guardian_stops": 0,
+    "minimum_hold_ticks": 1000,
+    "landing_leads_m": {
+      "min": 0.15360853770177552,
+      "mean": 0.16006640044223563,
+      "max": 0.16159918075702223
+    },
+    "landing_intervals_s": {
+      "min": 1.568,
+      "mean": 1.5930416666666667,
+      "max": 1.6
+    },
+    "cadence_steps_min": {
+      "min": 37.641154328732746,
+      "mean": 37.66380376034951,
+      "max": 37.68844221105528
+    },
+    "speed_between_landings_m_s": {
+      "min": 0.09905564648550566,
+      "mean": 0.0991284417012701,
+      "max": 0.09918815461349267
+    },
+    "pelvis_dx_m": {
+      "min": 1.5097622849105337,
+      "mean": 1.5115113504741986,
+      "max": 1.5130551110347592
+    }
+  },
+  "confirmation": {
+    "trials": 8,
+    "passed": 8,
+    "valid_landings": 80,
+    "guardian_stops": 0,
+    "minimum_hold_ticks": 1000,
+    "landing_leads_m": {
+      "min": 0.1533843407550326,
+      "mean": 0.16000800562128803,
+      "max": 0.16167879783272399
+    },
+    "landing_intervals_s": {
+      "min": 1.566,
+      "mean": 1.59325,
+      "max": 1.6
+    },
+    "cadence_steps_min": {
+      "min": 37.63590744354614,
+      "mean": 37.658894622783144,
+      "max": 37.70949720670391
+    },
+    "speed_between_landings_m_s": {
+      "min": 0.09900062193243009,
+      "mean": 0.09914065026078438,
+      "max": 0.09922160862016424
+    },
+    "pelvis_dx_m": {
+      "min": 1.508130763691394,
+      "mean": 1.5118600932120252,
+      "max": 1.5139633298685713
+    }
+  },
+  "baseline": {
+    "cadence_steps_min": 5.00018519204415,
+    "speed_between_landings_m_s": 0.0071194732199072845,
+    "step_interval_s": 11.999555555555556,
+    "count": 10,
+    "reasons": []
+  },
+  "full_tests": 186,
+  "tests_sha256": "7d84189747e0f3efda71a97fe54148f15e4da14b162bfe3ce681723b087c3118",
+  "movie_sha256": "1395fcaee246498da48505ba8082e4541e774f4c0d7d3d01fb0692432c3d9cc6"
+}

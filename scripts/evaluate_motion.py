@@ -3,6 +3,7 @@ import argparse,json,sys,math,hashlib
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 import multiprocessing
+from functools import partial
 from datetime import datetime,timezone
 from uuid import uuid4
 ROOT=Path(__file__).resolve().parents[1]
@@ -13,10 +14,14 @@ from core.locomotion.policy import MotionActor,MotionObservation
 from core.locomotion.protocol import MotionCorrection,MotionCommand
 from core.guardian.safety import SafetyTrip
 from simulation.motion_env import MotionEnv
+from simulation.terrains.catalog import TerrainSpec
 
 POLICY='step-in-place-v1-30s-20seeds'
+LOW_FRICTION_POLICY='step-in-place-low-friction-040-v1-30s-16seeds'
+LOW_FRICTION_TERRAIN=TerrainSpec(friction=.4)
+LOW_FRICTION_FIRST_SEED=6240000
 
-def trial(task):
+def trial(task, *, terrain=None):
  path,seed,*protocol=task;torch.set_num_threads(1)
  feedback=bool(protocol and protocol[0] in ('feedback-v2','feedback-v3'))
  phase=bool(protocol and protocol[0]=='feedback-v3')
@@ -27,7 +32,7 @@ def trial(task):
    actor=PhaseActor.load(path)
   else:actor=FeedbackActor.load(path)
  else:actor=MotionActor.load(path)
- env=MotionEnv(f'motion-eval-{seed}')
+ env=MotionEnv(f'motion-eval-{seed}') if terrain is None else MotionEnv(f'motion-eval-{seed}',terrain)
  rng=np.random.default_rng(seed)
  env.reset(0.,roll_rad=float(rng.uniform(-.003,.003)),pitch_rad=float(rng.uniform(-.003,.003)))
  env.submit_motion(MotionCommand(action='step_in_place',timeout_steps=15000,sequence_id=1))
@@ -70,23 +75,51 @@ def trial(task):
  return {'seed':seed,'steps':env.steps,'failure':failure,'lift_events':flights,'alternation':alternation,
          'displacement_m':displacement,'mechanical_work_j':energy,'peak_tilt_rad':peak,'passed':not reasons,'reasons':reasons}
 
-def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('actor',type=Path)
- p.add_argument('--trials',type=int,default=20);p.add_argument('--workers',type=int,default=8)
- p.add_argument('--protocol',choices=('v1','feedback-v2','feedback-v3'),default='v1')
- args=p.parse_args()
- if not 1<=args.trials<=20 or not 1<=args.workers<=8:p.error('invalid bounded trial request')
- actor=args.actor.resolve();digest=hashlib.sha256(actor.read_bytes()).hexdigest()
- output=ROOT/'artifacts/reports/nb08'/('evaluation-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ-')+uuid4().hex[:8])
- output.mkdir()
- with ProcessPoolExecutor(max_workers=args.workers,mp_context=multiprocessing.get_context('spawn')) as pool:
-  rows=list(pool.map(trial,[(actor,500000+i,args.protocol) for i in range(args.trials)]))
- assert hashlib.sha256(actor.read_bytes()).hexdigest()==digest
- (output/'trials.json').write_text(json.dumps(rows,indent=2)+'\n')
- result={'policy':POLICY,'protocol':args.protocol,'actor_sha256':digest,'trials':len(rows),'passed_trials':sum(r['passed'] for r in rows),
-         'qualified':len(rows)==20 and all(r['passed'] for r in rows),
-         'trials_sha256':hashlib.sha256((output/'trials.json').read_bytes()).hexdigest()}
- (output/'summary.json').write_text(json.dumps(result,indent=2)+'\n')
- print(output);print(json.dumps(result))
- if not result['qualified']:raise SystemExit(2)
-if __name__=='__main__':main()
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('actor', type=Path)
+    parser.add_argument('--trials', type=int, help='Run the first N initial states of the selected suite')
+    parser.add_argument('--workers', type=int, default=8)
+    parser.add_argument('--surface', choices=('standard', 'low-friction'), default='standard')
+    parser.add_argument('--protocol', choices=('v1', 'feedback-v2', 'feedback-v3'), default='v1')
+    args = parser.parse_args(argv)
+
+    if args.surface == 'low-friction':
+        policy, first_seed, required, terrain = LOW_FRICTION_POLICY, LOW_FRICTION_FIRST_SEED, 16, LOW_FRICTION_TERRAIN
+    else:
+        policy, first_seed, required, terrain = POLICY, 500000, 20, None
+    count = required if args.trials is None else args.trials
+    if not 1 <= count <= required or not 1 <= args.workers <= 8:
+        parser.error('invalid bounded trial request')
+
+    actor = args.actor.resolve()
+    digest = hashlib.sha256(actor.read_bytes()).hexdigest()
+    run_id = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ-') + uuid4().hex[:8]
+    output = ROOT / 'artifacts/reports/nb08' / ('evaluation-' + run_id)
+    output.mkdir()
+    tasks = [(actor, seed, args.protocol) for seed in range(first_seed, first_seed + count)]
+    with ProcessPoolExecutor(max_workers=args.workers, mp_context=multiprocessing.get_context('spawn')) as pool:
+        rows = list(pool.map(partial(trial, terrain=terrain), tasks))
+    if hashlib.sha256(actor.read_bytes()).hexdigest() != digest:
+        raise RuntimeError('actor changed during motion evaluation')
+
+    trials_path = output / 'trials.json'
+    trials_path.write_text(json.dumps(rows, indent=2) + '\n')
+    passed = sum(row['passed'] for row in rows)
+    result = {
+        'policy': policy, 'protocol': args.protocol, 'actor_sha256': digest,
+        'trials': len(rows), 'passed_trials': passed,
+        'qualified': len(rows) == required and passed == required,
+        'trials_sha256': hashlib.sha256(trials_path.read_bytes()).hexdigest(),
+    }
+    if terrain is not None:
+        result.update(terrain=terrain.model_dump(), first_seed=first_seed, required_trials=required)
+    (output / 'summary.json').write_text(json.dumps(result, indent=2) + '\n')
+    print(output)
+    print(json.dumps(result))
+    if not result['qualified']:
+        raise SystemExit(2)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,126 @@
+{
+  "policy": "nb11-residual-slope-transfer-v1",
+  "stage": "final",
+  "candidate_sha256": "c0f765fbdb5d2d9ccd55b624be6e11de2d062826c2f3f04fe19c72d20af6e719",
+  "trials_sha256": "ee47153d161bd07f3d3380942906ce63c94775597d3b2a065fe771c2a164810d",
+  "decisions": [
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 836900,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 0.0,
+        "seed": 836901,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": []
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 836902,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": [
+        "left foot did not complete a supported forward step",
+        "step 1 left: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps",
+        "insufficient forward progress or excessive lateral drift",
+        "fixed stop or final quiet double support failed",
+        "did not traverse the requested terrain on every footstep"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 1.0,
+        "seed": 836903,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": [
+        "right foot did not complete a supported forward step",
+        "step 1 right: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps",
+        "insufficient forward progress or excessive lateral drift",
+        "fixed stop or final quiet double support failed",
+        "did not traverse the requested terrain on every footstep"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 2.0,
+        "seed": 836904,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 left: lift, landing or support failed",
+        "step 2 right: lift, landing or support failed",
+        "step 3 left: lift, landing or support failed",
+        "step 4 right: lift, landing or support failed",
+        "step 5 left: lift, landing or support failed",
+        "step 6 right: lift, landing or support failed",
+        "step 7 left: lift, landing or support failed",
+        "step 8 right: lift, landing or support failed",
+        "step 9 left: lift, landing or support failed",
+        "step 10 right: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 2.0,
+        "seed": 836905,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 right: lift, landing or support failed",
+        "step 2 left: lift, landing or support failed",
+        "step 3 right: lift, landing or support failed",
+        "step 4 left: lift, landing or support failed",
+        "step 5 right: lift, landing or support failed",
+        "step 6 left: lift, landing or support failed",
+        "step 7 right: lift, landing or support failed",
+        "step 8 left: lift, landing or support failed",
+        "step 9 right: lift, landing or support failed",
+        "step 10 left: lift, landing or support failed",
+        "confirmed 0 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 1.5,
+        "seed": 836906,
+        "first": "left",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 left: lift, landing or support failed",
+        "confirmed 9 of 10 requested forward steps"
+      ]
+    },
+    {
+      "case": {
+        "degrees": 1.5,
+        "seed": 836907,
+        "first": "right",
+        "steps": 10
+      },
+      "reasons": [
+        "step 1 right: lift, landing or support failed",
+        "confirmed 9 of 10 requested forward steps"
+      ]
+    }
+  ],
+  "physics_ticks": 382000,
+  "passed": false
+}

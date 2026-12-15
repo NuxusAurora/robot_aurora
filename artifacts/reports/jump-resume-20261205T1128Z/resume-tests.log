@@ -1,0 +1,22 @@
+test_actor_bounds_and_zero_policy_cannot_pass_by_standing (tests.test_jump_experiment.JumpExperimentTests.test_actor_bounds_and_zero_policy_cannot_pass_by_standing) ... ok
+test_frozen_weights_and_holdout_replay (tests.test_jump_experiment.JumpExperimentTests.test_frozen_weights_and_holdout_replay) ... ok
+test_phase_network_loads_with_feedback_and_bounded_symmetric_actions (tests.test_jump_experiment.JumpExperimentTests.test_phase_network_loads_with_feedback_and_bounded_symmetric_actions) ... ok
+test_training_continues_from_a_verified_phase_checkpoint (tests.test_jump_experiment.JumpExperimentTests.test_training_continues_from_a_verified_phase_checkpoint) ... ok
+test_verdict_requires_motion_stability_and_safety (tests.test_jump_experiment.JumpExperimentTests.test_verdict_requires_motion_stability_and_safety) ... ok
+test_approved_training_is_interrupted_mid_stage_at_deadline (tests.test_experiment_review.ExperimentReviewTests.test_approved_training_is_interrupted_mid_stage_at_deadline) ... ok
+test_desktop_buttons_decide_the_selected_history_record (tests.test_experiment_review.ExperimentReviewTests.test_desktop_buttons_decide_the_selected_history_record) ... {"mission": "f4cb1975e00f4081816622454f884f8d", "directory": "/tmp/tmpfjdfos2p/registry/missions/f4cb1975e00f4081816622454f884f8d", "pid": 1342184}
+{"mission": "f4cb1975e00f4081816622454f884f8d", "status": "proposal_rejected", "attempts": 1, "rounds": 0, "report": "/tmp/tmpfjdfos2p/registry/missions/f4cb1975e00f4081816622454f884f8d/state.json"}
+{"mission": "da7e6ef5b745466e8f83a9b644fe933f", "directory": "/tmp/tmpfjdfos2p/registry/missions/da7e6ef5b745466e8f83a9b644fe933f", "pid": 1342204}
+{"mission": "da7e6ef5b745466e8f83a9b644fe933f", "status": "interrupted", "attempts": 1, "rounds": 1, "report": "/tmp/tmpfjdfos2p/registry/missions/da7e6ef5b745466e8f83a9b644fe933f/state.json"}
+ok
+test_jump_approval_snapshots_parent_and_recovers_finished_training (tests.test_experiment_review.ExperimentReviewTests.test_jump_approval_snapshots_parent_and_recovers_finished_training) ... ok
+test_jump_decision_preserves_original_goal_and_deadline (tests.test_experiment_review.ExperimentReviewTests.test_jump_decision_preserves_original_goal_and_deadline) ... ok
+test_parent_is_only_accepted_for_an_approved_jump (tests.test_experiment_review.ExperimentReviewTests.test_parent_is_only_accepted_for_an_approved_jump) ... ok
+test_qualified_candidate_must_replay_before_approved_goal_completes (tests.test_experiment_review.ExperimentReviewTests.test_qualified_candidate_must_replay_before_approved_goal_completes) ... ok
+test_real_jump_rejection_starts_second_round_and_interrupt_is_durable (tests.test_experiment_review.ExperimentReviewTests.test_real_jump_rejection_starts_second_round_and_interrupt_is_durable) ... ok
+test_registered_course_pauses_and_rejection_is_terminal (tests.test_experiment_review.ExperimentReviewTests.test_registered_course_pauses_and_rejection_is_terminal) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 14.315s
+
+OK
